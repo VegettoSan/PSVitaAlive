@@ -1,5 +1,95 @@
 [
   {
+    "id": "autoplugin-rt3",
+    "tid": "RTAP00001",
+    "n": "AutoPlugin Rt:3",
+    "d": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.",
+    "ld": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.\n\nHow to use it:\n- Copy ur0:tai/config.txt to a PC, then open the app\n- Open Vita plugins, choose one and press Square to install it\n- Press Select on an installed plugin to turn it on or off\n- Restart the Vita when you have finished: the app checks for conflicts first\n- If the Vita does not start, turn it on holding L, open the app and choose Vita plugins > Restore the previous config.txt\n\nWhat it does:\n- Plugins by category and by game, with their date, parts, conflicts and firmware\n- Backup and profiles of config.txt, and an undo for updates\n- SD2Vita, screen and speed, boot animations and sounds, Quick Menu\n- Apps, saves and useless files, in 11 languages\n- Tai Zeppelin, RtLiveArea and SettingsDeploy are in the plugin list\n\nBased on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0). Used on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.1.6 has only passed tests on a PC. Written with the help of AI.",
+    "aids": [
+      "silvercrow"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "system",
+      "quality-of-life"
+    ],
+    "v": "3.1.6",
+    "vd": "2026-12-29",
+    "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
+    "sz": 9350477,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.6/AutoPluginRt3-v3.1.6-standard.vpk",
+        "sz": 9350477,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+      },
+      {
+        "t": "Documentation",
+        "n": "User guide",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/docs/GUIDE.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+      }
+    ],
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.6"
+  },
+  {
+    "id": "hemaris",
+    "tid": "HEMARIS",
+    "n": "Hemaris",
+    "d": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account.",
+    "ld": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account via user/password on the login screen.\n\nFeatures:\n\nBluetooth keyboard support - when connect on-screen keyboard is invisible\nFull navigation with keyboard, see settings for shortcuts\nNavigate all your servers/channels, message emoji reactions, and send messages.",
+    "aids": [
+      "ashex"
+    ],
+    "cid": "networking",
+    "sids": [
+      "client",
+      "social-networks"
+    ],
+    "v": "0.4.0",
+    "vd": "2026-12-29",
+    "req": "Enough space to install and cache media along with an internet connection.",
+    "sz": 5242880,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "v0.4.0",
+        "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5rdty3kip6j",
+        "sz": 5138022,
+        "rec": true
+      }
+    ],
+    "ic": "https://hemaris.kandake.africa/icon0.png",
+    "ss": [
+      "https://hemaris.kandake.africa/screenshots/sign-in.png",
+      "https://hemaris.kandake.africa/screenshots/rich-text.png",
+      "https://hemaris.kandake.africa/screenshots/chat.png"
+    ],
+    "sn": "Tangled",
+    "su": "https://tangled.org/kandake.africa/Hemaris",
+    "rp": "https://tangled.org/kandake.africa/Hemaris/tags",
+    "cl": "Performance:\n- Scroll channels of long, heavily formatted messages more smoothly: message layout is spread over frames and waits while the list moves or a panel is open\n- Lay formatted text out faster, and draw only the message rows near the screen\n- Keep message layouts across sidebar folds, channel switches and reactions\n- Fill the emoji picker one row at a time instead of holding up a frame for the whole grid\n- Open the Servers and Users panels at once\n- Write changed settings together, once the changes pause\n\nNavigation:\n- X opens the focused channel, space or thread, folds a category, and opens Settings from the Servers panel; everywhere else it still steps back\n- Fix the list jumping when the d-pad moves through messages while older ones come in"
+  },
+  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -146,57 +236,6 @@
     ],
     "su": "https://github.com/ayarmz/acww-Vita",
     "cl": "Bug Fixes\n\n    Fixed indoor floor wobble/jitter and outdoor tile seams occurring after entering a house a second time with 60 FPS interpolation enabled (proper display-list cache & interpolation reset on scene transitions).\n\nNew Features & Improvements\n\n    Full 5-Language Native Menu: Added complete German, English, French, Italian, and Spanish (PAL) localizations for the SELECT menu with auto-detection based on Vita system language and an expanded Latin-1 font atlas.\n    Shoe & Sock Changer: Added shoe and sock color customization directly alongside Face & Tan in the Look tab, featuring a redesigned 2-column live-preview bar and .sav persistence (compatible with AC:WW+ / acww-3ds).\n    Visual & Battery Defaults: Set default MSAA to 2x and default GPU clock to 166 MHz for cleaner image quality and better battery life out of the box (existing config.ini files keep their saved settings)."
-  },
-  {
-    "id": "autoplugin-rt3",
-    "tid": "RTAP00001",
-    "n": "AutoPlugin Rt:3rd",
-    "d": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.",
-    "ld": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.\n\nHow to use it:\n- Copy ur0:tai/config.txt to a PC, then open the app\n- Open Vita plugins, choose one and press Square to install it\n- Press Select on an installed plugin to turn it on or off\n- Restart the Vita when you have finished: the app checks for conflicts first\n- If the Vita does not start, turn it on holding L, open the app and choose Vita plugins > Restore the previous config.txt\n\nWhat it does:\n- Plugins by category and by game, with their date, parts, conflicts and firmware\n- Backup and profiles of config.txt, and an undo for updates\n- SD2Vita, screen and speed, boot animations and sounds, Quick Menu\n- Apps, saves and useless files, in 11 languages\n- Tai Zeppelin, RtLiveArea and SettingsDeploy are in the plugin list\n\nBased on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0). Used on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.1.2 has only passed tests on a PC. Written with the help of AI.",
-    "aids": [
-      "silvercrow"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "system",
-      "quality-of-life"
-    ],
-    "v": "3.1.2",
-    "vd": "2026-12-28",
-    "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
-    "sz": 9284946,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_02.png",
-      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.2/AutoPluginRt3-v3.1.2-standard.vpk",
-        "sz": 9284946,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
-      },
-      {
-        "t": "Documentation",
-        "n": "User guide",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/docs/GUIDE.md"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
-      }
-    ],
-    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.2"
   },
   {
     "id": "bejeweled3-xbox360ver-vita-port",
@@ -1046,7 +1085,7 @@
     "tid": "TAIZEPPELIN",
     "n": "Tai Zeppelin",
     "d": "A recovery menu that opens before the other plugins, so the Vita can start even when one of them stops it.",
-    "ld": "A recovery menu that opens before the other plugins, so the Vita can start even when one of them stops it.\n\nHow to start it:\n- Turn on or restart the Vita and hold Square: the graphic menu opens\n- Hold R + Square instead for the text menu\n- If a plugin stopped the last start, the menu opens by itself and after 20 seconds goes on without that plugin\n- To change the buttons, use Options in the menu, or AutoPlugin Rt:3rd\n\nWhat you can do there:\n- Start without plugins, leave one out, or turn it off in config.txt\n- Files: copy, move, rename and delete before the plugins load\n- Memory and SD: choose what goes on ux0:, check a card that the Vita wants to format, use the memories as a USB drive on a PC\n- Read the report of every start, with the reason next to what failed\n\nUsed on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.0.1 has only passed tests on a PC. Written with the help of AI.",
+    "ld": "A recovery menu that opens before the other plugins, so the Vita can start even when one of them stops it.\n\nHow to start it:\n- Turn on or restart the Vita and hold Square: the graphic menu opens\n- Hold R + Square instead for the text menu\n- If a plugin stopped the last start, the menu opens by itself and after 20 seconds goes on without that plugin\n- To change the buttons, use Options in the menu, or AutoPlugin Rt:3\n\nWhat you can do there:\n- Start without plugins, leave one out, or turn it off in config.txt\n- Files: copy, move, rename and delete before the plugins load\n- Memory and SD: choose what goes on ux0:, check a card that the Vita wants to format, use the memories as a USB drive on a PC\n- Read the report of every start, with the reason next to what failed\n\nUsed on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 2.0.1 has only passed tests on a PC. Written with the help of AI.",
     "aids": [
       "silvercrow"
     ],
@@ -3072,44 +3111,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "hemaris",
-    "tid": "HEMARIS",
-    "n": "Hemaris",
-    "d": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account.",
-    "ld": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account via user/password on the login screen.\n\nFeatures:\n\nBluetooth keyboard support - when connect on-screen keyboard is invisible\nFull navigation with keyboard, see settings for shortcuts\nNavigate all your servers/channels, message emoji reactions, and send messages.",
-    "aids": [
-      "ashex"
-    ],
-    "cid": "networking",
-    "sids": [
-      "client",
-      "social-networks"
-    ],
-    "v": "0.3.3",
-    "vd": "2026-12-25",
-    "req": "Enough space to install and cache media along with an internet connection.",
-    "sz": 5242880,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "v0.3.1",
-        "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5izn6o5pglx",
-        "sz": 5138022,
-        "rec": true
-      }
-    ],
-    "ic": "https://hemaris.kandake.africa/icon0.png",
-    "ss": [
-      "https://hemaris.kandake.africa/screenshots/sign-in.png",
-      "https://hemaris.kandake.africa/screenshots/rich-text.png",
-      "https://hemaris.kandake.africa/screenshots/chat.png"
-    ],
-    "sn": "Tangled",
-    "su": "https://tangled.org/kandake.africa/Hemaris",
-    "rp": "https://tangled.org/kandake.africa/Hemaris/tags"
   },
   {
     "id": "implosion-never-lose-hope",
