@@ -1,9 +1,9 @@
 {
   "id": "autoplugin-rt3",
   "tid": "RTAP00001",
-  "n": "AutoPlugin Rt:3rd",
+  "n": "AutoPlugin Rt:3",
   "d": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.",
-  "ld": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.\n\nHow to use it:\n- Copy ur0:tai/config.txt to a PC, then open the app\n- Open Vita plugins, choose one and press Square to install it\n- Press Select on an installed plugin to turn it on or off\n- Restart the Vita when you have finished: the app checks for conflicts first\n- If the Vita does not start, turn it on holding L, open the app and choose Vita plugins > Restore the previous config.txt\n\nWhat it does:\n- Plugins by category and by game, with their date, parts, conflicts and firmware\n- Backup and profiles of config.txt, and an undo for updates\n- SD2Vita, screen and speed, boot animations and sounds, Quick Menu\n- Apps, saves and useless files, in 11 languages\n- Tai Zeppelin, RtLiveArea and SettingsDeploy are in the plugin list\n\nBased on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0). Used on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.1.2 has only passed tests on a PC. Written with the help of AI.",
+  "ld": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.\n\nHow to use it:\n- Copy ur0:tai/config.txt to a PC, then open the app\n- Open Vita plugins, choose one and press Square to install it\n- Press Select on an installed plugin to turn it on or off\n- Restart the Vita when you have finished: the app checks for conflicts first\n- If the Vita does not start, turn it on holding L, open the app and choose Vita plugins > Restore the previous config.txt\n\nWhat it does:\n- Plugins by category and by game, with their date, parts, conflicts and firmware\n- Backup and profiles of config.txt, and an undo for updates\n- SD2Vita, screen and speed, boot animations and sounds, Quick Menu\n- Apps, saves and useless files, in 11 languages\n- Tai Zeppelin, RtLiveArea and SettingsDeploy are in the plugin list\n\nBased on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0). Used on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.1.6 has only passed tests on a PC. Written with the help of AI.",
   "aids": [
     "silvercrow"
   ],
@@ -12,10 +12,10 @@
     "system",
     "quality-of-life"
   ],
-  "v": "3.1.2",
-  "vd": "2026-12-28",
+  "v": "3.1.6",
+  "vd": "2026-12-29",
   "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
-  "sz": 9284946,
+  "sz": 9350477,
   "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/icon0.png",
   "ss": [
@@ -27,8 +27,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.2/AutoPluginRt3-v3.1.2-standard.vpk",
-      "sz": 9284946,
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.1.6/AutoPluginRt3-v3.1.6-standard.vpk",
+      "sz": 9350477,
       "rec": true
     },
     {
@@ -47,5 +47,5 @@
       "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
     }
   ],
-  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.2"
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.6"
 }
