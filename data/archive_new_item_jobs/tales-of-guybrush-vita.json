@@ -19,7 +19,7 @@
     "tales-of-guybrush-vita v1.2.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-29T17:38:57+00:00",
   "source_spec": {
     "automatic": true,
@@ -34,5 +34,6 @@
     "size": 2302014,
     "sha256": "e488af829d98f214eb03369a5539334eb3e8f5a1af76bf0c86a0e23e5b7b5502",
     "creator": "maxxieheart"
-  }
+  },
+  "completed_at": "2026-12-29T17:55:46+00:00"
 }
