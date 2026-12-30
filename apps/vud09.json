@@ -1,0 +1,45 @@
+{
+  "id": "vud09",
+  "tid": "PSDNP0001",
+  "n": "VUD09",
+  "d": "Download files and folders directly to your PS Vita from a link or QR code.",
+  "ld": "Vita Universal Downloader lets you browse GitHub profiles and repositories, open public Google Drive and MediaFire folders, and download files over HTTP or HTTPS. Save favorite links, queue downloads, pause and resume transfers, and extract archives on the console.\n\nIn version 1.0, Gofile supports one file per link. To share several files, put them in a ZIP first. Internet Archive is visible in the app but does not work in this release.",
+  "aids": [
+    "psdroid09"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "downloader",
+    "archive",
+    "qr-scanner"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-29",
+  "req": "Internet connection for downloads. No additional networking plugins required.",
+  "sz": 3068051,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/downloads.jpg",
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/github.jpg",
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/livearea.jpg"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Psdroid09/VUD09/releases/download/v1.0/VUD09-1.0.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Psdroid09/VUD09"
+    },
+    {
+      "t": "Documentation",
+      "n": "Release notes",
+      "u": "https://github.com/Psdroid09/VUD09/releases/tag/v1.0"
+    }
+  ]
+}
