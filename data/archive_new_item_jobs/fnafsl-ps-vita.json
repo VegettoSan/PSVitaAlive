@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafsl-ps-vita/c84f39c0caa159e27f16803181636c4a3097027c79e8f08935f4bc9feb306e8b.png": "shot_01.png"
   },
   "attempted": [
-    "fnafsl-ps-vita v1.0.0.vpk"
+    "fnafsl-ps-vita v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-30T19:48:41+00:00",
