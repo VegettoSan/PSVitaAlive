@@ -88,20 +88,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T17:18:49+00:00"
-    },
-    "minerdigdeep-vita": {
-      "version": "00.90",
-      "source_url": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.90/MinerDigDeepVita-00.90.vpk",
-      "archive_identifier": "psvitaalive-minerdigdeep-vita",
-      "filename": "minerdigdeep-vita v00.90.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-30T19:31:13+00:00",
-      "size_bytes": 3068704,
-      "title_id": "MINE00001",
-      "sha256": "99e960c9a6377d1416a63f152455a5004b0f679a997791ba63013a9f4e18276c",
-      "md5": "b1310ed2fa41cca1342d921aefa87180",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
