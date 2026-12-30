@@ -1,0 +1,74 @@
+{
+  "app_id": "hl2-the-orange-box",
+  "identifier": "psvitaalive-hl2-the-orange-box-hltftob00",
+  "source_url": "https://github.com/Barabbo/TheOrangeBox_PsVita/releases/download/v0.4.0/HL2_OrangeBox_beta4.vpk",
+  "files": {
+    "hl2-the-orange-box v0.4.0.vpk": {
+      "size": 145218869,
+      "md5": "72a717ba72ad5d676f6a51821aedf6a7",
+      "sha256": "fc03980061488d96b0f84166330ab0101accc9972e1f56b24792e34359b1163a"
+    },
+    "icon0.png": {
+      "size": 16517,
+      "md5": "811a40fed5807e4569596b19430bfdb9",
+      "sha256": "6667550f8c07a29ad1a3958e0d1901a0bdacb0fc900763a62d28fcfdc9b77f78"
+    },
+    "shot_01.png": {
+      "size": 843333,
+      "md5": "380c916d9a7040924242be1a5cb12a6f",
+      "sha256": "e7f7bb4dedf40e46be74feca52486e90d81861c097de86da4600cda648d2d82a"
+    },
+    "shot_02.png": {
+      "size": 836593,
+      "md5": "e8833210c9c7bda51ac8fc35ceab61d8",
+      "sha256": "eeeea25f7cc5c28c3702ca17bdf89e39e8365d3f91d6f96614e8240d2c2137ab"
+    },
+    "shot_03.png": {
+      "size": 676110,
+      "md5": "fcd01cd33753359f9372565a4dfd5114",
+      "sha256": "8eeb214ccf029fbf7aa3381bec969050fd3e1acb60c0abf8c8ef011a4aff7323"
+    },
+    "shot_04.png": {
+      "size": 785251,
+      "md5": "6000581dc1c8283d7dad3174c42d34fd",
+      "sha256": "a9dfa62add650f674d04f74b06b94a0195e09e0643ab8b1376feab0025925c02"
+    },
+    "shot_05.png": {
+      "size": 816547,
+      "md5": "81fd702f19616df1fb68811c35e42bf2",
+      "sha256": "14a7b65ca2b19c7faffcb3a9fee016f4539f6c0331bf632a40969a81339837c0"
+    },
+    "SOURCES.txt": {
+      "size": 908,
+      "md5": "a7f6ce6527db06def93161e71715093d",
+      "sha256": "5762a175065262bce73c1a4fdf165518a22b6b2c4114e6415cbb8358f6311a6a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/banner.png": "shot_01.png",
+    "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/half-life-2.png": "shot_02.png",
+    "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/episode-one.png": "shot_03.png",
+    "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/episode-two.png": "shot_04.png",
+    "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/portal.png": "shot_05.png"
+  },
+  "attempted": [
+    "hl2-the-orange-box v0.4.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T03:52:02+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "HLTFTOB00",
+    "name": "HL2 - The Orange Box",
+    "search_title": "HL2 - The Orange Box",
+    "version": "0.4.0",
+    "repo": "Barabbo/TheOrangeBox_PsVita",
+    "tag": "v0.4.0",
+    "asset": "HL2_OrangeBox_beta4.vpk",
+    "url": "https://github.com/Barabbo/TheOrangeBox_PsVita/releases/download/v0.4.0/HL2_OrangeBox_beta4.vpk",
+    "size": 145218869,
+    "sha256": "fc03980061488d96b0f84166330ab0101accc9972e1f56b24792e34359b1163a",
+    "creator": "Barabbo"
+  }
+}
