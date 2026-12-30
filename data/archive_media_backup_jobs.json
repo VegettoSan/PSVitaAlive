@@ -72,6 +72,18 @@
         "sha256": "3baf5015ed035a3d483e88f6c537ca992c69926916d99f98c81781daa712c255"
       },
       "created_at": "2026-12-30T03:58:12+00:00"
+    },
+    "a80c5a9473179fcd12197b487e6b76ed091c146e7ef6f81e954b116dd5d13e41": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_a7faf407ffd4303bb50b71702b835f2cd7baffebb363581e0f01c5dddf1b86ca.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png",
+      "info": {
+        "size": 481976,
+        "md5": "07509c09a96040aee7a6794df014a922",
+        "sha256": "a7faf407ffd4303bb50b71702b835f2cd7baffebb363581e0f01c5dddf1b86ca"
+      },
+      "created_at": "2026-12-30T03:58:17+00:00"
     }
   },
   "completed": {
