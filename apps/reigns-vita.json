@@ -1,0 +1,40 @@
+{
+  "id": "reigns-vita",
+  "tid": "RGNS00001",
+  "n": "Reigns",
+  "d": "Portage non officiel et gratuit de Reigns pour PS Vita, à partir de votre propre APK",
+  "ld": "Portage non officiel et gratuit de *Reigns*, le jeu de cartes de Nerial édité par Devolver Digital, pour PS Vita. Le jeu ne tourne pas dans un émulateur : son moteur a été réécrit pour la console, et il lit les images, les sons et les textes de **votre** copie Android.",
+  "aids": [
+    "codingt0m"
+  ],
+  "cid": "ports",
+  "sids": [
+    "card"
+  ],
+  "req": "- No game files are provided. You need your own copy of Reigns for Android, version 2.0.88, as an APK. Without it, the port shows a message and stops there.\n- Enable Unsafe Homebrew ticked in the HENkaku settings;\n- Copy your APK to ux0:data/Reigns/ (create the folder if it does not exist). Its name does not matter. If your copy is split into several .apk files, copy them all.\n- A message is shown: it says what is wrong (missing APK, wrong version, incomplete copy or full memory card). Fix it, then press Cross to retry.\n- Your save is the file ux0:data/Reigns/save.json. Keep a copy before deleting this folder. To uninstall everything, delete the bubble, then the ux0:data/Reigns/ folder.\n- They require the NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm) plugin. Without it, the game works, but without trophies.\n- Copy NoTrpDrm.suprx to ur0:tai/.\n- l'option « Activer les homebrews non sûrs » (Enable Unsafe Homebrew) cochée dans les réglages HENkaku ;",
+  "st": "Archive",
+  "v": "1.1.1",
+  "vd": "2026-12-27",
+  "sz": 2082581,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/7f2a6520119be9ccb3d2d0d7d3ed1ca606fbfd0e9cafdc7bc6db1d35955e30f4.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/01e24788dfc3f8e8810025d50257deee820e03ee797a490159ca403e75bad28f.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1512252463",
+  "su": "https://github.com/codingt0m/reigns-vita",
+  "rp": "https://github.com/codingt0m/reigns-vita/releases/tag/v1.1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/codingt0m/reigns-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/codingt0m/reigns-vita/releases/download/v1.1.1/Reigns-Vita-v1.1.1.vpk",
+      "rec": true
+    }
+  ]
+}

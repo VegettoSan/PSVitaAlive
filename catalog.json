@@ -273,7 +273,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.5.1/VitaTube.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.5.1.vpk",
         "rec": true
       }
     ]
@@ -2501,6 +2501,50 @@
     "st": "Legacy"
   },
   {
+    "id": "driver-pl-vita",
+    "tid": "DPLR00001",
+    "n": "Driver PL Vita",
+    "d": "Driver: Parallel Lines (Xbox, 2006) running natively on the PS Vita. Bring your own game files.",
+    "ld": "The original Xbox game from 2006, running natively on the PS Vita. Release 0.9.1 : the steering wheel fixed, and an optional HD look",
+    "aids": [
+      "chazzarchibald-ops"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install driver-pl-vita-0.9.1.vpk with VitaShell over 0.9. Your saves, settings and game files stay as they are.\n- You need your own copy of the game. No game files are included here, and none will be.\n- The processor at 500 MHz, with PSVshell (https://github.com/Electry/PSVshell) or another overclocking plugin of your choice. ([How to set it](docs/INSTALL.md#2-the-plugins))\n- Take the game files out of your disc image with our Windows program DPLVitaFiles.exe, also on the releases page (https://github.com/chazzarchibald-ops/driver-pl-vita/releases), or by hand with an Xbox disc tool such as extract-xiso (https://github.com/XboxDev/extract-xiso). ([Both ways](docs/INSTALL.md#4-prepare-the-game-files))\n- Copy the prototype's driver4.L00 to driver4.L07 into ux0:data/DPLVita/proto/, next to the lists. They take 3 GB.\n- The VPK has no game files, so you have to make them from your own disc image. DPL Vita Files (DPLVitaFiles.exe, on the releases page (https://github.com/chazzarchibald-ops/driver-pl-vita/releases)) does that for you.\n- Afterwards you copy the folder DPLVita to ux0:data/ on the Vita.\n- Copy PSVshell.skprx and CapUnlocker.skprx to ur0:tai/.\n- AutoPlugin 2 (https://github.com/ONElua/AutoPlugin2) can also install both from a menu. Use only one overclocking plugin at a time. PSVshellPlus has more files; follow its own page.\n- If you will copy the game files by hand, start it once now. It makes the folders game and proto in ux0:data/DPLVita/, says that the game files are missing, and can be closed again. In proto it also puts six small lists, which tell the port where each song, video and line of the prototype is. Release 0.9 needed a separate zip for this; it is no longer used.\n- DPLVitaFiles.exe, from the releases page (https://github.com/chazzarchibald-ops/driver-pl-vita/releases), makes the folder for the Vita from your own disc images. It checks that they are the right versions and checks every file it writes. It needs Windows 10 or 11, contains no game files and downloads nothing.\n- Copy these 11 files from retail to ux0:data/DPLVita/game/ on the Vita: default.xbe, driver4.img, and driver4.L00 to driver4.L08.",
+    "st": "Archive",
+    "v": "0.9.1",
+    "vd": "2026-12-27",
+    "sz": 22276285,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/1df75e4f6cf56f73604055bb7b4e89c2dd34cc1c275b44e2dc90da91168ecc55.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/4ee9bb19c6787b013af7686c7cc585e114748f7018ad2401598f8abf4e926e9f.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/f8e385ed4023db7da8ff8ee977cde4a955384224f59c55de89e1127bd5dab021.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/674ea2e1d37e4800eab62fe2b33fce05f8557d5fec60fb17eeec3d49ed838522.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/7fd9cc6de2424932b2ee1d7188ed1745ccc2edcc6c905b04c40dc58e357bc8af.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/6c3540fac25bf42a02265c0eaf7f899eb80e289f833d99fde70f9a84ab53c58e.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1510961848",
+    "su": "https://github.com/chazzarchibald-ops/driver-pl-vita",
+    "rp": "https://github.com/chazzarchibald-ops/driver-pl-vita/releases/tag/v0.9.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/chazzarchibald-ops/driver-pl-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/chazzarchibald-ops/driver-pl-vita/releases/download/v0.9.1/driver-pl-vita-0.9.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gamenexumvita",
     "tid": "GNXV00001",
     "n": "GameNexumVita",
@@ -2902,6 +2946,46 @@
     "sn": "GitHub",
     "su": "https://github.com/hypnomalice/Pokemon-Channel-Vita",
     "rp": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/tag/v1.0"
+  },
+  {
+    "id": "reigns-vita",
+    "tid": "RGNS00001",
+    "n": "Reigns",
+    "d": "Portage non officiel et gratuit de Reigns pour PS Vita, à partir de votre propre APK",
+    "ld": "Portage non officiel et gratuit de *Reigns*, le jeu de cartes de Nerial édité par Devolver Digital, pour PS Vita. Le jeu ne tourne pas dans un émulateur : son moteur a été réécrit pour la console, et il lit les images, les sons et les textes de **votre** copie Android.",
+    "aids": [
+      "codingt0m"
+    ],
+    "cid": "ports",
+    "sids": [
+      "card"
+    ],
+    "req": "- No game files are provided. You need your own copy of Reigns for Android, version 2.0.88, as an APK. Without it, the port shows a message and stops there.\n- Enable Unsafe Homebrew ticked in the HENkaku settings;\n- Copy your APK to ux0:data/Reigns/ (create the folder if it does not exist). Its name does not matter. If your copy is split into several .apk files, copy them all.\n- A message is shown: it says what is wrong (missing APK, wrong version, incomplete copy or full memory card). Fix it, then press Cross to retry.\n- Your save is the file ux0:data/Reigns/save.json. Keep a copy before deleting this folder. To uninstall everything, delete the bubble, then the ux0:data/Reigns/ folder.\n- They require the NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm) plugin. Without it, the game works, but without trophies.\n- Copy NoTrpDrm.suprx to ur0:tai/.\n- l'option « Activer les homebrews non sûrs » (Enable Unsafe Homebrew) cochée dans les réglages HENkaku ;",
+    "st": "Archive",
+    "v": "1.1.1",
+    "vd": "2026-12-27",
+    "sz": 2082581,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/7f2a6520119be9ccb3d2d0d7d3ed1ca606fbfd0e9cafdc7bc6db1d35955e30f4.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/01e24788dfc3f8e8810025d50257deee820e03ee797a490159ca403e75bad28f.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1512252463",
+    "su": "https://github.com/codingt0m/reigns-vita",
+    "rp": "https://github.com/codingt0m/reigns-vita/releases/tag/v1.1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/codingt0m/reigns-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/codingt0m/reigns-vita/releases/download/v1.1.1/Reigns-Vita-v1.1.1.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "shadow-fight-2",
