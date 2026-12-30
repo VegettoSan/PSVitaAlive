@@ -13,9 +13,9 @@
   ],
   "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
   "st": "Archive",
-  "v": "1.05",
-  "vd": "2026-12-29",
-  "sz": 2678158,
+  "v": "1.06",
+  "vd": "2026-12-30",
+  "sz": 2680163,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.05/PukeyVita.vpk",
+      "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.06/PukeyVita.vpk",
       "rec": true
     }
   ]

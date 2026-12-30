@@ -11,10 +11,10 @@
   "sids": [
     "adventure"
   ],
-  "v": "v.1.11",
-  "vd": "2026-08-12",
+  "v": "2.0",
+  "vd": "2026-12-30",
   "req": "Game Data Files: Android",
-  "sz": 3441189,
+  "sz": 9739113,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-minecraft-story-mode/icon0.png",
   "ss": [
@@ -28,7 +28,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-minecraft-story-mode/minecraft-story-mode.vpk",
+      "u": "https://github.com/LeZergan/mcsm-vita/releases/download/v2.0/MCSM-2.0.vpk",
       "rec": true
     },
     {

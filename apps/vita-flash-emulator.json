@@ -13,9 +13,9 @@
   ],
   "req": "- Put your .swf files in ux0:data/FlashGames/ (subfolders work), or find some in Explore (R in the library).\n- Requires a Vita with HENkaku / Ensō; Explore also needs Wi-Fi. Saves, settings and log.txt live in ux0:data/rufflevita/. Please attach log.txt to bug reports.\n- You need a PS Vita (or PS TV) running HENkaku / Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- Create the folder ux0:data/FlashGames/ and put your .swf files in it.\n- Press R in the library to open Explore: about 6,500 Flash games from the Internet Archive (https://archive.org/details/softwarelibrary_flash_games)'s Flash games collection. It needs Wi-Fi.\n- ✕ downloads the game into ux0:data/FlashGames/, where it shows up in the library. ✕ again cancels the download, and on a game you already have it starts playing.",
   "st": "Archive",
-  "v": "1.4.0",
-  "vd": "2026-11-29",
-  "sz": 9722231,
+  "v": "1.5.0",
+  "vd": "2026-12-30",
+  "sz": 10389623,
   "ic": "https://archive.org/download/psvitaalive-vita-flash-emulator/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-vita-flash-emulator/vita-flash-emulator%20v1.4.0.vpk",
+      "u": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.5.0/rufflevita.vpk",
       "rec": true
     }
   ]

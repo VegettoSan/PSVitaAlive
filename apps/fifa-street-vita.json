@@ -11,17 +11,17 @@
   "sids": [
     "sports"
   ],
-  "v": "1.1",
-  "vd": "2026-12-28",
+  "v": "1.1.1",
+  "vd": "2026-12-30",
   "req": "- The files of your own FIFA Street for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- For the best speed: 500 MHz and CapUnlocker",
-  "sz": 7839968,
+  "sz": 7839699,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/fifa-street-vita%20v1.1.vpk",
-      "sz": 7839968,
+      "u": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.1.1/fifa-street-vita-1.1.1.vpk",
+      "sz": 7839699,
       "rec": true
     },
     {
