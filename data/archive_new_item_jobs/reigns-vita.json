@@ -1,0 +1,50 @@
+{
+  "app_id": "reigns-vita",
+  "identifier": "psvitaalive-reigns-vita-rgns00001",
+  "source_url": "https://github.com/codingt0m/reigns-vita/releases/download/v1.1.1/Reigns-Vita-v1.1.1.vpk",
+  "files": {
+    "reigns-vita v1.1.1.vpk": {
+      "size": 2082581,
+      "md5": "b887b6b8b5812d2b51ded48986a50f86",
+      "sha256": "cb574e8c9f90d3d7704333a626edeffd91f20dc0ef57558beb1ccda8a9c24fbf"
+    },
+    "icon0.png": {
+      "size": 6204,
+      "md5": "8e04757433527c430c467cea9cf36f60",
+      "sha256": "7f2a6520119be9ccb3d2d0d7d3ed1ca606fbfd0e9cafdc7bc6db1d35955e30f4"
+    },
+    "shot_01.png": {
+      "size": 27954,
+      "md5": "4c6834b645b19341a160a9d4e26f79fc",
+      "sha256": "01e24788dfc3f8e8810025d50257deee820e03ee797a490159ca403e75bad28f"
+    },
+    "SOURCES.txt": {
+      "size": 645,
+      "md5": "339b58a25548d4366c44046c54a2cecb",
+      "sha256": "4e0ff75af3df96571e63105c813a1d3ef6bc899651daeb106283a6376fd25ab0"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/7f2a6520119be9ccb3d2d0d7d3ed1ca606fbfd0e9cafdc7bc6db1d35955e30f4.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/01e24788dfc3f8e8810025d50257deee820e03ee797a490159ca403e75bad28f.png": "shot_01.png"
+  },
+  "attempted": [
+    "reigns-vita v1.1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T11:53:01+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RGNS00001",
+    "name": "Reigns",
+    "search_title": "Reigns",
+    "version": "1.1.1",
+    "repo": "codingt0m/reigns-vita",
+    "tag": "v1.1.1",
+    "asset": "Reigns-Vita-v1.1.1.vpk",
+    "url": "https://github.com/codingt0m/reigns-vita/releases/download/v1.1.1/Reigns-Vita-v1.1.1.vpk",
+    "size": 2082581,
+    "sha256": "cb574e8c9f90d3d7704333a626edeffd91f20dc0ef57558beb1ccda8a9c24fbf",
+    "creator": "tom"
+  }
+}
