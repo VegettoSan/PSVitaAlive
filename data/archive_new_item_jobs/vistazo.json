@@ -1,0 +1,74 @@
+{
+  "app_id": "vistazo",
+  "identifier": "psvitaalive-vistazo-vstz00001",
+  "source_url": "https://github.com/Dexlei/Vistazo/releases/download/v1.17/Vistazo-1.17.vpk",
+  "files": {
+    "vistazo v1.17.vpk": {
+      "size": 2869361,
+      "md5": "82d79553acc3c5de9c8bac970b35a0ee",
+      "sha256": "a23bb4ddd4ace8c77ef0c62c97bc3bb708a18d2b86fabd2ae1d2e74533077db8"
+    },
+    "icon0.png": {
+      "size": 4359,
+      "md5": "616aefbef35fdd2b53dae58969ba80bc",
+      "sha256": "ebbf178334be17d16a71855040bc4a6ef6a2a7e5181f9f154bcec44021a9cbd3"
+    },
+    "shot_01.png": {
+      "size": 509924,
+      "md5": "2fe2e148ebb2990c2f5b2d76aeed99bd",
+      "sha256": "9b2deaa051f80ee9962f840f3f7567a2a976836d615ae3d441740d040d03a5e8"
+    },
+    "shot_02.png": {
+      "size": 305266,
+      "md5": "a64bceb7e3341e1d8f13e6c1fa48428e",
+      "sha256": "9afe4e3138fc2ea82fffd9a66c877fff60da0c9fac0b6b2b8f1deac26272802d"
+    },
+    "shot_03.png": {
+      "size": 601612,
+      "md5": "cf8191309be7bb8197e1b38203e5a7c4",
+      "sha256": "9d7e5d794b147f620773160ba329b44ac61213a914c36a3e666bfef99a2ea526"
+    },
+    "shot_04.png": {
+      "size": 403469,
+      "md5": "77d0b5f80e1e4bd52d85c01e2d43de77",
+      "sha256": "36b3f4d6e8cb046dbc1201a36b7643bff6b002e419310df7d119c8518b4d042d"
+    },
+    "shot_05.png": {
+      "size": 181520,
+      "md5": "efc68d54c2b87e30c65e301f9df7d1e6",
+      "sha256": "b6c5e8b8601065f9c3f88d74543d48c9bffdabe9f91d1c2eb9d4cd4162498716"
+    },
+    "SOURCES.txt": {
+      "size": 787,
+      "md5": "b07115f4ff58cfe2b89757e58a2d659d",
+      "sha256": "f1361a8598df24f7a8c39f3cf5831ed718592e070373a86364ff3f15d55e2bf6"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Dexlei/Vistazo/main/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/buscar.png": "shot_01.png",
+    "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/video.png": "shot_02.png",
+    "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/canal.png": "shot_03.png",
+    "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/mas-videos.png": "shot_04.png",
+    "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/listas.png": "shot_05.png"
+  },
+  "attempted": [
+    "vistazo v1.17.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T03:46:56+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VSTZ00001",
+    "name": "Vistazo",
+    "search_title": "Vistazo",
+    "version": "1.17",
+    "repo": "Dexlei/Vistazo",
+    "tag": "v1.17",
+    "asset": "Vistazo-1.17.vpk",
+    "url": "https://github.com/Dexlei/Vistazo/releases/download/v1.17/Vistazo-1.17.vpk",
+    "size": 2869361,
+    "sha256": "a23bb4ddd4ace8c77ef0c62c97bc3bb708a18d2b86fabd2ae1d2e74533077db8",
+    "creator": "Dexlei"
+  }
+}
