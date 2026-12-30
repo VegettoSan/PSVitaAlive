@@ -1,0 +1,68 @@
+{
+  "app_id": "crunchvita",
+  "identifier": "psvitaalive-crunchvita-crvt00001",
+  "source_url": "https://github.com/vitaenterprise/crunchvita/releases/download/v0.9.0/crunchvita-0.9.0.vpk",
+  "files": {
+    "crunchvita v0.9.0.vpk": {
+      "size": 3533160,
+      "md5": "99359c3ac3040a54f602e96b0dec2370",
+      "sha256": "bb7bd8f9ed023d7aa42fc2f9e04f4b895d59c02813aacecb3853d1f1a5726be0"
+    },
+    "icon0.png": {
+      "size": 3769,
+      "md5": "8c5258f26bca7635c087c88f25d302c0",
+      "sha256": "8a15477391bc644b486d06352295096c930e8e0f777ff198e172fb6e64d14138"
+    },
+    "shot_01.jpg": {
+      "size": 104669,
+      "md5": "68af97f7b9d66951a7ff3dc8af968469",
+      "sha256": "0304660323eefb29b6ead2bab40a9438dffac90c7d27e5f74a5f154b59a485e6"
+    },
+    "shot_02.jpg": {
+      "size": 65806,
+      "md5": "ac071cb61a091c609518b36b96aa07af",
+      "sha256": "6844c279b9bb2717f27e4d380c79c6cdaa56b2b910fbf8dafe20e84528ba221a"
+    },
+    "shot_03.jpg": {
+      "size": 55004,
+      "md5": "79a156b3e346d6caff061a42ab86a9cd",
+      "sha256": "373f37b6eb558b0245ab328c8a1fdd4dbec84e54fd43c177f7dc1cfb3b4ab1d4"
+    },
+    "shot_04.jpg": {
+      "size": 34766,
+      "md5": "075285536ca4ea820bd119cad5bba6ac",
+      "sha256": "62a7d47d8ba6710ba3c3134efc9d20448264c3b0d9e9ec73377354a1993ee174"
+    },
+    "SOURCES.txt": {
+      "size": 836,
+      "md5": "19121309c420e507119094bfe8094cde",
+      "sha256": "7245a4065db1732360ff5f60921706d0d70bc84a8945b8bbae93212966da06d3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/details.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/keyboard.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/setup.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/settings.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "crunchvita v0.9.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T12:15:17+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CRVT00001",
+    "name": "CrunchVita",
+    "search_title": "CrunchVita",
+    "version": "0.9.0",
+    "repo": "vitaenterprise/crunchvita",
+    "tag": "v0.9.0",
+    "asset": "crunchvita-0.9.0.vpk",
+    "url": "https://github.com/vitaenterprise/crunchvita/releases/download/v0.9.0/crunchvita-0.9.0.vpk",
+    "size": 3533160,
+    "sha256": "bb7bd8f9ed023d7aa42fc2f9e04f4b895d59c02813aacecb3853d1f1a5726be0",
+    "creator": "vitaenterprise"
+  }
+}
