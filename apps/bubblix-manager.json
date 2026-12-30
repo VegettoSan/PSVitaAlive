@@ -16,9 +16,9 @@
   "v": "1.02",
   "vd": "2026-12-25",
   "sz": 3887367,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bubblix-manager/386d9335f5dab87687595ceeb1c31cc0dce33ab47c20f9008c0bf573d468ba43.png",
+  "ic": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bubblix-manager/9b17aeae4b1f9e95cbdd572176c39c0b1731f4ea6c503e6b3c0c0146d2487932.png"
+    "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1508512844",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.02/BubblixManager.vpk",
+      "u": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/bubblix-manager%20v1.02.vpk",
       "rec": true
     }
   ]
