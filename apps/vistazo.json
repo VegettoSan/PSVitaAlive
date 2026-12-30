@@ -12,16 +12,16 @@
     "video-player",
     "streaming"
   ],
-  "v": "1.17",
-  "vd": "2026-12-26",
+  "v": "1.18",
+  "vd": "2026-12-30",
   "req": "- Wi-Fi connection\n- Correct date and time on the console\n- Optional sign-in: your own free Google API key (see CUENTA.md in the repository)",
-  "sz": 2869361,
+  "sz": 2870133,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Dexlei/Vistazo/releases/download/v1.17/Vistazo-1.17.vpk",
+      "u": "https://github.com/Dexlei/Vistazo/releases/download/v1.18/Vistazo-1.18.vpk",
       "rec": true
     },
     {
