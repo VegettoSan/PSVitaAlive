@@ -88,20 +88,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T17:18:49+00:00"
-    },
-    "minecraft-story-mode": {
-      "version": "2.0",
-      "source_url": "https://github.com/LeZergan/mcsm-vita/releases/download/v2.0/MCSM-2.0.vpk",
-      "archive_identifier": "psvitaalive-minecraft-story-mode",
-      "filename": "minecraft-story-mode v2.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-30T19:34:27+00:00",
-      "size_bytes": 9739113,
-      "title_id": "MCSM00001",
-      "sha256": "4cde4956c31159ec97bb69d11805854e755c19f87072bb2636371e69f3f1961f",
-      "md5": "6f40502e4d0631e62fddc4849164096a",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
