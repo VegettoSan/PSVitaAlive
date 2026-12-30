@@ -84,6 +84,18 @@
         "sha256": "a7faf407ffd4303bb50b71702b835f2cd7baffebb363581e0f01c5dddf1b86ca"
       },
       "created_at": "2026-12-30T03:58:17+00:00"
+    },
+    "16e9e2e69ebd83dd306c81a42a75d9cc59357566df22f0b5f5a2b3c535a1a8d4": {
+      "app_id": "vitatwitch",
+      "identifier": "psvitaalive-vitatwitch",
+      "filename": "media_11772eed89ed775f3db575ac6e916ac17ca342fda83fd14f37999752036fca41.png",
+      "source_url": "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/3-categoria.png",
+      "info": {
+        "size": 507742,
+        "md5": "5bb0bd8dd518b99c894c967b86bdbc16",
+        "sha256": "11772eed89ed775f3db575ac6e916ac17ca342fda83fd14f37999752036fca41"
+      },
+      "created_at": "2026-12-30T04:03:08+00:00"
     }
   },
   "completed": {
