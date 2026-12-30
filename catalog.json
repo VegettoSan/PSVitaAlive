@@ -314,19 +314,19 @@
     "v": "0.9.0",
     "vd": "2026-12-30",
     "sz": 3533160,
-    "ic": "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/sce_sys/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-crunchvita-crvt00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/details.jpg",
-      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/keyboard.jpg",
-      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/setup.jpg",
-      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/settings.jpg"
+      "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_04.jpg"
     ],
     "rp": "https://github.com/vitaenterprise/crunchvita/releases/tag/v0.9.0",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/vitaenterprise/crunchvita/releases/download/v0.9.0/crunchvita-0.9.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-crunchvita-crvt00001/crunchvita%20v0.9.0.vpk",
         "rec": true
       },
       {
@@ -1126,7 +1126,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nyirsh/soundshaper/releases/download/2.0/soundshaper.vpk",
+        "u": "https://archive.org/download/psvitaalive-soundshaper/soundshaper%20v2.0.vpk",
         "rec": true
       }
     ]
@@ -1166,7 +1166,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/klNuno/spotivita/releases/download/v0.2.0/spotivita.vpk",
+        "u": "https://archive.org/download/psvitaalive-spotivita-spotivita/spotivita%20v0.2.0.vpk",
         "rec": true
       }
     ]
@@ -1207,7 +1207,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.4/xfiles-v0.5.4-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.4.vpk",
         "rec": true
       }
     ]
@@ -1238,7 +1238,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gmejia11/UMK3-Vita/releases/download/v1.1/UMK3-Vita.vpk",
+        "u": "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/ultimate-mortal-kombat-3%20v1.1.vpk",
         "sz": 2863871,
         "rec": true
       },
@@ -1301,7 +1301,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.3.2/umdplayer-v1.3.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.3.2.vpk",
         "rec": true
       }
     ]
