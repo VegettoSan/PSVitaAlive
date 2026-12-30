@@ -1176,6 +1176,9 @@
     "DOS1RUKAV": {
       "version": "v.1.0"
     },
+    "DPLR00001": {
+      "version": "0.9.1"
+    },
     "DPRC00001": {
       "version": "0.8.0"
     },
@@ -3614,6 +3617,9 @@
     },
     "RFLM32541": {
       "version": "v.1.0"
+    },
+    "RGNS00001": {
+      "version": "1.1.1"
     },
     "RHMOON001": {
       "version": "1.10"
