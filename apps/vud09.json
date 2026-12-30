@@ -1,0 +1,45 @@
+{
+  "id": "vud09",
+  "tid": "PSDNP0001",
+  "n": "VUD09",
+  "d": "Descarga archivos y carpetas en tu PS Vita con un enlace o código QR. Compatible con Google Drive, MediaFire, GitHub, Gofile y enlaces directos HTTP/HTTPS.",
+  "ld": "Con Vita Universal Downloader puedes explorar perfiles y repositorios de GitHub, abrir carpetas públicas de Google Drive y MediaFire y descargar archivos por HTTP o HTTPS. Guarda enlaces en favoritos, organiza tus descargas en una cola, pausa y reanuda las transferencias y extrae archivos comprimidos desde la consola.\n\nEn la versión 1.0, Gofile permite descargar un solo archivo por enlace. Para compartir varios archivos, comprímelos en un ZIP antes de subirlos. La opción de Internet Archive aparece en la aplicación, pero todavía no funciona en esta versión.",
+  "aids": [
+    "psdroid09"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "downloader",
+    "archive",
+    "qr-scanner"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-29",
+  "req": "Necesitas conexión a internet para descargar archivos. No hace falta instalar plugins de red adicionales.",
+  "sz": 3068051,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/downloads.jpg",
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/github.jpg",
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/livearea.jpg"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Psdroid09/VUD09/releases/download/v1.0/VUD09-1.0.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Psdroid09/VUD09"
+    },
+    {
+      "t": "Documentation",
+      "n": "Notas de la versión",
+      "u": "https://github.com/Psdroid09/VUD09/releases/tag/v1.0"
+    }
+  ]
+}
