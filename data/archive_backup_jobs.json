@@ -88,6 +88,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T17:18:49+00:00"
+    },
+    "minerdigdeep-vita": {
+      "version": "00.90",
+      "source_url": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.90/MinerDigDeepVita-00.90.vpk",
+      "archive_identifier": "psvitaalive-minerdigdeep-vita",
+      "filename": "minerdigdeep-vita v00.90.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-30T19:31:13+00:00",
+      "size_bytes": 3068704,
+      "title_id": "MINE00001",
+      "sha256": "99e960c9a6377d1416a63f152455a5004b0f679a997791ba63013a9f4e18276c",
+      "md5": "b1310ed2fa41cca1342d921aefa87180",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -605,20 +619,20 @@
       "last_status": "BATCH_INTERRUPTED"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-30T17:18:42+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "silent-hill-2",
       "version": "0.8.1",
       "source_url": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
       "queued_at": "2026-12-30T17:04:35+00:00",
       "last_deferred_at": "2026-12-30T17:18:49+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-30T19:31:12+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
