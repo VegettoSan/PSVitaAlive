@@ -17,19 +17,19 @@
   "v": "0.9.0",
   "vd": "2026-12-30",
   "sz": 3533160,
-  "ic": "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/sce_sys/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-crunchvita-crvt00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/details.jpg",
-    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/keyboard.jpg",
-    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/setup.jpg",
-    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/settings.jpg"
+    "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-crunchvita-crvt00001/shot_04.jpg"
   ],
   "rp": "https://github.com/vitaenterprise/crunchvita/releases/tag/v0.9.0",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/vitaenterprise/crunchvita/releases/download/v0.9.0/crunchvita-0.9.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-crunchvita-crvt00001/crunchvita%20v0.9.0.vpk",
       "rec": true
     },
     {
