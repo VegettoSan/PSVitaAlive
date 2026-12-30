@@ -16,9 +16,9 @@
   "v": "0.1",
   "vd": "2026-12-27",
   "sz": 11205884,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/27f48ab0bf2210b92390dd47edde9b8244c5a33e34efd83a5d61f61e6e0409e4.png",
+  "ic": "https://archive.org/download/psvitaalive-vitanetview-vnsf00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/6192a5ea6ed945c285b3e751e0beac0ad258b3f3a0e379bc5904de8cb95f3f83.png"
+    "https://archive.org/download/psvitaalive-vitanetview-vnsf00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1513802199",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/radi7777/VitaNetView/releases/download/v0.1/VitaNetView.vpk",
+      "u": "https://archive.org/download/psvitaalive-vitanetview-vnsf00001/vitanetview%20v0.1.vpk",
       "rec": true
     }
   ]
