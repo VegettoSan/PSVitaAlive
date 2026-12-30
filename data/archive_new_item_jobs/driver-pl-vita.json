@@ -1,0 +1,74 @@
+{
+  "app_id": "driver-pl-vita",
+  "identifier": "psvitaalive-driver-pl-vita-dplr00001",
+  "source_url": "https://github.com/chazzarchibald-ops/driver-pl-vita/releases/download/v0.9.1/driver-pl-vita-0.9.1.vpk",
+  "files": {
+    "driver-pl-vita v0.9.1.vpk": {
+      "size": 22276285,
+      "md5": "7883753e98f13290c35270e638c19813",
+      "sha256": "b7c8b86ba79ce8bac6f7c77484fef8c3e5fec68865e78bde72136351fdb2e427"
+    },
+    "icon0.png": {
+      "size": 3912,
+      "md5": "5f4af271aab2f2422efed5123acdfd61",
+      "sha256": "1df75e4f6cf56f73604055bb7b4e89c2dd34cc1c275b44e2dc90da91168ecc55"
+    },
+    "shot_01.jpg": {
+      "size": 142789,
+      "md5": "f53b60195f6f120feefcba6d650ec911",
+      "sha256": "4ee9bb19c6787b013af7686c7cc585e114748f7018ad2401598f8abf4e926e9f"
+    },
+    "shot_02.jpg": {
+      "size": 113376,
+      "md5": "4b0add995a875621d301b7213c592d40",
+      "sha256": "f8e385ed4023db7da8ff8ee977cde4a955384224f59c55de89e1127bd5dab021"
+    },
+    "shot_03.jpg": {
+      "size": 107134,
+      "md5": "a5206234a5c704feb80b032da3508b94",
+      "sha256": "674ea2e1d37e4800eab62fe2b33fce05f8557d5fec60fb17eeec3d49ed838522"
+    },
+    "shot_04.jpg": {
+      "size": 105824,
+      "md5": "f7b05dea2bad8ff4ed01141259817955",
+      "sha256": "7fd9cc6de2424932b2ee1d7188ed1745ccc2edcc6c905b04c40dc58e357bc8af"
+    },
+    "shot_05.jpg": {
+      "size": 212644,
+      "md5": "80dd839554a1aa0f22c74e706e256c0b",
+      "sha256": "6c3540fac25bf42a02265c0eaf7f899eb80e289f833d99fde70f9a84ab53c58e"
+    },
+    "SOURCES.txt": {
+      "size": 1392,
+      "md5": "9f7ba2de0ecb3db95eb181ba65dbf6be",
+      "sha256": "60fbf1bbc4ba9380ae38466564dec58d12b7d0d984a8f2c6694238548f0821db"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/1df75e4f6cf56f73604055bb7b4e89c2dd34cc1c275b44e2dc90da91168ecc55.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/4ee9bb19c6787b013af7686c7cc585e114748f7018ad2401598f8abf4e926e9f.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/f8e385ed4023db7da8ff8ee977cde4a955384224f59c55de89e1127bd5dab021.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/674ea2e1d37e4800eab62fe2b33fce05f8557d5fec60fb17eeec3d49ed838522.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/7fd9cc6de2424932b2ee1d7188ed1745ccc2edcc6c905b04c40dc58e357bc8af.jpg": "shot_04.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/6c3540fac25bf42a02265c0eaf7f899eb80e289f833d99fde70f9a84ab53c58e.jpg": "shot_05.jpg"
+  },
+  "attempted": [
+    "driver-pl-vita v0.9.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T11:56:43+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DPLR00001",
+    "name": "Driver PL Vita",
+    "search_title": "Driver PL Vita",
+    "version": "0.9.1",
+    "repo": "chazzarchibald-ops/driver-pl-vita",
+    "tag": "v0.9.1",
+    "asset": "driver-pl-vita-0.9.1.vpk",
+    "url": "https://github.com/chazzarchibald-ops/driver-pl-vita/releases/download/v0.9.1/driver-pl-vita-0.9.1.vpk",
+    "size": 22276285,
+    "sha256": "b7c8b86ba79ce8bac6f7c77484fef8c3e5fec68865e78bde72136351fdb2e427",
+    "creator": "chazzarchibald-ops"
+  }
+}
