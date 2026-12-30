@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/01e24788dfc3f8e8810025d50257deee820e03ee797a490159ca403e75bad28f.png": "shot_01.png"
   },
   "attempted": [
-    "reigns-vita v1.1.1.vpk"
+    "reigns-vita v1.1.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-30T11:53:01+00:00",
