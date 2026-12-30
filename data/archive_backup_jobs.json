@@ -71,7 +71,8 @@
       "sha256": "1976b9159b3f23cd6f1692a1c2f7e394de206eb6f856826dd1c66c7fc6c8ef33",
       "md5": "999083a1b80ae81b4ebf7515956492b8",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-30T17:04:35+00:00"
     }
   },
   "superseded": {
@@ -497,8 +498,112 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-30T12:21:21+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "dqvi-vita",
+      "version": "1.0.1",
+      "source_url": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.1/dqvin.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "silent-hill-2",
+      "version": "0.8.1",
+      "source_url": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "minerdigdeep-vita",
+      "version": "00.90",
+      "source_url": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.90/MinerDigDeepVita-00.90.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "shin-megami-tensei-iv",
+      "version": "00.35",
+      "source_url": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.35/smt4_iv_00.35.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fifa-street-vita",
+      "version": "1.1.1",
+      "source_url": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.1.1/fifa-street-vita-1.1.1.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "minecraft-story-mode",
+      "version": "2.0",
+      "source_url": "https://github.com/LeZergan/mcsm-vita/releases/download/v2.0/MCSM-2.0.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "vita-flash-emulator",
+      "version": "1.5.0",
+      "source_url": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.5.0/rufflevita.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "dinosaurplanetrecomp-vita",
+      "version": "0.8.1",
+      "source_url": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/download/v0.8.1/DinosaurPlanetVita-v0.8.1.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "project-zero",
+      "version": "2.3.0",
+      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.3.0/Project-Zero-EU-25th.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "modernflow",
+      "version": "0.6.8",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.8/modernflow_v0.6.8.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "coverflow-vita",
+      "version": "1.29",
+      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "shin-megami-tensei-digital-devil-saga-1",
+      "version": "r423",
+      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T17:04:35+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
