@@ -1,0 +1,43 @@
+{
+  "id": "the-king-of-fighters-2002-um",
+  "tid": "KOF020001",
+  "n": "The King of Fighters 2002 UM",
+  "d": "Unofficial PlayStation Vita port of The King of Fighters 2002 Unlimited Match (PC).",
+  "ld": "Unofficial PlayStation Vita port of The King of Fighters 2002 Unlimited Match (PC / Steam), powered by VitaRender (an independent PlayStation Vita SceGxm graphics runtime & OpenGL ES 2.0 layer) and pcrecomp (win32hle) with seekable LZ4-HC data archive support and an in-game overlay menu (L + R + SELECT). No commercial game files are included.",
+  "aids": [
+    "papileno"
+  ],
+  "cid": "ports",
+  "sids": [
+    "fighting",
+    "arcade",
+    "source-port"
+  ],
+  "v": "01.00",
+  "vd": "2026-12-30",
+  "req": "- PS Vita or PS TV with HENkaku / Enso (3.60 / 3.65) and Enable unsafe homebrew enabled.\n- libshacccg.suprx in ur0:data/.\n- Your own PC copy of The King of Fighters 2002 Unlimited Match (Steam Build 8463197), packed with tools/prepare_data.py (~523 MB on ux0:data/kof02um/).",
+  "sz": 20066998,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/The%20King%20of%20Fighters%202002%20UM/kof02um.vpk",
+      "sz": 20066998,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/vitarender/vita-ports/tree/main/The%20King%20of%20Fighters%202002%20UM"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/vitarender/vita-ports/main/The%20King%20of%20Fighters%202002%20UM/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot1.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot2.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot3.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot4.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot5.jpg"
+  ]
+}

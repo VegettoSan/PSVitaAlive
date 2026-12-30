@@ -1,0 +1,43 @@
+{
+  "id": "unpacking",
+  "tid": "UNPK00001",
+  "n": "Unpacking",
+  "d": "Unofficial PlayStation Vita port of Unpacking (PC).",
+  "ld": "Unofficial PlayStation Vita port of Unpacking (PC), built on the open-source Unity-compatible runtime xob0t/radical + dn2cpp with the VitaRender (VitaRenderGxmOverlay) overlay — an independent PlayStation Vita SceGxm graphics runtime & OpenGL ES 2.0 layer. Features full physical and front-touch controls, native keyboard input, and an in-game overlay menu (L + R + SELECT). No commercial game files are included.",
+  "aids": [
+    "papileno"
+  ],
+  "cid": "ports",
+  "sids": [
+    "puzzle",
+    "casual",
+    "simulation",
+    "source-port"
+  ],
+  "v": "01.00",
+  "vd": "2026-12-28",
+  "req": "- PS Vita or PS TV with HENkaku / Enso (3.60 / 3.65) and Enable unsafe homebrew enabled.\n- libshacccg.suprx in ur0:data/.\n- Your own PC copy of Unpacking (Steam Build 20252641), prepared with tools/prepare_data.py (~420 MB free on ux0:data/unpacking/).",
+  "sz": 18738776,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Unpacking/unpacking.vpk",
+      "sz": 18738776,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/vitarender/vita-ports/tree/main/Unpacking"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Unpacking/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot1.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot2.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot3.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot4.jpg"
+  ]
+}
