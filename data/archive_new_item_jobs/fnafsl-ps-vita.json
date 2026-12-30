@@ -1,0 +1,50 @@
+{
+  "app_id": "fnafsl-ps-vita",
+  "identifier": "psvitaalive-fnafsl-ps-vita-fnsl00001",
+  "source_url": "https://github.com/noxgp/fnafSL_ps_vita/releases/download/v1.0.0/FNaFSL_Vita_v1.0.0.vpk",
+  "files": {
+    "fnafsl-ps-vita v1.0.0.vpk": {
+      "size": 2256117,
+      "md5": "2b80c674018972dbdf07b71da04480de",
+      "sha256": "94bfb2dbafb70c4736d5ba7bcc164d076ee3d01d0f9dbccf85179955f4838c96"
+    },
+    "icon0.png": {
+      "size": 6626,
+      "md5": "be562891d9a82bc0eec3fd829a39d7bd",
+      "sha256": "f68f1be10e7cba72585f4728af487eb3032bca2473aae729fcb5d2187311f211"
+    },
+    "shot_01.png": {
+      "size": 104491,
+      "md5": "981825d4b6a30e583f88a2188279a921",
+      "sha256": "c84f39c0caa159e27f16803181636c4a3097027c79e8f08935f4bc9feb306e8b"
+    },
+    "SOURCES.txt": {
+      "size": 664,
+      "md5": "12bf0532cba9d25fb0642db54709efb7",
+      "sha256": "8965bf46605dd83d259012b1d4adbe4c7c111f4b2af219ae8f1f748dfba5f43a"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafsl-ps-vita/f68f1be10e7cba72585f4728af487eb3032bca2473aae729fcb5d2187311f211.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafsl-ps-vita/c84f39c0caa159e27f16803181636c4a3097027c79e8f08935f4bc9feb306e8b.png": "shot_01.png"
+  },
+  "attempted": [
+    "fnafsl-ps-vita v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T19:48:41+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "FNSL00001",
+    "name": "FNaF Sister Location",
+    "search_title": "FNaF Sister Location",
+    "version": "1.0.0",
+    "repo": "noxgp/fnafSL_ps_vita",
+    "tag": "v1.0.0",
+    "asset": "FNaFSL_Vita_v1.0.0.vpk",
+    "url": "https://github.com/noxgp/fnafSL_ps_vita/releases/download/v1.0.0/FNaFSL_Vita_v1.0.0.vpk",
+    "size": 2256117,
+    "sha256": "94bfb2dbafb70c4736d5ba7bcc164d076ee3d01d0f9dbccf85179955f4838c96",
+    "creator": "noxgp"
+  }
+}
