@@ -1,0 +1,44 @@
+{
+  "id": "horizon-launcher",
+  "tid": "VLCH00001",
+  "n": "Horizon",
+  "d": "Horizon is a custom PS Vita launcher featuring a unified game library, homebrew store, background downloads, automatic updates, and built-in FTP.",
+  "ld": "A custom launcher for PlayStation Vita with a unified library, a homebrew store, and background package management.",
+  "aids": [
+    "iamkuper"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "homebrew-store"
+  ],
+  "req": "- If game data was not extracted, the Install button repeats the extraction.",
+  "st": "Archive",
+  "v": "0.9.2",
+  "vd": "2026-12-19",
+  "sz": 4886936,
+  "ic": "https://archive.org/download/psvitaalive-horizon-launcher/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-horizon-launcher/shot_01.png",
+    "https://archive.org/download/psvitaalive-horizon-launcher/shot_02.png",
+    "https://archive.org/download/psvitaalive-horizon-launcher/shot_03.png",
+    "https://archive.org/download/psvitaalive-horizon-launcher/shot_04.png",
+    "https://archive.org/download/psvitaalive-horizon-launcher/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1499473143",
+  "su": "https://github.com/iamkuper/horizon-launcher",
+  "rp": "https://github.com/iamkuper/horizon-launcher/releases/tag/v0.8.5",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/iamkuper/horizon-launcher"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-horizon-launcher/horizon-launcher%20v0.9.2.vpk",
+      "rec": true
+    }
+  ]
+}

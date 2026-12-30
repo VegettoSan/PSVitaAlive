@@ -1,9 +1,9 @@
 {
   "id": "modernflow",
   "tid": "MODFLWC01",
-  "n": "MODERNFLOW",
-  "d": "ModernFlow C is a native PS Vita game launcher based on RetroFlow and HexFlow. Title ID: MODFLWC01",
-  "ld": "ModernFlow is a native launcher for the PlayStation Vita. It scans your games, shows them as a cover grid with four view styles, and launches them.",
+  "n": "ModernFlow",
+  "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+  "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, Hidden Games category with 4-digit PIN lock, direct Vita/emulator/Adrenaline launching, Visual Artwork Picker (Libretro, local RetroArch thumbnails, RetroFlow, HexFlow, LaunchBox, and SteamGridDB with QR phone key setup), Easy RetroFlow Migration, Crop & Adjust, and built-in plugin management.",
   "aids": [
     "eurycake"
   ],
@@ -11,33 +11,37 @@
   "sids": [
     "launcher"
   ],
-  "req": "- Copy ModernFlow v0.5.2.vpk to the Vita (for example to ux0:).\n- The Vita must run HENkaku / h-encore. The app needs no other files.",
-  "st": "Archive",
-  "v": "0.5.2",
-  "vd": "2026-12-12",
-  "sz": 10062722,
+  "v": "0.6.6",
+  "vd": "2026-12-29",
+  "req": "Not specified",
+  "sz": 14762966,
+  "st": "Verified",
   "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
   "ss": [
-    "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
-    "https://archive.org/download/psvitaalive-modernflow/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
     "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
     "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
   ],
-  "sn": "Orbit",
-  "si": "gh:1491681531",
-  "su": "https://github.com/Eurycake/Modernflow",
-  "rp": "https://github.com/Eurycake/Modernflow/releases/tag/v0.5.2",
   "l": [
-    {
-      "t": "Repository",
-      "n": "GitHub",
-      "u": "https://github.com/Eurycake/Modernflow"
-    },
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.5.2.vpk",
+      "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.6.vpk",
       "rec": true
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.6"
+    },
+    {
+      "t": "Repository",
+      "n": "Repository",
+      "u": "https://github.com/Eurycake/Modernflow"
     }
-  ]
+  ],
+  "rp": "https://github.com/Eurycake/Modernflow/releases",
+  "ua": "2026-12-29T02:19:31+00:00"
 }

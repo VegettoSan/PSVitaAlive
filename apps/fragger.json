@@ -1,0 +1,43 @@
+{
+  "id": "fragger",
+  "tid": "FRAG00001",
+  "n": "Fragger",
+  "d": "The classic Miniclip game, running on PS Vita. It's a port of the Android version (so_loader + vitaGL), with touch controls, full music and sound effects.",
+  "ld": "Fragger is the classic Miniclip grenade-physics game, ported to PS Vita from the Android version with so_loader + vitaGL. Aim with the touch screen, drag to set the angle and power of each throw, and blow up every enemy across 370 levels. All 12 worlds come unlocked: worlds 1–9 (Desert Strike, Lost City, Planet X, Atlantis, Arctic Storm, Heart Attack, HorrorVille, Ancient Times and Honey Bunny) play perfectly with their original phone-format graphics, while worlds 10–12 are included but not playable yet, since their original downloadable packs were lost when Miniclip's servers shut down and they currently use adapted art that doesn't match the terrain. The port includes full music and sound effects, the detonator already unlocked, and 20 level skips plus 20 solutions ready to use from the pause menu (the in-game store is dead, so no more can be bought). Medals are not pre-awarded — you earn them by playing. Menus run a little slow, but gameplay runs at a stable 60 FPS. Requires kubridge, fd_fix and libshacccg.suprx.",
+  "aids": [
+    "lanc3lt"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade",
+    "puzzle"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-26",
+  "req": "Requires the following plugins (installable via AutoPlugin II):\n- kubridge\n- fd_fix\n- libshacccg.suprx\n\nThe data files must be copied to ux0:data/fragger/",
+  "sz": 2107638,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/fragger/fragger.vpk",
+      "sz": 2097152,
+      "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Fragger",
+      "u": "https://archive.org/download/fragger/fragger.zip",
+      "sz": 404750336,
+      "xp": "ux0:data/"
+    }
+  ],
+  "ic": "https://archive.org/download/fragger/icon0.png",
+  "ss": [
+    "https://archive.org/download/fragger/2026-12-26-120339.jpg",
+    "https://archive.org/download/fragger/2026-12-26-120400.jpg",
+    "https://archive.org/download/fragger/2026-12-26-120440.jpg",
+    "https://archive.org/download/fragger/2026-12-26-120449.jpg"
+  ]
+}

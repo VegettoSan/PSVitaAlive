@@ -1,0 +1,61 @@
+{
+  "app_id": "kodi-vita",
+  "identifier": "psvitaalive-kodi-vita-spdwkodi1",
+  "source_url": "https://github.com/SilverCrow2323/kodi-vita/releases/download/build-11/Kodi_SPDW_build11_public.vpk",
+  "files": {
+    "kodi-vita build-11 -pre-release--97ad474bbef0c2b92c7b0dce.vpk": {
+      "size": 51974817,
+      "md5": "d50f0eafdf8cc2e7ce9ac737ba666528",
+      "sha256": "75278ad25b7c7900faf6a9f2992c57272e9851ad4cd0988843c85eede0b93da9"
+    },
+    "icon0.png": {
+      "size": 4762,
+      "md5": "d34721f397663b1a7749ae84b7f951ff",
+      "sha256": "0118083abd39b739c7dae9d329560f9bc23e012056c6e57382416c08c2b2a3a0"
+    },
+    "shot_01.png": {
+      "size": 329551,
+      "md5": "f7ac90dd1289cce950528fc1a4d8f87c",
+      "sha256": "9e65257c22db724e0ae145d8d232e592343100803d64ac8827602b4167b6527b"
+    },
+    "shot_02.png": {
+      "size": 263137,
+      "md5": "6a7c570276395378565afec82eb8b296",
+      "sha256": "066af51e2940e4c33453c43010ae8aa424cc1f3402b4c2dbdc0a118fb54a7e1b"
+    },
+    "SOURCES.txt": {
+      "size": 837,
+      "md5": "5585b1967096d72585bb4c08a20516e6",
+      "sha256": "a9886cc1e8a76a7f39fe1dfb9f6355b61cbf6e682eec2194a851e3b1b81a7187"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/0118083abd39b739c7dae9d329560f9bc23e012056c6e57382416c08c2b2a3a0.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/9e65257c22db724e0ae145d8d232e592343100803d64ac8827602b4167b6527b.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/kodi-vita/066af51e2940e4c33453c43010ae8aa424cc1f3402b4c2dbdc0a118fb54a7e1b.png": "shot_02.png"
+  },
+  "attempted": [
+    "kodi-vita build-11 -pre-release--97ad474bbef0c2b92c7b0dce.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-28T16:40:09+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SPDWKODI1",
+    "name": "Kodi SPDW",
+    "search_title": "Kodi SPDW",
+    "version": "build-11 (pre-release)",
+    "repo": "SilverCrow2323/kodi-vita",
+    "tag": "build-11",
+    "asset": "Kodi_SPDW_build11_public.vpk",
+    "url": "https://github.com/SilverCrow2323/kodi-vita/releases/download/build-11/Kodi_SPDW_build11_public.vpk",
+    "size": 51974817,
+    "sha256": "75278ad25b7c7900faf6a9f2992c57272e9851ad4cd0988843c85eede0b93da9",
+    "creator": "SilverCrow"
+  },
+  "completed_at": "2026-12-28T23:03:47+00:00"
+}

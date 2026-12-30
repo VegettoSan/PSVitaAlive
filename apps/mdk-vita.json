@@ -1,0 +1,41 @@
+{
+  "id": "mdk-vita",
+  "tid": "MDKR00001",
+  "n": "MDK Vita",
+  "d": "Unofficial fan port of MDK (1997) to the PS Vita, built on mdk-sdl. Needs your own copy of the game.",
+  "ld": "A free fan port of the 1997 PC game MDK to the PlayStation Vita. It's built on mdk-sdl by Marek Draškaba, with the graphics, sound, buttons and file handling redone for the Vita.",
+  "aids": [
+    "supervitakdm"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Some enemies had 10 times too much health. They now have the same health as in the original game. The dogs in the World 3 boss fight were the worst case.\n- Enable Unsafe Homebrew turned on in HENkaku Settings, for the setup step. The game uses it only to\n- libshacccg.suprx in ur0:data. Many Vita homebrew games use it, so you may already have it. It\n- Copy these four folders, with everything in them, to ux0:data/MDK on your Vita:\n- It doesn't offer the setup. Turn on Enable Unsafe Homebrew in HENkaku Settings. The game plays",
+  "st": "Archive",
+  "v": "2.0.22",
+  "vd": "2026-12-27",
+  "sz": 2651390,
+  "ic": "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1513122526",
+  "su": "https://github.com/SuperVitaKDM/mdk-vita",
+  "rp": "https://github.com/SuperVitaKDM/mdk-vita/releases/tag/v2.0.22",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SuperVitaKDM/mdk-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-mdk-vita-mdkr00001/mdk-vita%20v2.0.22.vpk",
+      "rec": true
+    }
+  ]
+}

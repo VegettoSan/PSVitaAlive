@@ -1,0 +1,41 @@
+{
+  "id": "z-vita",
+  "tid": "ZVIT00002",
+  "n": "Z-Vita Setup",
+  "d": "An unofficial native PS Vita port of the PC game *Z* by The Bitmap Brothers (GOG version).",
+  "ld": "An unofficial native PS Vita port of the PC game *Z* by The Bitmap Brothers (GOG version).",
+  "aids": [
+    "paxrisen"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Z-Vita ships no game files and no game code. You need your own copy of the game. A patcher turns\n- Firmware with HENkaku / Ensō, and VitaShell (https://github.com/TheOfficialFloW/VitaShell)\n- Enable Unsafe Homebrew switched on in HENkaku Settings\n- Copy the complete game folder to ux0:data/Z/, so that ux0:data/Z/Z.exe exists.\n- Both players need Z-Vita and their own game files, in the same version.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-25",
+  "sz": 973952,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/z-vita/842df6b208c7d6bcb42fbe6a9ad2a4d0e82a5734cddbbee85bd478ba019e1600.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/z-vita/41b72b6c5b618a2c7a83af5232a8da287c23b2119097ae0cac8d2eccdd0579d3.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/z-vita/23b2e02ec88525a99c740de91ad92aff8704e19ecb26d6be62dadaf9153d8d96.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1511590575",
+  "su": "https://github.com/Paxrisen/z-vita",
+  "rp": "https://github.com/Paxrisen/z-vita/releases/tag/1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Paxrisen/z-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Paxrisen/z-vita/releases/download/1.0/Z-Vita-Info_1.0.vpk",
+      "rec": true
+    }
+  ]
+}

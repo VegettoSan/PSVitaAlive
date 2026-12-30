@@ -1,0 +1,75 @@
+{
+  "app_id": "youvita",
+  "identifier": "psvitaalive-youvita-youv00001",
+  "source_url": "https://github.com/vitaenterprise/youvita/releases/download/v1.0.3/youvita-1.0.3.vpk",
+  "files": {
+    "youvita v1.0.3.vpk": {
+      "size": 7574990,
+      "md5": "bc666af7c299a4a6075c1d2077595eb7",
+      "sha256": "bffdc470a6135ef560e8690fe2b568df4d70665ef49f4f4e07cef53eafa1b2ff"
+    },
+    "icon0.png": {
+      "size": 6147,
+      "md5": "d77de65fe9d502285a99e6412ecd201c",
+      "sha256": "551217416ca628cd9e97a1aee798b05974656ba84430d55276e11c5ac2192650"
+    },
+    "shot_01.jpg": {
+      "size": 113431,
+      "md5": "65d659f59058b8994e7d453ee84b3048",
+      "sha256": "41f938f7b8f14ccd9f34efd9b700e13f57c2e6f19a2ec2e998328bfba680e3e5"
+    },
+    "shot_02.jpg": {
+      "size": 63287,
+      "md5": "bebd14e583955b285b694f774c650706",
+      "sha256": "168a86ff1d9ec9c7bb6d5b05e2c947f750e46a06c51b5b20c5a8453ce8aeaf1b"
+    },
+    "shot_03.jpg": {
+      "size": 54869,
+      "md5": "b50d1f584d2f3c7f9f8f7f6190ba539c",
+      "sha256": "d6e2a8d8c3ccbf0915c1ed280febeee18b133309e8c4510424d6690d6aad57b5"
+    },
+    "shot_04.jpg": {
+      "size": 65772,
+      "md5": "6807856352aa23c5bb9bd12f9b48829c",
+      "sha256": "a483137942c8ad9b06ef9241e1a22f68f9850aa2e8f60982b7fa2f1b805d3e55"
+    },
+    "SOURCES.txt": {
+      "size": 808,
+      "md5": "177ad52613cd4e0fd865de081a157ad9",
+      "sha256": "02937c31feb521e0e51280acef6ad0e78a761499857dc5ed3e12e41c27b79f1f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/player.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/livearea.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/keyboard.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/youvita/main/docs/media/settings.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "youvita v1.0.3.vpk",
+    "icon0.png",
+    "shot_01.jpg",
+    "shot_02.jpg",
+    "shot_03.jpg",
+    "shot_04.jpg",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-29T11:57:16+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "YOUV00001",
+    "name": "YouVita",
+    "search_title": "YouVita",
+    "version": "1.0.3",
+    "repo": "vitaenterprise/youvita",
+    "tag": "v1.0.3",
+    "asset": "youvita-1.0.3.vpk",
+    "url": "https://github.com/vitaenterprise/youvita/releases/download/v1.0.3/youvita-1.0.3.vpk",
+    "size": 7574990,
+    "sha256": "bffdc470a6135ef560e8690fe2b568df4d70665ef49f4f4e07cef53eafa1b2ff",
+    "creator": "vitaenterprise"
+  },
+  "completed_at": "2026-12-29T14:09:35+00:00"
+}

@@ -12,19 +12,17 @@
     "action",
     "source-port"
   ],
+  "v": "01.10",
+  "vd": "2026-12-11",
   "req": "Requires a homebrew-enabled PS Vita with unsafe homebrew enabled, libshacccg.suprx, and your own Steam v1.3.0 copy of Devil May Cry 3 Special Edition. Follow the developer’s README to prepare the data on a PC and copy it to ux0:data/dmc3/.",
+  "sz": 19608371,
   "st": "Verified",
-  "v": "1.00",
-  "vd": "2026-12-08",
-  "sz": 19547548,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png",
-  "su": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://raw.githubusercontent.com/papilenote/vita-ports/9b5a722c150d5380a1c7ba8dcec7a3c69b3cb0a7/Devil%20May%20Cry%203/dmc3.vpk",
-      "sz": 19547548,
+      "u": "https://archive.org/download/devil-may-cry-3-special-edition-ps-vita/dmc3%20v01.10.vpk",
+      "sz": 19608371,
       "rec": true
     },
     {
@@ -43,7 +41,9 @@
       "u": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
     }
   ],
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/catalog-pic0.jpg"
-  ]
+  ],
+  "su": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
 }

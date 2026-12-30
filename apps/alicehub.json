@@ -1,0 +1,44 @@
+{
+  "id": "alicehub",
+  "tid": "ALHB00001",
+  "n": "AliceHub",
+  "d": "开源跨平台 AliceSoft System 1–4 游戏原生运行环境",
+  "ld": "开源跨平台 AliceSoft System 1–4 游戏原生运行环境",
+  "aids": [
+    "tomorrowx6"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- Android: Install the APK, tap the + FAB (or a catalog entry) to import a game, and tap Start Game. Storage can be switched between app-private and shared (Internal Storage → AliceHub) in Settings.",
+  "st": "Archive",
+  "v": "2cfff7c",
+  "vd": "2026-12-18",
+  "sz": 39310551,
+  "ic": "https://archive.org/download/psvitaalive-alicehub-alhb00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_02.png",
+    "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_03.png",
+    "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_04.png",
+    "https://archive.org/download/psvitaalive-alicehub-alhb00001/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1450405552",
+  "su": "https://github.com/TomorrowX6/AliceHub",
+  "rp": "https://github.com/TomorrowX6/AliceHub/releases/tag/2cfff7c",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TomorrowX6/AliceHub"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-alicehub-alhb00001/alicehub%202cfff7c--021922fa910fb8d975d0c7df.vpk",
+      "rec": true
+    }
+  ]
+}

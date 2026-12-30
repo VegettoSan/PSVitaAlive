@@ -1,0 +1,42 @@
+{
+  "id": "worm-embedded",
+  "tid": "JOYR00011",
+  "n": "Worm",
+  "d": "a copter / worm game remake with 5 game modes and a seed system written for embedded systems, consoles and handhelds",
+  "ld": "Worm is a remake of the classic copter / worm game: hold a button to climb, let go to fall, and fly as far as you can through a cave that never ends. This is the 128x128 version of my SDL3 Worm for small handhelds and consoles, with the same five game modes and fixed levels.",
+  "aids": [
+    "joyrider3774"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-27",
+  "sz": 49845,
+  "ic": "https://archive.org/download/psvitaalive-worm-embedded-joyr00011/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-worm-embedded-joyr00011/shot_01.png",
+    "https://archive.org/download/psvitaalive-worm-embedded-joyr00011/shot_02.png",
+    "https://archive.org/download/psvitaalive-worm-embedded-joyr00011/shot_03.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1513284024",
+  "su": "https://github.com/joyrider3774/worm_embedded",
+  "rp": "https://github.com/joyrider3774/worm_embedded/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/joyrider3774/worm_embedded"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-worm-embedded-joyr00011/worm-embedded%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

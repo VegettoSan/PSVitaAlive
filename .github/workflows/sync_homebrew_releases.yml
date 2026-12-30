@@ -121,6 +121,15 @@ jobs:
           set -euo pipefail
           gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/validate.yml/dispatches" -f ref=main
 
+      - name: Trigger preservation after actual catalog updates
+        if: steps.publish.outputs.updated == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --method POST "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=orbit_catalog_preserve_ready
+
       - name: Inspect ZIP release packages without publishing catalog links
         if: github.event_name == 'repository_dispatch' && github.event.client_payload.monitor_repository == 'VegettoSan/PsVita-Homebrews-New-Releases'
         timeout-minutes: 16

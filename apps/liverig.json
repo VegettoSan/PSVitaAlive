@@ -1,0 +1,41 @@
+{
+  "id": "liverig",
+  "tid": "L2DC00001",
+  "n": "Live2D Cubism Sample",
+  "d": "Live2D face tracking software PoC for PS Vita",
+  "ld": "Live2D face tracking software PoC for PS Vita",
+  "aids": [
+    "graphenect"
+  ],
+  "cid": "demos",
+  "sids": [
+    "proof-of-concept"
+  ],
+  "req": "- no data",
+  "st": "Legacy",
+  "v": "0",
+  "vd": "2023-01-17",
+  "sz": 9258566,
+  "ic": "https://archive.org/download/psvitaalive-liverig-l2dc00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-liverig-l2dc00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-liverig-l2dc00001/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:590223470",
+  "su": "https://github.com/GrapheneCt/LiveRig",
+  "rp": "https://github.com/GrapheneCt/LiveRig/releases/tag/v0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/GrapheneCt/LiveRig"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-liverig-l2dc00001/liverig%20v0.vpk",
+      "rec": true
+    }
+  ]
+}

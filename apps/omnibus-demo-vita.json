@@ -16,14 +16,14 @@
   "v": "1.0",
   "vd": "2024-09-02",
   "sz": 36169909,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/omnibus-demo-vita/b58e3f56fd8cf9cbb1300dfc27e924d0117febf676167829a933da0f2bc707d7.png",
+  "ic": "https://archive.org/download/psvitaalive-omnibus-demo-vita/icon0.png",
   "su": "https://github.com/MaloneCZSD/OmnibusVita",
   "rp": "https://github.com/MaloneCZSD/OmnibusVita/releases/tag/Abandonned",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/MaloneCZSD/OmnibusVita/releases/download/Abandonned/OmnibusDemoBuild.vpk",
+      "u": "https://archive.org/download/psvitaalive-omnibus-demo-vita/omnibus-demo-vita%20v1.0.vpk",
       "sz": 36169909,
       "rec": true
     }

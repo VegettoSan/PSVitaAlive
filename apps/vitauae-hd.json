@@ -1,0 +1,45 @@
+{
+  "id": "vitauae-hd",
+  "tid": "UAEA00001",
+  "n": "VitaUAE HD",
+  "d": "Classic Amiga emulator for the PS Vita - JIT, RTG, internet, WHDLoad, game library (port of uae4arm)",
+  "ld": "A classic Amiga emulator for the PS Vita, from A500 games to a Workbench in the Vita's full resolution with internet access. It is a port of uae4arm-rpi, with a frontend written for the Vita.",
+  "aids": [
+    "radi7777"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "amiga",
+    "commodore"
+  ],
+  "req": "- Start it once, then copy your files to ux0:data/uae4arm/: Kickstarts to kickstarts/, floppies to adf/, WHDLoad games to whdload/, hard disks to hdf/.\n- You need a Vita with HENkaku/Ensō and \"Enable Unsafe Homebrew\" switched on.\n- several for the same version, put the model into the name (kick31_a4000.rom). Games and\n- CD32 and CDTV need their ROMs as kick40060.CD32 and kick40060.CD32.ext, or kick13.rom and kick34005.CDTV.\n- image as DH0:. Instead you can put a .uae configuration into ux0:data/uae4arm/, it shows up in the library. The\n- In order to use UAE4ARM you need an Amiga Bios image (kickstart rom). Place all your roms and the keyfiles (if required)\n- Select the required kickstart ROM for the Amiga you want to emulate.\n- \"Extended ROM File\" is required for CD32 and Cardridge ROM is required for CD32fmv and Action Replay.",
+  "st": "Archive",
+  "v": "0.95",
+  "vd": "2026-12-14",
+  "sz": 3785343,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/2b810c050909d976aea21d9f6df29349f9bb0d7b9c75e01d19223135d4cedca2.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/02f689172495e7ff134e6b7d8a82c277ed97164226b1f98cb03f037847efecf2.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/828ff3e065a6f1d5edaacde2f10d29f0783e2fcd8edaeb7955bd45f71db693ce.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/80ffb1025b5529015f325c4d362afede22f3e799bc17f6abe991a321f4156d4a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/8b281790681e57ce7a0a4529fff52396c78f795ddf7d75546f0ded8a3c74f725.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/548bd84182f6d76b5d8986e0a53f7c637cfc214a73fa0d3c89c5deaa49b58624.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1496513850",
+  "su": "https://github.com/radi7777/VitaUAE-HD",
+  "rp": "https://github.com/radi7777/VitaUAE-HD/releases/tag/v0.95",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/radi7777/VitaUAE-HD"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/radi7777/VitaUAE-HD/releases/download/v0.95/VitaUAE-HD.vpk",
+      "rec": true
+    }
+  ]
+}

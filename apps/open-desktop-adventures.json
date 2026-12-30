@@ -1,0 +1,41 @@
+{
+  "id": "open-desktop-adventures",
+  "tid": "ODAA00001",
+  "n": "Open Desktop Adventures",
+  "d": "Accurate portable re-implementation of Indiana Jones and his Desktop Adventures and Star Wars: Yoda Stories",
+  "ld": "A highly accurate portable version of **Indiana Jones and his Desktop Adventures** and **Star Wars: Yoda Stories**, based on the byte-matching decompilations in indydesk-decomp and yodesk-decomp.",
+  "aids": [
+    "sergiou87"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- Original game files are not included. You must supply your own copy of Indiana Jones and his Desktop Adventures and/or Star Wars: Yoda Stories.\n- Nintendo Switch: copy open-desktop-adventures-v1.0.0-switch.nro to sdmc:/switch/ and place original game files in sdmc:/indydesk and/or sdmc:/yodesk.\n- PS Vita: install open-desktop-adventures-v1.0.0-vita.vpk and place original game files in ux0:/data/indydesk and/or ux0:/data/yodesk.\n- PSP: extract open-desktop-adventures-v1.0.0-psp.zip into ms0:/PSP/GAME/ and place original game files in ms0:/indydesk and/or ms0:/yodesk.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-13",
+  "sz": 3278683,
+  "ic": "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1198258913",
+  "su": "https://github.com/sergiou87/open-desktop-adventures",
+  "rp": "https://github.com/sergiou87/open-desktop-adventures/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/sergiou87/open-desktop-adventures"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/open-desktop-adventures%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

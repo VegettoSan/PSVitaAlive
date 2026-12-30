@@ -263,8 +263,9 @@ def main():
         raise Deferred("PENDING_MANUAL", "Other creation checkpoint exists")
     reserved = fresh.reserved_identifiers(root, APP)
     if job is None:
-        identifier = initial.select_destination(APP, creds[2],
-            search=lambda owner: initial.search_pilot(owner, APP, app["name"]),
+        identifier = initial.select_destination(APP, creds[2], title_id=app["title_id"],
+            search=lambda owner: initial.search_pilot(
+                owner, APP, app["name"], title_id=app["title_id"]),
             unrelated=initial.catalog_search_exclusions(root, app))
         job = {"schema_version": 1, "app_id": APP, "version": VERSION, "title_id": TID,
                "identifier": identifier, "created_at": now_utc(), "files": {}, "status": "CREATING"}
@@ -272,7 +273,7 @@ def main():
     files = job.get("files")
     if (job.get("schema_version") != 1 or job.get("app_id") != APP
             or job.get("title_id") != TID or job.get("version") != VERSION
-            or identifier not in initial.identifier_options(APP)
+            or identifier not in initial.recognized_identifier_options(APP, TID)
             or identifier.casefold() in reserved or not isinstance(files, dict)
             or not set(files) <= set(ART) | set(VPKS)):
         raise Deferred("PENDING_MANUAL", "Invalid or conflicting Daggerfall checkpoint")

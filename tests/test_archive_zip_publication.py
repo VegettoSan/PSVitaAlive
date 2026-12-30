@@ -94,6 +94,18 @@ class ZipPublicationTests(unittest.TestCase):
                     p.transfer_owned(Path(tmp), job, {}, Path(tmp), ("a", "b", "owner"))
                 put.assert_not_called()
 
+    def test_new_destination_uses_title_id_and_keeps_existing_reservations(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            expected = "psvitaalive-star-fox-adventures-stfx00001"
+            with patch.object(p, "upload_map", return_value={}), \
+                 patch.object(p, "resolve_item", return_value=(None, "no existing item")), \
+                 patch.object(p.initial, "archive_hints", return_value=set()), \
+                 patch.object(p.initial, "select_destination", return_value=expected) as select, \
+                 patch.object(p.fresh, "reserved_identifiers", return_value=set()):
+                self.assertEqual(p.destination(root, app(), {"jobs": {}}, "owner"), (expected, True))
+            self.assertEqual(select.call_args.kwargs["title_id"], TID)
+
     def test_new_item_reservation(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

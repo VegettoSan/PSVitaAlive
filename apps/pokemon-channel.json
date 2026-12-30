@@ -1,0 +1,68 @@
+{
+  "id": "pokemon-channel",
+  "tid": "PKCH00001",
+  "n": "Pokemon Channel",
+  "d": "Unofficial native PS Vita static recompilation port of Pokemon Channel (GameCube) with 16:9 widescreen, 60 FPS gameplay, Pichu Bros. anime, and playable Pokemon Mini.",
+  "ld": "Unofficial native ARMv7 PS Vita static recompilation port of Pokemon Channel (GameCube, USA GPAE01), built on gcn-recomp with a custom VitaGXM (sceGxm + vitaShaRK) renderer, VitaInput, and freestanding GCC 15.2 Vita PGO.\n\nRuns at locked 60 FPS at stock 444 MHz across the Bedroom (including live zoomed-out TV channels), all 6 outdoor stages (including Cobalt Coast), Nice Cards Album, and Pokemon Mini. Features native 16:9 Hor+ widescreen (960 x 544) with proper 4:3 UI/TV framing, custom NEON HVQM4 playback for the full Pichu Bros. anime (locked 30 FPS fullscreen and 60 FPS bedroom with synced 30 FPS TV when zoomed out), and a full-speed C++ S1C88 Pokemon Mini HLE with ergonomic Vita controls.\n\nIncludes custom anti-aliased PS Vita button glyphs across HUD and dialogue text, front touchscreen cursor and tap/two-finger tap support, an in-game Vita Settings Menu (L + R + SELECT) for cursor sensitivity (40%-150%) and optional Performance HUD, Vita RTC clock sync, persistent Memory Card A saves (ux0:data/pokechan/memcard_a.raw), and 203 precompiled GXP shaders bundled in the VPK.\n\nGBA Link Cable / Jirachi transfer is not implemented. Heavy Cobalt Coast fishing camera angles can briefly dip to ~56-59 FPS at stock 444 MHz.\n\nCredits to Ethan Nicholas (gcn-recomp), Pokemon-Channel-Decomp, PokemonChannelGCNRecomp, Rinnegatamante (vitaShaRK, math-neon), bythos14 (SceShaccCgExt), VitaSDK, and Dolphin Emulator.",
+  "aids": [
+    "hypnomalice"
+  ],
+  "cid": "ports",
+  "sids": [
+    "simulation",
+    "adventure",
+    "casual",
+    "source-port"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-27",
+  "st": "Verified",
+  "sz": 3959594,
+  "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and your legally dumped USA (NTSC-U) Pokemon Channel GameCube disc image (GPAE01; main.dol SHA-1 3523501ee45ea3d84e12096616cb05c1b9733c21) placed at ux0:data/pokechan/GPAE01.iso (also accepts GPAE01.ciso, game.iso, or game.ciso). Runs at stock 444 MHz; no overclock plugin required.",
+  "cl": "v1.0 initial release: Full static recompilation port of Pokemon Channel (USA GPAE01) running at 60 FPS at stock 444 MHz, native 16:9 Hor+ widescreen, full Pichu Bros. HVQM4 anime playback (30 FPS fullscreen / 60 FPS zoomed-out room), playable S1C88 Pokemon Mini HLE, native PS Vita button glyphs and touchscreen cursor, L+R+SELECT Settings Menu, Vita RTC + Memory Card A saving, and 203 precompiled GXP shaders bundled in the VPK.",
+  "ic": "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/packaging/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/bedroom-tv.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/cobalt-coast.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/mt-snowfall.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/pokemon-mini.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/nice-cards.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/download/v1.0/Pokemon.Channel.vpk",
+      "sz": 3959594,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Data Files",
+      "u": "https://archive.org/download/pkch00001/pokechan.zip",
+      "sz": 918214253,
+      "xp": "ux0:data/",
+      "ips": [
+        "pokechan"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation guide",
+      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/blob/v1.0/README.md#installation-v10"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a bug",
+      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/issues"
+    }
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/hypnomalice/Pokemon-Channel-Vita",
+  "rp": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/tag/v1.0"
+}

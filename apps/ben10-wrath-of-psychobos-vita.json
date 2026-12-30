@@ -1,0 +1,41 @@
+{
+  "id": "ben10-wrath-of-psychobos-vita",
+  "tid": "BTWP00001",
+  "n": "Ben 10: Wrath of Psychobos",
+  "d": "A port of \"Ben 10: Wrath of Psychobos\" to the Vita",
+  "ld": "A native PS Vita port of *Ben 10: Wrath of Psychobos*, the 2013 iOS/Android game.",
+  "aids": [
+    "parindraaa"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install Ben10_Stub.vpk, apply Ben10Data.xdelta to your own copy of the original OBB, then copy the data to ux0:app/BTWP00001/\n- The VPK is only a stub without the game data. The data comes as an xdelta patch that must be\n- applied to your own copy of the original game.\n- Extract Ben10Data.zip and copy its contents into ux0:app/BTWP00001/",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-22",
+  "sz": 16874985,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ben10-wrath-of-psychobos-vita/96f2fd7a7d5df5fa0953d2f14cfef15ee8f5e68c0dff256c8e656cf74c000d4a.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ben10-wrath-of-psychobos-vita/022e39895b734d8743ea227a8fd1a91249aa7bff6138e06107238fbf41df2e41.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ben10-wrath-of-psychobos-vita/200fae6dd4413bc09972a9af0ec7a266d4c9b7a9d6e1f8592115a729882cab5f.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1507368064",
+  "su": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita",
+  "rp": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita/releases/download/v1.0/Ben10_Stub.vpk",
+      "rec": true
+    }
+  ]
+}

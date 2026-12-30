@@ -13,17 +13,17 @@
     "arcade",
     "source-port"
   ],
-  "v": "1.0.1",
-  "vd": "2026-11-29",
+  "v": "1.0.2",
+  "vd": "2026-12-26",
   "req": "- Put the USA image of the disc (.chd, .gdi, .cue, or an .iso of track 3), in ux0:data/mvc_2/disc/.",
-  "sz": 9070606,
+  "sz": 10729562,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/marvel-vs-capcom-2-dc-port%20v1.0.1.vpk",
-      "sz": 9070606,
+      "u": "https://archive.org/download/psvitaalive-marvel-vs.-capcom-2-dc/marvel-vs-capcom-2-dc-port%20v1.0.2.vpk",
+      "sz": 10729562,
       "rec": true
     },
     {

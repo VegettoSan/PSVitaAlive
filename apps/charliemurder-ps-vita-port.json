@@ -1,0 +1,40 @@
+{
+  "id": "charliemurder-ps-vita-port",
+  "tid": "CMRD00001",
+  "n": "Charlie Murder",
+  "d": "A native PlayStation Vita port of Charlie Murder (Ska Studios), running the PC version's own .NET/XNA code through FNA on a statically compiled Mono runtime, with vitaGL for graphics.",
+  "ld": "A native PlayStation Vita port of **Charlie Murder** (Ska Studios), running the PC version's own .NET/XNA code through FNA on a statically compiled Mono runtime, with vitaGL for graphics.",
+  "aids": [
+    "noaudien3"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy the game folder from your Steam installation to ux0:data/cmport/game (the folder containing\n- Put an env.txt in ux0:data/cmport (runtime settings; see scripts/vita-test/env-base.txt).",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-27",
+  "sz": 29354138,
+  "ic": "https://archive.org/download/psvitaalive-charliemurder-ps-vita-port-cmrd00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-charliemurder-ps-vita-port-cmrd00001/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1495252539",
+  "su": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port",
+  "rp": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/NoAudien3/CharlieMurder-PS-Vita-Port"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-charliemurder-ps-vita-port-cmrd00001/charliemurder-ps-vita-port%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

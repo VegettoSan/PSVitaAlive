@@ -1,0 +1,40 @@
+{
+  "id": "autobootconf",
+  "tid": "AUTOBOOTC",
+  "n": "Autoboot Config",
+  "d": "Easy Configurator for AutoBoot Plugin.",
+  "ld": "Easy Configurator for AutoBoot Plugin.",
+  "aids": [
+    "davisdev"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- [l]/[r]: Disable/Enable the plugin.\n- Added support to install last version of plugin.\n- Added suport to enable/disable plugin.",
+  "st": "Legacy",
+  "v": "1.20",
+  "vd": "2017-08-13",
+  "sz": 2649539,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/autobootconf/00a0dab1a5ce0cb3dab2759582280fe96e11398d4a27c5756b02709463239eb1.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/autobootconf/03fd8938079dfc7411c3b4238d1f246ffeafb1eaca34f4fa3feb031b6a840d4d.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:92431965",
+  "su": "https://github.com/DavisDev/AutobootConf",
+  "rp": "https://github.com/DavisDev/AutobootConf/releases/tag/1.20",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/DavisDev/AutobootConf"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/DavisDev/AutobootConf/releases/download/1.20/AutobootConf.vpk",
+      "rec": true
+    }
+  ]
+}

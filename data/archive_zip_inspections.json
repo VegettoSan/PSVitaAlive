@@ -2208,6 +2208,718 @@
         "matches": [],
         "outer_sha256": "df106f6b4bfe666dace20f908862ecba4d7622a9b17fedf69802ef1fa8eafb8b"
       }
+    },
+    "a782a2ed6f2b17152a876b1c704ce5399c3fa8836564233fbf1a7cb4c7e31d59": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548313,
+        "name": "aitd-vita-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-vita-0.7.3.zip",
+        "size": 767874,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:76ae8f631ee18110718afc1ad69cdbe9b4b562ded9b82a8202a4e28433368106"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "aitd.vpk",
+            "size": 743288,
+            "sha256": "2140774c4765c5e137485660732f0a1541640c3c6aa753a566caa2f8447ab86e",
+            "title_id": "AITD00001"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "76ae8f631ee18110718afc1ad69cdbe9b4b562ded9b82a8202a4e28433368106"
+      }
+    },
+    "eda3ea61a572a1533f3ee3f0094546bfc54aa1e19ce149edbea259510612c26f": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548316,
+        "name": "aitd-win9x-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-win9x-0.7.3.zip",
+        "size": 326856,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:f0f7fc578059e76c35bfebd916f88ce07d38f8e14ee8821cccc38fc71d905569"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "f0f7fc578059e76c35bfebd916f88ce07d38f8e14ee8821cccc38fc71d905569"
+      }
+    },
+    "1eb31584ccd9ea62217bf1db6880c8a1272d038c9313209d6eb7f457620f11bf": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548259,
+        "name": "aitd-macos-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-macos-0.7.3.zip",
+        "size": 367307,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:19c884ea600f0cf6778116767fd0ae1cb6dd5beef1fe1e40c00f89db745e267e"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "19c884ea600f0cf6778116767fd0ae1cb6dd5beef1fe1e40c00f89db745e267e"
+      }
+    },
+    "b2142ca65fbd574d5f1165e7fc732819b98b535c643ce796c84c0962532628d4": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548314,
+        "name": "aitd-web-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-web-0.7.3.zip",
+        "size": 367834,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:9c0f7245303737efc6dad891bc4bf3337dd5fd827b8e410ddcf6b13200e987c4"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "9c0f7245303737efc6dad891bc4bf3337dd5fd827b8e410ddcf6b13200e987c4"
+      }
+    },
+    "758737292af6dcf8f1e36a061c085bc26ddb6e6b9c1e97de430c502bc48d0bf0": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548261,
+        "name": "aitd-dos-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-dos-0.7.3.zip",
+        "size": 381332,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:ed8d23ac4eddb256cb255de9a4258bb1dae3de4014c98b2701bf2b0c0407e95b"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "ed8d23ac4eddb256cb255de9a4258bb1dae3de4014c98b2701bf2b0c0407e95b"
+      }
+    },
+    "709c997957e98cfa22ca46d8e67aefa49783aa0de932910c2d14d10595f78e8c": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548260,
+        "name": "aitd-ios-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-ios-0.7.3.zip",
+        "size": 399461,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:706bfe5d31d552185cd8f71065285e9edd3ab00ca95b92390d32eeca2dca4218"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "706bfe5d31d552185cd8f71065285e9edd3ab00ca95b92390d32eeca2dca4218"
+      }
+    },
+    "46e5ea595d815669869b0424bd02044e3b6ae3879acee7905096d06b4cdecb25": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548387,
+        "name": "aitd-windows-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-windows-0.7.3.zip",
+        "size": 574220,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:025eceb3d05423280c2904a0281161a7a75f925a0d20bd2db9c72a6fee9d80b0"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "025eceb3d05423280c2904a0281161a7a75f925a0d20bd2db9c72a6fee9d80b0"
+      }
+    },
+    "fe84426bd2678f3251190b7c2a4b477ed38bd4775cbe11efffe3ce1db79daa64": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548266,
+        "name": "aitd-android-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-android-0.7.3.zip",
+        "size": 1181256,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:52f925ce8ecd1e7e99333a4a255a3a369f543f2301f6fdbcf90647837e4e2bdf"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "52f925ce8ecd1e7e99333a4a255a3a369f543f2301f6fdbcf90647837e4e2bdf"
+      }
+    },
+    "1f18c43a2b7a0c7c190d9cac5cea83f8f9cb850bad09a61d7fce8dd399eaf413": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548263,
+        "name": "aitd-linux-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-linux-0.7.3.zip",
+        "size": 1428181,
+        "updated_at": "2026-12-13T21:47:17Z",
+        "digest": "sha256:a84e76f85697c71d9441c92f615927840dfc3529ad6c5b3e89cd6e6c4fa547bb"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "a84e76f85697c71d9441c92f615927840dfc3529ad6c5b3e89cd6e6c4fa547bb"
+      }
+    },
+    "e3f72d411623a889b3f40560d7cced1bb365cf37f22d8454e2c0a065084161c0": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548311,
+        "name": "aitd-psp-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-psp-0.7.3.zip",
+        "size": 2721668,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:9707f9cc7ec1dcdf3d663928bfdb4516d107097b4894ba5db5d3cc569e824b20"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "9707f9cc7ec1dcdf3d663928bfdb4516d107097b4894ba5db5d3cc569e824b20"
+      }
+    },
+    "e24d96e3da6bc605d9e08313c242d21ffeb7c5cbf3f56089baee96b34ab211b4": {
+      "app_id": "electrobench",
+      "title_id": "ELEB00002",
+      "asset": {
+        "repo": "deadbeef7/electrobench",
+        "tag": "v0.8",
+        "release_id": 486272888,
+        "asset_id": 895539273,
+        "name": "electrobench-0.8.zip",
+        "url": "https://github.com/deadbeef7/ElectroBench/releases/download/v0.8/electrobench-0.8.zip",
+        "size": 22747836,
+        "updated_at": "2026-12-17T11:36:11Z",
+        "digest": "sha256:8ef41f6c12b7462149296f75abeeb59a3f1070ca392fe2b3a943f2b8b6500858"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "8ef41f6c12b7462149296f75abeeb59a3f1070ca392fe2b3a943f2b8b6500858"
+      }
+    },
+    "9980273b4dc7fb0b2475074a61903fa92e81f386e3cdacda37ed83ad5f482970": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.2",
+        "release_id": 492189122,
+        "asset_id": 919253713,
+        "name": "PacNJump-v0.9.2-Vita.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.2/PacNJump-v0.9.2-Vita.zip",
+        "size": 1189144,
+        "updated_at": "2026-12-22T03:12:54Z",
+        "digest": "sha256:79f27dbc40a494d8b45d4069861b4feea117ae5c40f24d28d2a7c65d15713599"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "pacnjump-vita/pacnjump.vpk",
+            "size": 1188060,
+            "sha256": "d71b2d9f7a8ff79d3e4d202964fcd1d3993522ce156fc739f865af9a0428b62a",
+            "title_id": "PNJN00001"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "79f27dbc40a494d8b45d4069861b4feea117ae5c40f24d28d2a7c65d15713599"
+      }
+    },
+    "38f3383468e4ac0a596d72caea8b110d00a677c205a5bfaa4ff61cf996ed6a81": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.2",
+        "release_id": 492189122,
+        "asset_id": 919241814,
+        "name": "PacNJump-v0.9.2-DS.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.2/PacNJump-v0.9.2-DS.zip",
+        "size": 214235,
+        "updated_at": "2026-12-22T03:09:32Z",
+        "digest": "sha256:142c1970ba34aeec4dfc35db31e0f900f7a81b7804b026312f6deae914cfb8bf"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "142c1970ba34aeec4dfc35db31e0f900f7a81b7804b026312f6deae914cfb8bf"
+      }
+    },
+    "651d8eac3e85fd349158ec3df42614a1c0f56815b1d3f4b6d616bd6968d1f8bd": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.2",
+        "release_id": 492189122,
+        "asset_id": 919245476,
+        "name": "PacNJump-v0.9.2-3DS.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.2/PacNJump-v0.9.2-3DS.zip",
+        "size": 673393,
+        "updated_at": "2026-12-22T03:10:34Z",
+        "digest": "sha256:113f53547c48a4470a95adc69b26ebb9b215de3bbf29e370ef777da131503de8"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "113f53547c48a4470a95adc69b26ebb9b215de3bbf29e370ef777da131503de8"
+      }
+    },
+    "c6f74b630e65e1968eec8385beb8a097257d9f6aa84cce5185430ba57779a2db": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.2",
+        "release_id": 492189122,
+        "asset_id": 919244119,
+        "name": "PacNJump-v0.9.2-WiiU.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.2/PacNJump-v0.9.2-WiiU.zip",
+        "size": 865872,
+        "updated_at": "2026-12-22T03:10:12Z",
+        "digest": "sha256:370cdaf6814a1602faab145da4a8932b38280ffe46e5df0c7d541ab47c55f3bd"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "370cdaf6814a1602faab145da4a8932b38280ffe46e5df0c7d541ab47c55f3bd"
+      }
+    },
+    "97c483bbaf850fd03f1ddfa40927b62afedd4e2a54894709a193ac1fee947b48": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.2",
+        "release_id": 492189122,
+        "asset_id": 919251290,
+        "name": "PacNJump-v0.9.2-Windows-x64.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.2/PacNJump-v0.9.2-Windows-x64.zip",
+        "size": 1858057,
+        "updated_at": "2026-12-22T03:12:12Z",
+        "digest": "sha256:353d5504d5de3a03ed6a4b8fef3a3d8c575525bb8aa871b972065a879a293d08"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "353d5504d5de3a03ed6a4b8fef3a3d8c575525bb8aa871b972065a879a293d08"
+      }
+    },
+    "fa1abc81d84cf1524435f5e9352288d74048911f866b4ba677c91c771f3188e6": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.2",
+        "release_id": 492189122,
+        "asset_id": 919251298,
+        "name": "PacNJump-v0.9.2-macOS-universal.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.2/PacNJump-v0.9.2-macOS-universal.zip",
+        "size": 2761180,
+        "updated_at": "2026-12-22T03:12:13Z",
+        "digest": "sha256:c5ae7daca59e477da82428b3c18ced68ef2e30a8317bf6b6bbe658e14e99cfc9"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "c5ae7daca59e477da82428b3c18ced68ef2e30a8317bf6b6bbe658e14e99cfc9"
+      }
+    },
+    "056c6d3fc22ddeda59cbb06ed4f13e91a84c4dea4e3c268e765873f2f79fa9f6": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926318972,
+        "name": "PacNJump-v0.9.4-Vita.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-Vita.zip",
+        "size": 1188605,
+        "updated_at": "2026-12-23T06:46:08Z",
+        "digest": "sha256:e784152ebf0a6341d12fc9dce05e5c7154d6139e7a2aaaee2b91319d407f6baa"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "pacnjump-vita/pacnjump.vpk",
+            "size": 1187519,
+            "sha256": "3390bba7ed3f88cad4f6317ba13b9d29cfde66316bc0e249a2146436cbee0067",
+            "title_id": "PNJN00001"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "e784152ebf0a6341d12fc9dce05e5c7154d6139e7a2aaaee2b91319d407f6baa"
+      }
+    },
+    "ed8572e4a567615a98bd4616858f395a881af82f5834d10a81e6525e556d8d10": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926306333,
+        "name": "PacNJump-v0.9.4-DS.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-DS.zip",
+        "size": 214975,
+        "updated_at": "2026-12-23T06:43:00Z",
+        "digest": "sha256:c410353ca164e9029095a9326a51b35665839e5867e3acd0145882c7d2d9086d"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "c410353ca164e9029095a9326a51b35665839e5867e3acd0145882c7d2d9086d"
+      }
+    },
+    "ef7956d55f0998656281ec56f62a86ba493b4aee1e7d861021d4c0a2eb41c340": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926307978,
+        "name": "PacNJump-v0.9.4-3DS.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-3DS.zip",
+        "size": 673761,
+        "updated_at": "2026-12-23T06:43:24Z",
+        "digest": "sha256:edef355fd1c17399cf01e4ede2e4c1a67218586ed562b2eddfb0ed0350b55937"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "edef355fd1c17399cf01e4ede2e4c1a67218586ed562b2eddfb0ed0350b55937"
+      }
+    },
+    "e737ec8dfa1dbfaadbd92dcc38d96a251225661e5ed03de1d248ef91a2023066": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926305905,
+        "name": "PacNJump-v0.9.4-WiiU.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-WiiU.zip",
+        "size": 865526,
+        "updated_at": "2026-12-23T06:42:53Z",
+        "digest": "sha256:42be6592ff978c93b79d6c59805dc1aa48671039abebf8932aae009ffb42ad25"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "42be6592ff978c93b79d6c59805dc1aa48671039abebf8932aae009ffb42ad25"
+      }
+    },
+    "24093ed8d1a96898b16c952aa89c4e276a8b00e3b72cdc003211eb3861637231": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926470758,
+        "name": "PacNJump-v0.9.4-Windows-x64.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-Windows-x64.zip",
+        "size": 1856968,
+        "updated_at": "2026-12-23T07:21:14Z",
+        "digest": "sha256:7b1bab86308e1f46e4006dfe7b82c375cdc26b0804f5729e1fb058b7f86839d0"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "7b1bab86308e1f46e4006dfe7b82c375cdc26b0804f5729e1fb058b7f86839d0"
+      }
+    },
+    "48c78cc706883f087dd01e1edc5c332d087687940aabde5ee71d9e12f90cd1ed": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926470760,
+        "name": "PacNJump-v0.9.4-macOS-universal.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-macOS-universal.zip",
+        "size": 2762278,
+        "updated_at": "2026-12-23T07:21:14Z",
+        "digest": "sha256:8e47a0e672fe6c02a763054f0260fde7ca6217a50ee7e8c76a27eb06d84355c8"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "8e47a0e672fe6c02a763054f0260fde7ca6217a50ee7e8c76a27eb06d84355c8"
+      }
+    },
+    "19785b1ceaddf6a643bc58b681ec4e144197c843a43c7336f619ee0c43f964ab": {
+      "app_id": "egg-of-time-vita",
+      "title_id": "EGGT00001",
+      "asset": {
+        "repo": "hctrrb/egg-of-time-vita",
+        "tag": "v0.5.1",
+        "release_id": 482975917,
+        "asset_id": 884407121,
+        "name": "EggOfTime-Vita-Builder-v0.5.1-win64.zip",
+        "url": "https://github.com/HctrRB/egg-of-time-vita/releases/download/v0.5.1/EggOfTime-Vita-Builder-v0.5.1-win64.zip",
+        "size": 91013809,
+        "updated_at": "2026-12-15T09:47:16Z",
+        "digest": "sha256:332d74f30954aed26ce35ca0ce4ff82798ce35a8f9239ca1a22765e8042f79d7"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "332d74f30954aed26ce35ca0ce4ff82798ce35a8f9239ca1a22765e8042f79d7"
+      }
+    },
+    "ecc18dcfb38431241923d10d5df9754503d4868b9537765773fe349c5f8b7479": {
+      "app_id": "pokeemerald-vita-3ds",
+      "title_id": "PKEM00001",
+      "asset": {
+        "repo": "hctrrb/pokeemerald-vita-3ds",
+        "tag": "v0.7",
+        "release_id": 483740808,
+        "asset_id": 886677458,
+        "name": "EmeraldVita-WebPayload.zip",
+        "url": "https://github.com/HctrRB/pokeemerald-vita-3ds/releases/download/v0.7/EmeraldVita-WebPayload.zip",
+        "size": 29893507,
+        "updated_at": "2026-12-15T19:05:19Z",
+        "digest": "sha256:7ca02bc4d87f113658e90ef82091713197c379c54e5bfeedb53f3ddfe5ddfc7c"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "7ca02bc4d87f113658e90ef82091713197c379c54e5bfeedb53f3ddfe5ddfc7c"
+      }
+    },
+    "d650d72099a775a03a7d88474fe5ea5fd953f925afe948bd3241db9fdd740ffc": {
+      "app_id": "pokefirered-vita",
+      "title_id": "PKFR00001",
+      "asset": {
+        "repo": "hctrrb/pokefirered-vita",
+        "tag": "v0.1",
+        "release_id": 466520818,
+        "asset_id": 823501825,
+        "name": "FireRedVita-WebPayload.zip",
+        "url": "https://github.com/HctrRB/pokefirered-vita/releases/download/v0.1/FireRedVita-WebPayload.zip",
+        "size": 9194815,
+        "updated_at": "2026-12-02T18:21:40Z",
+        "digest": "sha256:eab7ce3e2deb91b55a777a5b23504b6fb86561dbcdea23acf4c1629f9c13a09e"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "eab7ce3e2deb91b55a777a5b23504b6fb86561dbcdea23acf4c1629f9c13a09e"
+      }
+    },
+    "9ffd99f6201a43c2ec1243032a17c6d979f7e75d0287f2e9e5d3c64572858b3e": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946766199,
+        "name": "fheroes2_macos_x86-64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_macos_x86-64_SDL2.zip",
+        "size": 5538726,
+        "updated_at": "2026-12-26T14:03:07Z",
+        "digest": "sha256:f0b13225c7c78b463675b241bbd5d14059ac5ed34e88af213948e77362fa5c0a"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "f0b13225c7c78b463675b241bbd5d14059ac5ed34e88af213948e77362fa5c0a"
+      }
+    },
+    "2be45465204a0736a1b0a42424c8a079e52a83739e9caf4416c8d3d82f9c3d5e": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946768968,
+        "name": "fheroes2_ubuntu_arm64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_ubuntu_arm64_SDL2.zip",
+        "size": 5847484,
+        "updated_at": "2026-12-26T14:03:41Z",
+        "digest": "sha256:b4d8087ab8275b36bfa3f2d31594ca48ba422c1ba99470157e0e4cce054cab7f"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "b4d8087ab8275b36bfa3f2d31594ca48ba422c1ba99470157e0e4cce054cab7f"
+      }
+    },
+    "a772065da6ed4dd0b05a261a4f17bc44d875f8e5a0f7561ba36ab452ec63d0ac": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946769365,
+        "name": "fheroes2_ubuntu_x86-64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_ubuntu_x86-64_SDL2.zip",
+        "size": 6093728,
+        "updated_at": "2026-12-26T14:03:53Z",
+        "digest": "sha256:686d12cc5dae4e15e41e1319ddfccb2aeac9191fca00a3e7559aaf5b9b35dead"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "686d12cc5dae4e15e41e1319ddfccb2aeac9191fca00a3e7559aaf5b9b35dead"
+      }
+    },
+    "190d458731a3a8b68c9dfcf8d2cd02c3ae02b661c7119a090a2385ca16471830": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946768282,
+        "name": "fheroes2_switch.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_switch.zip",
+        "size": 9039598,
+        "updated_at": "2026-12-26T14:03:36Z",
+        "digest": "sha256:c563261c82ddbab6b181870f839b6f9dbf891add8b130a57fc87aa2eec2a601f"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "c563261c82ddbab6b181870f839b6f9dbf891add8b130a57fc87aa2eec2a601f"
+      }
+    },
+    "aab65721de62d1a7d5eae0c6bc1065f7ae8792e52e6a5750c3410f0fb6095d72": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946774151,
+        "name": "fheroes2_windows_x86_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x86_SDL2.zip",
+        "size": 12428477,
+        "updated_at": "2026-12-26T14:04:59Z",
+        "digest": "sha256:6451cadecf6a5e57c1515bdb302c594be456246b6f3be7174911015205e1b7b6"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "6451cadecf6a5e57c1515bdb302c594be456246b6f3be7174911015205e1b7b6"
+      }
+    },
+    "1d0c2aa1c5c99d255081a8622d84e9589aa7f36ec34e619acaabb44562f6803d": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946770220,
+        "name": "fheroes2_windows_x64_SDL2.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x64_SDL2.zip",
+        "size": 13034496,
+        "updated_at": "2026-12-26T14:04:08Z",
+        "digest": "sha256:5c65c1af6f2c0b8f0ea828c59cad1daf9315a035905ccfc0f576283c5f11dcfc"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "5c65c1af6f2c0b8f0ea828c59cad1daf9315a035905ccfc0f576283c5f11dcfc"
+      }
+    },
+    "5812cb2b7262aad9c711c2df8153fb1b0d8aa63a71f6680af898bc66b269b742": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946766510,
+        "name": "fheroes2_psv.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_psv.zip",
+        "size": 15149923,
+        "updated_at": "2026-12-26T14:03:29Z",
+        "digest": "sha256:f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "fheroes2.vpk",
+            "size": 15139047,
+            "sha256": "47b11379626c388c067e261bdca129ab350f1e17c571c851e2add545397d7185",
+            "title_id": "FHOMM0002"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a"
+      }
+    },
+    "70b4f1ec9b1dc9ac48e8d95c65fe259bb10124771d971ca5642041f16f649c61": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946764109,
+        "name": "fheroes2_android.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_android.zip",
+        "size": 27897498,
+        "updated_at": "2026-12-26T14:03:03Z",
+        "digest": "sha256:f99a8385430bce47f0638e116b92c285de3790573619a8ed49333ed9e75bd9d4"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "f99a8385430bce47f0638e116b92c285de3790573619a8ed49333ed9e75bd9d4"
+      }
     }
   }
 }

@@ -11,10 +11,10 @@
   "sids": [
     "ebook-reader"
   ],
-  "v": "v.0.911",
-  "vd": "2023-07-09",
+  "v": "0.921",
+  "vd": "2026-12-27",
   "req": "Not specified",
-  "sz": 10066973,
+  "sz": 21484324,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-noboru/icon0.png",
   "ss": [
@@ -28,7 +28,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-noboru/noboru.vpk",
+      "u": "https://archive.org/download/psvitaalive-noboru/noboru%20v0.921.vpk",
       "rec": true
     },
     {

@@ -1,0 +1,40 @@
+{
+  "id": "metal-cleats-vita",
+  "tid": "MCLT00001",
+  "n": "Metal Cleats",
+  "d": "Metal Cleats Vita",
+  "ld": "Source code of the PS Vita homebrew game **Metal Cleats**, version 0.90 (early release, work in progress). A humorous stealth game without violence: Milan sneaks through four levels on match day to get his hero's signature on a pair of boots.",
+  "aids": [
+    "freshfrenz"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.91",
+  "vd": "2026-12-20",
+  "sz": 17094088,
+  "ic": "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1504373435",
+  "su": "https://github.com/Freshfrenz/metal-cleats-vita",
+  "rp": "https://github.com/Freshfrenz/metal-cleats-vita/releases/tag/v0.91",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Freshfrenz/metal-cleats-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-metal-cleats-vita-mclt00001/metal-cleats-vita%20v0.91.vpk",
+      "rec": true
+    }
+  ]
+}

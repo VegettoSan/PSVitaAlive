@@ -1,0 +1,61 @@
+{
+  "app_id": "open-desktop-adventures",
+  "identifier": "psvitaalive-open-desktop-adventures-odaa00001",
+  "source_url": "https://github.com/sergiou87/open-desktop-adventures/releases/download/v1.0.0/open-desktop-adventures-v1.0.0-vita.vpk",
+  "files": {
+    "open-desktop-adventures v1.0.0.vpk": {
+      "size": 3278683,
+      "md5": "635ccfaf40f16c71c5bab5b3dde2b683",
+      "sha256": "105a038e64a5ee0e636b1a91ec83eb982d2bce49963cce4a5c1df8779d8e0b48"
+    },
+    "icon0.png": {
+      "size": 9093,
+      "md5": "76a3f6e8c9983551e853ce8141f7b373",
+      "sha256": "85a735cdf1ce4ff0d46f0d748eed4abf29c3e3fa8b31c33f8b81523ad63fd017"
+    },
+    "shot_01.png": {
+      "size": 66893,
+      "md5": "f3193ddc23380ec27b97bdf757ac3f76",
+      "sha256": "8e8c6adf0967638d233c59de1ecb30f43d5ded7f9a76e81b57238deb4fcc54ce"
+    },
+    "shot_02.png": {
+      "size": 69304,
+      "md5": "114b06e1caa44ffa7266bb4b54577de5",
+      "sha256": "956f4ae81214fd87ccb78f17fa09fa9b4935e45b63367c3f6485fadc0fe9b717"
+    },
+    "SOURCES.txt": {
+      "size": 924,
+      "md5": "071752277bde4308992a9bdc74f5c88e",
+      "sha256": "f35425e1f6cd3b620779c7bc1d233800f32ad7b539696e0cd60a7158af4835df"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/85a735cdf1ce4ff0d46f0d748eed4abf29c3e3fa8b31c33f8b81523ad63fd017.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/8e8c6adf0967638d233c59de1ecb30f43d5ded7f9a76e81b57238deb4fcc54ce.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/open-desktop-adventures/956f4ae81214fd87ccb78f17fa09fa9b4935e45b63367c3f6485fadc0fe9b717.png": "shot_02.png"
+  },
+  "attempted": [
+    "open-desktop-adventures v1.0.0.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-28T06:17:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ODAA00001",
+    "name": "Open Desktop Adventures",
+    "search_title": "Open Desktop Adventures",
+    "version": "1.0.0",
+    "repo": "sergiou87/open-desktop-adventures",
+    "tag": "v1.0.0",
+    "asset": "open-desktop-adventures-v1.0.0-vita.vpk",
+    "url": "https://github.com/sergiou87/open-desktop-adventures/releases/download/v1.0.0/open-desktop-adventures-v1.0.0-vita.vpk",
+    "size": 3278683,
+    "sha256": "105a038e64a5ee0e636b1a91ec83eb982d2bce49963cce4a5c1df8779d8e0b48",
+    "creator": "sergiou87"
+  },
+  "completed_at": "2026-12-28T12:41:12+00:00"
+}

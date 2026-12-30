@@ -1,0 +1,40 @@
+{
+  "id": "openrct2-vita",
+  "tid": "ORCT00002",
+  "n": "OpenRCT2",
+  "d": "OpenRCT2 for the PlayStation Vita",
+  "ld": "A playable port of OpenRCT2 v0.5.8, the open-source re-implementation of RollerCoaster Tycoon 2. You need the files of the original game. They are not included.",
+  "aids": [
+    "nas-t"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- You need the files of the original game. They are not included.\n- Copy OpenRCT2.vpk to the memory card, for example to ux0:data/.\n- 2. Copy the original game\n- Update: install the new VPK over the old one. Parks and settings are in ux0:data/OpenRCT2/ and stay.\n- python vita/pack_objdata.py ObjData and copy it to ux0:data/OpenRCT2/.\n- OpenRCT2 requires original files of RollerCoaster Tycoon 2 to play. It can be bought at either Steam (https://store.steampowered.com/app/285330/RollerCoaster_Tycoon_2_Triple_Thrill_Pack/) or GOG.com (https://www.gog.com/game/rollercoaster_tycoon_2). If you have the original RollerCoaster Tycoon and its expansion packs, you can point OpenRCT2 to these (https://github.com/OpenRCT2/OpenRCT2/wiki/Loading-RCT1-scenarios-and-data) in order to play the original scenarios.",
+  "st": "Archive",
+  "v": "0.5.8-vita.1",
+  "vd": "2026-12-26",
+  "sz": 77396960,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2-vita/47b38f078f93291924369a482c80105d91d593196415512526023aa204b3fddb.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2-vita/6cbc5be7bb161eb441630f430762e0e309074bc780d7d64ff6e56905997081c9.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1510748888",
+  "su": "https://github.com/nas-t/OpenRCT2-Vita",
+  "rp": "https://github.com/nas-t/OpenRCT2-Vita/releases/tag/v0.5.8-vita.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/nas-t/OpenRCT2-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/nas-t/OpenRCT2-Vita/releases/download/v0.5.8-vita.1/OpenRCT2.vpk",
+      "rec": true
+    }
+  ]
+}

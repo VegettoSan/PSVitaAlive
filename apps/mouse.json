@@ -1,0 +1,40 @@
+{
+  "id": "mouse",
+  "tid": "MUSE00001",
+  "n": "MoUSE",
+  "d": "Project M.o.U.S.E",
+  "ld": "Driver and sample programs for midi in on PSTV/PSVITA",
+  "aids": [
+    "isage"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- Be sure to install libmouse.skprx plugin first.",
+  "st": "Legacy",
+  "v": "0.1",
+  "vd": "2025-01-19",
+  "sz": 1389131,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mouse/e4a1ff856e498f8d0d3cf8899d33cb1aa3074c9f8f9002cd2387027e31b3368b.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mouse/2cd4446e3b2331f0af912d9d185daa6593f603fbf651b4eab541e259b29a39c2.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:918917782",
+  "su": "https://github.com/isage/MoUSE",
+  "rp": "https://github.com/isage/MoUSE/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/isage/MoUSE"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/isage/MoUSE/releases/download/v0.1/mouse.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pokefirered-vita",
+  "tid": "PKFR00001",
+  "n": "Pokémon FireRed Vita",
+  "d": "Early Alpha native PS Vita port of pret/pokefirered with 3D voxel/HD-2D rendering and touch UI. No ROM or VPK included; build locally in the browser.",
+  "ld": "Unofficial native PS Vita port of Pokémon FireRed (v1.1 / REVISION=1) built from the pret/pokefirered decompilation, combining Kanto gameplay patches and 3D world/room generators from Pokemon-FireRed-3DS with the multicore Vita engine, 5-target HD-2D pipeline, and native 960x544 16:9 touch UI from pokeemerald-vita-3ds.\n\n- 3D Kanto & Sevii voxel overworld and walkable 3D interior rooms with day/night cycle, lit windows, street lamps, water reflections, weather, 30/60 FPS, and classic 2D mode.\n- Optional 5-target HD-2D pipeline with tilt-shift depth of field, bloom, light shafts, fireflies, foliage sway, Sobel tile relief, and 25°/35° camera angles.\n- 3D battles with 48 Mega Evolutions, Physical/Special move split, Renewed Trainer Teams, 260 visible wild species (full 386 National Dex completable solo), and 419 optional HGSS follower sprites.\n- Native 960x544 16:9 touch UI with 6 menu themes (GBA, RED, EMERALD, CRYSTAL, TROPICAL, ROYAL) and 3 save slots.\n- Supports English (BPRE) and Spanish (BPRS) v1.1 dumps.\n\nEARLY ALPHA (v0.1): expect bugs and visual glitches. Real PS Vita hardware is required (Vita3K shows a black screen).\n\nNO ROM OR VPK IS INCLUDED. Built VPK files contain copyrighted game data and are not distributed. Build your own VPK 100% locally in your browser using the Web VPK Builder (nothing is uploaded) or from source on Windows. The listed size corresponds to the Web Builder payload archive (FireRedVita-WebPayload.zip).",
+  "aids": [
+    "hctrrb"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "source-port"
+  ],
+  "v": "0.1",
+  "vd": "2026-12-02",
+  "req": "- Real homebrew-enabled PS Vita (HENkaku / Ensō); Vita3K is not supported\n- ur0:data/libshacccg.suprx (extract with ShaRKBR33D)\n- Disable overclock plugins (PSVshell, LOLIcon, etc.) for PKFR00001\n- Your own 16 MiB Pokémon FireRed v1.1 (.gba) dump: BPRE (English) or BPRS (Spanish)\n- Build your own VPK via the Web VPK Builder (100% local in browser) or from source on Windows\n- Saves and logs are stored in ux0:data/FRVITA/",
+  "sz": 9194815,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Official Website",
+      "n": "Web VPK Builder",
+      "u": "https://hctrrb.github.io/pokefirered-vita/"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/HctrRB/pokefirered-vita"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/HctrRB/pokefirered-vita/releases/tag/v0.1"
+    },
+    {
+      "t": "Documentation",
+      "n": "Build Guide",
+      "u": "https://github.com/HctrRB/pokefirered-vita/blob/main/docs/guides/BUILD_YOUR_OWN.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/HctrRB/pokefirered-vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/vita/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/01-mode-3d-hd2d.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/02-mode-3d-normal.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/04-world-pewter-night.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/05-world-3d-battle.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokefirered-vita/main/web/assets/web/captures/06-ui-hub-pewter.jpg"
+  ],
+  "cl": "0.1 (Early Alpha): First public release with 3D voxel Kanto & Sevii, walkable 3D interiors, 5-target HD-2D pipeline, 48 Mega Evolutions, visible wild Pokémon, HGSS followers, native 960x544 touch UI, 6 menu themes, and EN/ES Web VPK Builder.",
+  "sn": "GitHub",
+  "su": "https://github.com/HctrRB/pokefirered-vita",
+  "rp": "https://github.com/HctrRB/pokefirered-vita/releases/tag/v0.1"
+}

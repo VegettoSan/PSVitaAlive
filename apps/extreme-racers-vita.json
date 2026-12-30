@@ -1,0 +1,54 @@
+{
+  "id": "extreme-racers-vita",
+  "tid": "ERACERS01",
+  "n": "Extreme Racers",
+  "d": "Unofficial PS Vita port of Extreme Racers (2008), with GameTop installer included.",
+  "ld": "A 2008 Windows racing game from GameTop. Race three laps against five rivals across five tracks with five cars and nitro boost, unlocking new tracks and cars in a ten-race championship. Game Files include the extreme_racers.exe installer required for setup.",
+  "aids": [
+    "mctery"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "req": "HENkaku/Enso + VitaShell, install VPK, put extreme_racers.exe in ux0:data/ExtremeRacers/ (auto-unpacks on first run, ~45 MB extra free space; PC folder with game.exe also works). Optional: CapUnlocker.",
+  "st": "Archive",
+  "v": "0.7",
+  "vd": "2026-12-28",
+  "sz": 3173174,
+  "ic": "https://raw.githubusercontent.com/mctery/extreme-racers-vita/main/psvitaalive/media/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/mctery/extreme-racers-vita/main/docs/images/menu.jpg",
+    "https://raw.githubusercontent.com/mctery/extreme-racers-vita/main/docs/images/race.jpg",
+    "https://raw.githubusercontent.com/mctery/extreme-racers-vita/main/docs/images/mirror.jpg",
+    "https://raw.githubusercontent.com/mctery/extreme-racers-vita/main/docs/images/finish.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1505279744",
+  "su": "https://github.com/mctery/extreme-racers-vita",
+  "rp": "https://github.com/mctery/extreme-racers-vita/releases/tag/v0.7",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-extreme-racers-vita-eracers01/extreme-racers-vita%20v0.7.vpk",
+      "sz": 3173174,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/extreme-racers_202612/extreme_racers.exe",
+      "sz": 41751216,
+      "xp": "ux0:data/ExtremeRacers/",
+      "ips": [
+        "ExtremeRacers"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/mctery/extreme-racers-vita"
+    }
+  ]
+}

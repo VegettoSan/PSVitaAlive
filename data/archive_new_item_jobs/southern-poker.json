@@ -19,7 +19,7 @@
     "southern-poker v1.0.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-06T03:16:37+00:00",
   "source_spec": {
     "automatic": true,
@@ -34,5 +34,6 @@
     "size": 11612665,
     "sha256": "8a19b41fcffbbab5b8ad638a75976a2189ba32b483140afc230670859d07ff99",
     "creator": "omegamix475689-bot"
-  }
+  },
+  "completed_at": "2026-12-16T14:51:51+00:00"
 }

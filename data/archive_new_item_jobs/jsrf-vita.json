@@ -1,0 +1,61 @@
+{
+  "app_id": "jsrf-vita",
+  "identifier": "psvitaalive-jsrf-vita-jsrf00001",
+  "source_url": "https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.01/JSRF-Vita.vpk",
+  "files": {
+    "jsrf-vita v1.01.vpk": {
+      "size": 5076011,
+      "md5": "5e96d75d2b243892fdd8e5ebcb5e206b",
+      "sha256": "f44f4516e16d7b6271ed54b856fdabe4ff47f3edd266e5161cd8b3f5cc1e9225"
+    },
+    "icon0.png": {
+      "size": 5426,
+      "md5": "b2e40dcf3a8c56e743d0547b0b047f00",
+      "sha256": "5c36cf5283e3ea460a32cec0117a4d9d6538e74a6176c2a5792d0d5908e4a9ac"
+    },
+    "shot_01.png": {
+      "size": 121138,
+      "md5": "2956853e536af4b9b22be9d7ce6cede4",
+      "sha256": "85b40d4cc47ff10cc1d8af8c1656c182d2a035f3684ba685f5876ee7b16aff26"
+    },
+    "shot_02.png": {
+      "size": 54163,
+      "md5": "22a92d1267574824c555600a54d9b73b",
+      "sha256": "bb0c9bd192c5c6360adae42b53c3916bd2e7e516fd316446b196d45d11902549"
+    },
+    "SOURCES.txt": {
+      "size": 812,
+      "md5": "e92f198174e66661c8166c9d38f85e7d",
+      "sha256": "e5ed9ac931eb5198c46843011506377953de6475a205bec4f5033a09c299ea65"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/5c36cf5283e3ea460a32cec0117a4d9d6538e74a6176c2a5792d0d5908e4a9ac.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/85b40d4cc47ff10cc1d8af8c1656c182d2a035f3684ba685f5876ee7b16aff26.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jsrf-vita/bb0c9bd192c5c6360adae42b53c3916bd2e7e516fd316446b196d45d11902549.png": "shot_02.png"
+  },
+  "attempted": [
+    "jsrf-vita v1.01.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-29T01:20:35+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JSRF00001",
+    "name": "Jet Set Radio Future",
+    "search_title": "Jet Set Radio Future",
+    "version": "1.01",
+    "repo": "SonicMastr/JSRF-Vita",
+    "tag": "v1.01",
+    "asset": "JSRF-Vita.vpk",
+    "url": "https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.01/JSRF-Vita.vpk",
+    "size": 5076011,
+    "sha256": "f44f4516e16d7b6271ed54b856fdabe4ff47f3edd266e5161cd8b3f5cc1e9225",
+    "creator": "SonicMastr"
+  },
+  "completed_at": "2026-12-29T03:54:05+00:00"
+}

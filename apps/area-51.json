@@ -1,0 +1,68 @@
+{
+  "id": "area-51",
+  "tid": "AREA51GAM",
+  "n": "Area 51",
+  "d": "Native PS Vita port of Area 51 (Midway, 2005), the sci-fi shooter set inside the secret base. Needs your own Xbox (USA) disc image.",
+  "ld": "Native PS Vita port of Area 51 (Midway, 2005), based on the source code released by ProjectDreamland. The original game code runs natively on the Vita, with a new platform layer and renderer written for its hardware. It is not an emulator.\n\nYou are Ethan Cole, a HAZMAT specialist sent into Area 51 when a viral outbreak locks the base down.\n\nFeatures\n- New sceGxm renderer at the native 960x544.\n- 60 FPS, with an optional 30 FPS cap. Expect some slowdown in heavy fights.\n- The original Xbox effects: per-pixel lighting, reflections, dynamic shadows, fog, heat shimmer, glow and the mutant vision modes.\n- Full stereo sound, with music, speech and all cutscenes.\n- Remastered controls for the Vita and for controllers, with a toggle for the original button layout.\n- Campaign saves and a custom LiveArea.\n\nSetup\n1. Install CapUnlocker and libshacccg.suprx, then reboot.\n2. Install the VPK.\n3. On a PC, extract Area51-Vita-Data.zip and drag your own Xbox (USA) disc image onto setup\\setup.cmd. This prepares the game files and the cutscenes.\n4. Copy the data folder to ux0: and merge it with yours.\nThe full steps are in the README of the GitHub page.\n\nKnown issues\n- Heavy fights can drop below 60 FPS.\n- Split Screen and Online are not available yet.\n- There are no subtitles. The original game has no text for its speech.\n\nNo game files are included. This is an unofficial, non-commercial fan project, made with AI assistance and play-tested on a real Vita.\n\nCredits: Midway Studios Austin for the game, ProjectDreamland and its contributors for the source code, the VitaSDK contributors, GrapheneCt for CapUnlocker, and Ariel from the Vita Nuova Discord for the LiveArea artwork.",
+  "aids": [
+    "sabaudaniel"
+  ],
+  "cid": "ports",
+  "sids": [
+    "fps",
+    "shooter",
+    "source-port"
+  ],
+  "v": "1.3",
+  "vd": "2026-12-27",
+  "req": "- A PS Vita that runs homebrew. Tested on a PCH-1103 with firmware 3.65.\n- About 2.5 GB free on ux0:.\n- Your own Xbox (USA) disc image of Area 51. Other regions are untested. No game files are included.\n- A PC with Python 3.8 or newer to prepare the game files, and FFmpeg for the cutscenes.\n- Required: the CapUnlocker kernel plugin, which unlocks the fourth CPU core.\n- Required: libshacccg.suprx, the shader compiler.\n- Highly recommended: PSVshell or PSVshellPlus with the CPU at 500 MHz.",
+  "sz": 2699109,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-area-51-area51gam/area-51%20v1.3.vpk",
+      "sz": 2699109,
+      "rec": true
+    },
+    {
+      "t": "Plugin",
+      "n": "CapUnlocker 1.4 (Required)",
+      "u": "https://archive.org/download/plugins-ps-vita/CapUnlocker.skprx",
+      "sz": 5222,
+      "xp": "ur0:tai/",
+      "sec": "*KERNEL",
+      "ln": "ur0:tai/CapUnlocker.skprx",
+      "rq": true
+    },
+    {
+      "t": "Other",
+      "n": "Setup tool and shader cache (extract on a PC)",
+      "u": "https://github.com/sabaudaniel/Area51-vita/releases/download/v1.3/Area51-Vita-Data.zip"
+    },
+    {
+      "t": "Documentation",
+      "n": "How to install",
+      "u": "https://github.com/sabaudaniel/Area51-vita#how-to-install"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/sabaudaniel/Area51-vita"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a problem",
+      "u": "https://github.com/sabaudaniel/Area51-vita/issues"
+    }
+  ],
+  "ic": "https://archive.org/download/psvitaalive-area-51-area51gam/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-area-51-area51gam/shot_01.png"
+  ],
+  "rp": "https://github.com/sabaudaniel/Area51-vita/releases",
+  "su": "https://github.com/sabaudaniel/Area51-vita",
+  "sn": "GitHub",
+  "cl": "- Invisible enemies: enemies and objects no longer stop being drawn in long sessions, most often after turning into a mutant.\n- Black walls: walls no longer turn black or disappear when shots explode near them.\n- Stray grenades: on the Vita, grenades are thrown only from the top right corner of the screen.\n- Aiming: holding L, or L2 on a controller, now counts as one press.\n- DualShock 4 through ds4vita: the touch corners are off while you use the controller.\n- Controller vibration for DualShock 3 and 4 on a PS TV. Not yet tested on a PS TV.\n- Fuller shader cache: over 30 more prepared shaders, for fewer short pauses."
+}

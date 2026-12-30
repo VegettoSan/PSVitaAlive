@@ -1,0 +1,69 @@
+{
+  "id": "pokeemerald-vita-3ds",
+  "tid": "PKEM00001",
+  "n": "Pokémon Emerald Vita 3DS",
+  "d": "Native PS Vita port of pret/pokeemerald with 3D voxel/HD-2D rendering and touch UI. No ROM or VPK included; build your own VPK in the browser.",
+  "ld": "Unofficial native PS Vita port of Pokémon Emerald built from the pret/pokeemerald decompilation with Emerald 3DS features, vitaGL rendering, and an optional HD-2D visual mode.\n\n- 3D voxel overworld built live from the game's maps with sun/shadows, day/night cycle, lit windows, street lamps, weather, water reflections, and 30/60 FPS or classic 2D mode.\n- Optional HD-2D mode with tilt-shift depth of field, bloom, light shafts, fireflies, swaying foliage, and adjustable camera angle.\n- 3D battles, visible wild Pokémon in the overworld, HGSS follower Pokémon, accelerated clock, and time-based encounters.\n- Native 960x544 16:9 touch UI replacing GBA menus, Pokédex, Party, Bag, PokéNav, Fly map, PC boxes, and battle HUD with six menu themes.\n- Supports English (BPEE), Spanish (BPES), French (BPEF), Italian (BPEI), and Brazilian Portuguese (from an English BPEE dump).\n\nNO ROM OR VPK IS INCLUDED. Built VPK files contain copyrighted game data and are not distributed. Build your own VPK 100% locally in your browser using the Web VPK Builder (nothing is uploaded) or from source on Windows using your own cartridge dump. The listed size corresponds to the Web Builder payload archive (EmeraldVita-WebPayload.zip).",
+  "aids": [
+    "hctrrb"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "source-port"
+  ],
+  "v": "0.7",
+  "vd": "2026-12-15",
+  "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō)\n- ur0:data/libshacccg.suprx (shader compiler)\n- Your own 16 MiB Pokémon Emerald (.gba) dump: BPEE (EN / PT-BR), BPES (ES), BPEF (FR), or BPEI (IT)\n- Build your own VPK via the Web VPK Builder (100% local in browser) or from source on Windows\n- Saves and settings are stored in ux0:data/POKEVITA/ (back it up before upgrading)",
+  "sz": 29893507,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Official Website",
+      "n": "Web VPK Builder",
+      "u": "https://hctrrb.github.io/pokeemerald-vita-3ds/"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/HctrRB/pokeemerald-vita-3ds"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release Page",
+      "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/releases/tag/v0.7"
+    },
+    {
+      "t": "Documentation",
+      "n": "Player Wiki (EN / ES)",
+      "u": "https://hctrrb.github.io/pokeemerald-vita-3ds/wiki/"
+    },
+    {
+      "t": "Documentation",
+      "n": "Build Guide (English)",
+      "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/blob/v0.7/docs/guides/BUILD_YOUR_OWN.md"
+    },
+    {
+      "t": "Documentation",
+      "n": "Guía de compilación (Español)",
+      "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/blob/v0.7/docs/guides/BUILD_YOUR_OWN.es.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/HctrRB/pokeemerald-vita-3ds/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/vita/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/mode_3d_hd2d.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/mode_3d_normal.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/mode_2d_classic.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/ui_gba_hub.jpg",
+    "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/main/docs/screenshots/ui_gba_pokedex.jpg"
+  ],
+  "cl": "0.7: Added EN/ES Player Wiki, updated 3D buildings/bridges/vegetation/caves, improved Fly transition, water reflections, slope shadows, weather visibility, animated battle sprites, remote storage, Balanced EXP, pursuit for visible wild Pokémon, postgame event guides, and safer flash saves.",
+  "sn": "GitHub",
+  "su": "https://github.com/HctrRB/pokeemerald-vita-3ds",
+  "rp": "https://github.com/HctrRB/pokeemerald-vita-3ds/releases/tag/v0.7"
+}

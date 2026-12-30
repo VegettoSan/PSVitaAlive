@@ -1,0 +1,40 @@
+{
+  "id": "angry-birds-epic-vita",
+  "tid": "EPIC00001",
+  "n": "Angry Birds Epic",
+  "d": "Unofficial PS Vita port of Angry Birds Epic (All Stars 1.2.8.1). Game files not included.",
+  "ld": "Unofficial fan-made port of Angry Birds Epic (All Stars 1.2.8.1, Android) to the PS Vita. The game's original C# code (`libil2cpp.so`) runs natively on the console. The Unity engine has been replaced by a custom C++ engine written for this port: scenes, animation, particles, audio, UI and GXM graphics.",
+  "aids": [
+    "ddglyt"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install the kubridge (https://github.com/bythos14/kubridge) 0.3.1 plugin: copy kubridge.skprx to ur0:tai/, add ur0:tai/kubridge.skprx under KERNEL in ur0:tai/config.txt and reboot.\n- Copy your APK to ux0:data/epic/base.apk.\n- Tested on real hardware: startup, world map and battles. Arena, events and the later areas of the map have not been tested yet, and videos are skipped. If something breaks, please open an issue and attach ux0:data/epic/log.txt.\n- Install the kubridge (https://github.com/bythos14/kubridge) 0.3.1 plugin: copy kubridge.skprx to ur0:tai/ and add ur0:tai/kubridge.skprx under KERNEL in ur0:tai/config.txt. Reboot the console.\n- Copy your All Stars 1.2.8.1 APK to ux0:data/epic/base.apk.",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-22",
+  "sz": 1701095,
+  "ic": "https://archive.org/download/psvitaalive-angry-birds-epic-vita-epic00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-angry-birds-epic-vita-epic00001/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1507542812",
+  "su": "https://github.com/DDGLyt/angry-birds-epic-vita",
+  "rp": "https://github.com/DDGLyt/angry-birds-epic-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/DDGLyt/angry-birds-epic-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-angry-birds-epic-vita-epic00001/angry-birds-epic-vita%20v1.0.vpk",
+      "rec": true
+    }
+  ]
+}

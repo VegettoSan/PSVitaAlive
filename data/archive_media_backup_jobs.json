@@ -1,6 +1,67 @@
 {
   "schema_version": 1,
-  "pending": {},
+  "pending": {
+    "5bf8e31a4b2255271605a7f376861ed2da4941d996cde5da3c50b7e8c8e9bd00": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_1ff01c992b3e2c63af14ec2407712ab6b3b3bb585537556ce65b059eaddc4693.jpg",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/menu.jpg",
+      "info": {
+        "size": 84763,
+        "md5": "f31108021c3c38f449407ef6f804debb",
+        "sha256": "1ff01c992b3e2c63af14ec2407712ab6b3b3bb585537556ce65b059eaddc4693"
+      },
+      "created_at": "2026-12-16T22:13:11+00:00"
+    },
+    "da23e47f62867bdbba7f3ccc9fe74079b97bbacc428bb09816882a6caf29f62f": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_18b24e489c2fb42859d179e06f3969cc2af4bf509d3aae961ca03ef3555201ea.jpg",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/options.jpg",
+      "info": {
+        "size": 137867,
+        "md5": "57d17b1c174bf1541e0a53eb9eaa0dbb",
+        "sha256": "18b24e489c2fb42859d179e06f3969cc2af4bf509d3aae961ca03ef3555201ea"
+      },
+      "created_at": "2026-12-16T22:20:13+00:00"
+    },
+    "eaae1d115220a01fbff2b5400c1bab932224e88d78572830fe96bef7784b3a7e": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_3abb3cbb00e24fa6410d24f43d1194030351c86b60aa2abf2fb007ed49856633.jpg",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/snow.jpg",
+      "info": {
+        "size": 162617,
+        "md5": "fc11360520752d5a184437020f55f62f",
+        "sha256": "3abb3cbb00e24fa6410d24f43d1194030351c86b60aa2abf2fb007ed49856633"
+      },
+      "created_at": "2026-12-16T22:40:22+00:00"
+    },
+    "45aeebdd200226bbd5306aa4f11a00cf292ad2496c7937aa626eb9a3aa63d1df": {
+      "app_id": "vitasurf",
+      "identifier": "psvitaalive-vitasurf",
+      "filename": "media_8b49e93ed85a7732327f5470813c1e4b0b0720c38c3bfc6c0a2b4f9773be10ad.png",
+      "source_url": "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/297b385369d862274793af37ce6fc928e4447c73/sce_sys/pic0.png",
+      "info": {
+        "size": 1797,
+        "md5": "f994e9d6612e17f4b486faeb357dacd0",
+        "sha256": "8b49e93ed85a7732327f5470813c1e4b0b0720c38c3bfc6c0a2b4f9773be10ad"
+      },
+      "created_at": "2026-12-25T10:31:36+00:00"
+    },
+    "9b60fea37af4f44dfc2fead9bae73d2bc340b14d3aaff7ace8fbaec57afe44eb": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_b671fc8365499e3de5dba92e9f22279803cd5c32809b6e6aab4e80c2d126976f.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/desert.png",
+      "info": {
+        "size": 269457,
+        "md5": "7254e95a5c1f82c5574d3e2d52cd61dd",
+        "sha256": "b671fc8365499e3de5dba92e9f22279803cd5c32809b6e6aab4e80c2d126976f"
+      },
+      "created_at": "2026-12-28T22:50:06+00:00"
+    }
+  },
   "completed": {
     "e47bea4d6998a23afd7ae2a479d192a5a78929993c1c68676fe5e5d77ebbcbfe": {
       "app_id": "crosscraft-classic",
@@ -81,6 +142,358 @@
       "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/drl-jupiter-hell-classic/catalog-pic0.jpg",
       "sha256": "3ce37d1807b19ad45fa066977e4a710f3ef216b199adb20cb335273106b9452e",
       "completed_at": "2026-12-08T17:12:41+00:00"
+    },
+    "6c5dfd7392b776fb187c22c35dfcbd66cd5cc1052eb4cc6ddcd493509fef996e": {
+      "app_id": "aniwatch-vita",
+      "identifier": "psvitaalive-aniwatch-vita",
+      "filename": "media_b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/aniwatch-vita/icon0.png",
+      "sha256": "b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1",
+      "completed_at": "2026-12-16T19:42:03+00:00"
+    },
+    "9b19eacd2b9b2dca1615d72103827524925d668aa06663d4f41859de3ad2acf8": {
+      "app_id": "aniwatch-vita",
+      "identifier": "psvitaalive-aniwatch-vita",
+      "filename": "media_6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f.png",
+      "source_url": "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092542.png",
+      "sha256": "6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f",
+      "completed_at": "2026-12-16T19:42:05+00:00"
+    },
+    "dd377b9cca2239f6f456d27a6b2a67dc843fa6569ac3cffb6e24f30f3907befa": {
+      "app_id": "aniwatch-vita",
+      "identifier": "psvitaalive-aniwatch-vita",
+      "filename": "media_1b2bacdbdf3eefe7a99f76a411be9010c77644700a58e8dc681176d998166435.png",
+      "source_url": "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092639.png",
+      "sha256": "1b2bacdbdf3eefe7a99f76a411be9010c77644700a58e8dc681176d998166435",
+      "completed_at": "2026-12-16T19:42:08+00:00"
+    },
+    "667fc44f57be535712daf158d246589c6b59c8bcfb2af47056b4d1ecc53b9897": {
+      "app_id": "aniwatch-vita",
+      "identifier": "psvitaalive-aniwatch-vita",
+      "filename": "media_f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea.png",
+      "source_url": "https://raw.githubusercontent.com/sadports102/aniwatch-vita/caf17f7558bb54d14e358393744941f1a557a4c4/photos/2026-12-08-092710.png",
+      "sha256": "f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea",
+      "completed_at": "2026-12-16T22:12:58+00:00"
+    },
+    "79d182cc1521e6958fe0640075e8cf7eca582d71f5c9f33bee10c3fa44f076d7": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac.jpg",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/docs/images/hub.jpg",
+      "sha256": "3af5152e8819677adbe76baebba051b20cae77d928bab8b071cb942215cccfac",
+      "completed_at": "2026-12-16T22:20:10+00:00"
+    },
+    "2ea1ab1b2b2347093d87232e40ca0483dc59c40137a2da195a4bed60171ff952": {
+      "app_id": "modernflow",
+      "identifier": "psvitaalive-modernflow",
+      "filename": "icon0.png",
+      "source_url": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/assets/sce_sys/icon0.png",
+      "sha256": "f0a2d1fc944393b1deee29dc5f53b72efac3820459d9903b30a38e2cab1215e5",
+      "completed_at": "2026-12-20T22:14:36+00:00"
+    },
+    "98cf59daf055dd48bee0bf00cfacc917909641db5ffb2ec06a17cf4cb9e84712": {
+      "app_id": "music-vita",
+      "identifier": "psvitaalive-music-vita",
+      "filename": "media_c0055c56450525eb14aab3980d036ad4fe71f10d4dc0cf5daa2da5bb3e38fb61.png",
+      "source_url": "https://raw.githubusercontent.com/bvilleretro/music-vita/ceccbb23f84f42a10e37d40c2196e53e0e4cf483/sce_sys/pic0.png",
+      "sha256": "c0055c56450525eb14aab3980d036ad4fe71f10d4dc0cf5daa2da5bb3e38fb61",
+      "completed_at": "2026-12-21T12:16:43+00:00"
+    },
+    "3a3fc5adc5673da1d5b1d06d89216fda067a246ce28c37c678289bd4eb195842": {
+      "app_id": "modernflow",
+      "identifier": "psvitaalive-modernflow",
+      "filename": "media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
+      "source_url": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/cartridge.jpg",
+      "sha256": "ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7",
+      "completed_at": "2026-12-21T15:10:31+00:00"
+    },
+    "bf5a0a31bb713c5cd7d559813939f2c4db244aed1e9de7f7d32040b836d02751": {
+      "app_id": "modernflow",
+      "identifier": "psvitaalive-modernflow",
+      "filename": "shot_01.jpg",
+      "source_url": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/deckish.jpg",
+      "sha256": "ae6da55495bb435cd17a2df095e6ef20112a64212ae0500516e293d98954e087",
+      "completed_at": "2026-12-21T15:30:46+00:00"
+    },
+    "c429d3d668ab370ae859450b019a617f77ac7c578e2dd73c435b6c40e3a3bbcc": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05.jpg",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183192023.jpg",
+      "sha256": "4d832e368dde49a78326e83403230259adc713841c85e078e65e58aa1e9d4b05",
+      "completed_at": "2026-12-21T16:17:06+00:00"
+    },
+    "12be42c40ad759e09385a1b7eef0717ab58e21d611296ad5998a8a458e9992cc": {
+      "app_id": "pekka-kana-2-vita",
+      "identifier": "psvitaalive-pekka-kana-2-vita",
+      "filename": "icon0.png",
+      "source_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b1653a96dab6ffe0b676c7335752145805a3ef64b50746b254c9efc8662a19bb.png",
+      "sha256": "169ef1669e0a8d02da2bb451c14a073e1a369964828d9fabed3eaff2e773c120",
+      "completed_at": "2026-12-21T20:33:58+00:00"
+    },
+    "d0525a9a101de6b8977c403942c6dde3a7d120cefa2850e21ba38d04126ea217": {
+      "app_id": "modernflow",
+      "identifier": "psvitaalive-modernflow",
+      "filename": "media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
+      "source_url": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/flixish.jpg",
+      "sha256": "304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3",
+      "completed_at": "2026-12-21T22:47:22+00:00"
+    },
+    "a1bbc74542261b87540ab0a1adf947ba6009d887d92d0698d89f489223145c4c": {
+      "app_id": "modernflow",
+      "identifier": "psvitaalive-modernflow",
+      "filename": "shot_03.jpg",
+      "source_url": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/psish.jpg",
+      "sha256": "a187ffb9e7436d86f08bf663d6150ce44191770c8aa87225875628711bc21e02",
+      "completed_at": "2026-12-22T02:33:11+00:00"
+    },
+    "41c0d14b1a67794dbfdd40d850a2f47ce35d88a2cc4ec0445f27be2b385fc8e5": {
+      "app_id": "modernflow",
+      "identifier": "psvitaalive-modernflow",
+      "filename": "shot_04.jpg",
+      "source_url": "https://raw.githubusercontent.com/Eurycake/Modernflow/main/screenshots/xish.jpg",
+      "sha256": "580ad1649b278eeed45e939da6f8fc8df938892cdb1e0adf046b748d4982d5e6",
+      "completed_at": "2026-12-22T02:33:14+00:00"
+    },
+    "469aeeae57abc6a2cec2f537161badc4e2e4a58df0bd4d28462c2946fa7c26e1": {
+      "app_id": "crash-woc",
+      "identifier": "crash-bandicoot-the-wrath-of-cortex-ps-vita-port",
+      "filename": "media_16667f4f406bda016e559b39ffc5e674ba147ef0445a45717a78ec331e4ea8ae.png",
+      "source_url": "https://raw.githubusercontent.com/greencalxtal/crashwoc-vita/v0.3.1-beta/livearea/icon0.png",
+      "sha256": "16667f4f406bda016e559b39ffc5e674ba147ef0445a45717a78ec331e4ea8ae",
+      "completed_at": "2026-12-22T03:42:03+00:00"
+    },
+    "6f40d46647944cd8628a83026a7a39e65f5396b616db73d49530577a2f01c2a3": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-ps-vita.png",
+      "sha256": "aef9b7aaf2ace01649af19ab874c9426ddcbe5dfb59b56844366146725b2971a",
+      "completed_at": "2026-12-22T04:01:37+00:00"
+    },
+    "ec618e39165e0c84b4ed8d9f3820be32410fbbe6319b9a4b3edccd6f84cb8c4f": {
+      "app_id": "fheroes2",
+      "identifier": "psvitaalive-fheroes2",
+      "filename": "media_3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186.png",
+      "source_url": "https://raw.githubusercontent.com/robin994/NeoVitaDB-Catalog/main/icons_vita/0354-fheroes2.png",
+      "sha256": "3c5226edb9e0e6d2f076745dbccb3f89c2c6fd87f0adca96b04fbea48c0f4186",
+      "completed_at": "2026-12-22T04:05:39+00:00"
+    },
+    "2c8bc415f01c7e70f43f653a924b9e4e0ffbcc03dc04a8edce3ab4d7cf7c1c0a": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6.jpg",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183133216.jpg",
+      "sha256": "185697eb72ca75e8de833a0daef7baf97a6193831c836d7698872eabe7fdeea6",
+      "completed_at": "2026-12-22T04:26:36+00:00"
+    },
+    "c3cf8f439b913654eac9360dcd53e4b78e0cb7c67b95443695a032b038646d74": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_56dc5974cb3824e3e57a9db53d5617a1fa520b96dcd5aff050df738a48e3c65c.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-3ds.png",
+      "sha256": "56dc5974cb3824e3e57a9db53d5617a1fa520b96dcd5aff050df738a48e3c65c",
+      "completed_at": "2026-12-22T06:48:14+00:00"
+    },
+    "042bf9ca763eeda9b63683fb7460e33a6f7221901ce4ff174d3f3a125abf57f4": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/06-community.png",
+      "sha256": "18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927",
+      "completed_at": "2026-12-22T10:52:50+00:00"
+    },
+    "a6610ef489773328854200be96afd71a74d340eec887ac9cd4d393f44b3a313e": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_8e266fe58b1de7a70bbc17614f0ff2047d17862f66d93522cf57ae52759d709b.png",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/icon0.png",
+      "sha256": "8e266fe58b1de7a70bbc17614f0ff2047d17862f66d93522cf57ae52759d709b",
+      "completed_at": "2026-12-22T16:50:22+00:00"
+    },
+    "3cee9592e6b4cbcf4aaaf694d9130a2312dcd1862df143f370eb295c1580c4dc": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/04-player-profiles.png",
+      "sha256": "acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757",
+      "completed_at": "2026-12-22T22:34:38+00:00"
+    },
+    "39332b1fefb16f6b2d941597306fea9419d11c8a8cb97daeb646e37b3b616c5e": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/11-main-page-christmas.png",
+      "sha256": "9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a",
+      "completed_at": "2026-12-22T22:41:18+00:00"
+    },
+    "80b3892a804fcbe0e9f9cfcde8e1a1e553283f39586f3183076f2fe776364237": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/07-news-hub.png",
+      "sha256": "74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb",
+      "completed_at": "2026-12-22T22:43:19+00:00"
+    },
+    "f5224986aeb2c9f370cc2374d175b3b089371ac583620aa0a3341730be80178d": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_8058d831b8f412ad34c9be72753f6e18b604dba514a16d03092cebb6a3b54260.jpg",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183200178.jpg",
+      "sha256": "8058d831b8f412ad34c9be72753f6e18b604dba514a16d03092cebb6a3b54260",
+      "completed_at": "2026-12-22T23:14:05+00:00"
+    },
+    "08386c31af937a9456015e82516458a8395a05c5fc717336e5721946ba6b08cb": {
+      "app_id": "fheroes2",
+      "identifier": "psvitaalive-fheroes2",
+      "filename": "media_b40c4132bde59f0def9e6a668f39ef35b3a221a3a184f1b6622cba8847a6b1cd.jpg",
+      "source_url": "https://www.rinnegatamante.eu/vitadb/screenshots/dfd827eb465a9950e018754abf794bc1decabee6f7d7cb6848884a386d72f510.png",
+      "sha256": "b40c4132bde59f0def9e6a668f39ef35b3a221a3a184f1b6622cba8847a6b1cd",
+      "completed_at": "2026-12-23T11:52:53+00:00"
+    },
+    "b70eda693f475c07215234e60b185875a94c9258897f2626dd30b2b9b4229229": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-settings.png",
+      "sha256": "6efe7d8a580dd64421b20af04d5ecf86fb9d76507dc046bfdcb09443202a9c7f",
+      "completed_at": "2026-12-23T11:59:02+00:00"
+    },
+    "00ca21e6d8081ff47ee785fca66bbe1f8e627b2a74041d4b6415c351733d5d66": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_c2192e9e7fb7315544cccdc1c35eb519cda94455666c86488561cfa0bbb0e081.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.1-quick-menu.png",
+      "sha256": "c2192e9e7fb7315544cccdc1c35eb519cda94455666c86488561cfa0bbb0e081",
+      "completed_at": "2026-12-23T12:01:37+00:00"
+    },
+    "be03002f27f17406180b2b7324d5ae24a627ebd7a623e5415640d4c56d8626f0": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_ec0e2d384605dd824adbd264a03edb04a761edc7a27d4a1ac7fce454206d6aaa.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/icon0.png",
+      "sha256": "ec0e2d384605dd824adbd264a03edb04a761edc7a27d4a1ac7fce454206d6aaa",
+      "completed_at": "2026-12-23T23:50:09+00:00"
+    },
+    "97d6f17645f428ed8ddba2bf788c34945dd1517cb3fb39474d06ac5b239511d7": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/san-francisco.png",
+      "sha256": "ef1f6753d7702b814ecc27a96f2c1fad39ed3bf4b6393a11d0e843d06d40a5a8",
+      "completed_at": "2026-12-24T10:25:06+00:00"
+    },
+    "bf2bd5550a1a38d23e55dc4ef0bb5a042dc6ad6c9c0e75c617d04b87f60a98ef": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/12-game-library.png",
+      "sha256": "362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac",
+      "completed_at": "2026-12-25T09:37:55+00:00"
+    },
+    "82d76478ef0d969b5872814e93b9df390a0851279a12c9cd25ce738b6b3881c5": {
+      "app_id": "soccer-physics",
+      "identifier": "psvitaalive-soccer-physics",
+      "filename": "media_3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff.png",
+      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/settings.png",
+      "sha256": "3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff",
+      "completed_at": "2026-12-25T01:24:35+00:00"
+    },
+    "c1cce19f9a4366daf786922f94d28e1135a7c9ce5e31b687eab22786b5b45501": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_b6deb2e9b744d474d929c1c1aee7c18fec717ee4d6846caa502b591ea31ee703.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-coverflow.png",
+      "sha256": "b6deb2e9b744d474d929c1c1aee7c18fec717ee4d6846caa502b591ea31ee703",
+      "completed_at": "2026-12-25T01:35:45+00:00"
+    },
+    "ac80aeea766a9d30457759bb9218222557a7c1d9bdf3941b299a27ea4abb2c0d": {
+      "app_id": "soccer-physics",
+      "identifier": "psvitaalive-soccer-physics",
+      "filename": "media_6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430.png",
+      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/menu.png",
+      "sha256": "6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430",
+      "completed_at": "2026-12-25T01:38:09+00:00"
+    },
+    "bc9b981c23107255375713ee5c2a6313fb578fce418a5d520bbc91e507a0fdf0": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/cop-chase.png",
+      "sha256": "de59adf6c3b3870c129fef84814e2f1548eecdd63e055196560afc97d3f535c4",
+      "completed_at": "2026-12-25T05:18:19+00:00"
+    },
+    "bbebf20f0d5190f77aff8e235cd317bf27035b1063263ee85f82e84b22e2619b": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_2c7440d710933f76ef97e4ac95cb67698f4b004d428fb08cde7a35e9746bd316.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/amazon.png",
+      "sha256": "2c7440d710933f76ef97e4ac95cb67698f4b004d428fb08cde7a35e9746bd316",
+      "completed_at": "2026-12-25T22:22:42+00:00"
+    },
+    "0abf7100e0b5ffd9ddbad7b1bffffd4994569897ba01c622c72d076de674e45a": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_5e46b88fae05ac087f9c8ff84d5a13f03518ade17f34da81d0bff5077e711870.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/v1.11-character.png",
+      "sha256": "5e46b88fae05ac087f9c8ff84d5a13f03518ade17f34da81d0bff5077e711870",
+      "completed_at": "2026-12-25T22:38:36+00:00"
+    },
+    "42a8937d935cec5f7750bfb53543c92d54b17833fbad59b2c436fe20d73464b5": {
+      "app_id": "soccer-physics",
+      "identifier": "psvitaalive-soccer-physics",
+      "filename": "media_b920fbac6c468d05a012feb4e3a1f4a753c08211114f91c994b0729cacf81370.png",
+      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/match.png",
+      "sha256": "b920fbac6c468d05a012feb4e3a1f4a753c08211114f91c994b0729cacf81370",
+      "completed_at": "2026-12-26T15:51:28+00:00"
+    },
+    "015730e738d884b29426729076941e06b488d480aa611189707774777e7250a2": {
+      "app_id": "soccer-physics",
+      "identifier": "psvitaalive-soccer-physics",
+      "filename": "media_68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7.png",
+      "source_url": "https://raw.githubusercontent.com/disp06/Soccer_Physics_ps_vita/6dc2c3b24ed125380808a8ab150bb1ea509d4395/screenshots/win.png",
+      "sha256": "68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7",
+      "completed_at": "2026-12-26T16:10:05+00:00"
+    },
+    "64d85cdca4106f93db0e337a3b6e1089e7bfd7496a8e84ac07a41e691cc883d6": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_5f5cc951d683de1ff2abf616a1177412759136ddbfb7fd31f28958acbcb71f54.png",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/psvitaalive/media/england.png",
+      "sha256": "5f5cc951d683de1ff2abf616a1177412759136ddbfb7fd31f28958acbcb71f54",
+      "completed_at": "2026-12-27T19:55:16+00:00"
+    },
+    "ec557f4101a2f83944010a03e049a55efbc62c5a98a813c18f91953058c22307": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_40e6904a1f242ee9812c17cebc7d6a5aa8d7cb7dad0991111e91dfe723aa641e.png",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/bg.png",
+      "sha256": "40e6904a1f242ee9812c17cebc7d6a5aa8d7cb7dad0991111e91dfe723aa641e",
+      "completed_at": "2026-12-27T23:30:59+00:00"
+    },
+    "50ebc17a09950cbfeac36f3bda6cd88588133a36ad149780df44f0ea86e161c7": {
+      "app_id": "valdis-story-psvita",
+      "identifier": "valdis-story-psvita",
+      "filename": "media_0b5688e90bafd6cc4a5fff545f5de48128307a98ce8eac989bdc7a4eafebeeed.jpg",
+      "source_url": "https://raw.githubusercontent.com/Botarguirix/ValdisStoryVita/main/docs/arte/image-1796183147896.jpg",
+      "sha256": "0b5688e90bafd6cc4a5fff545f5de48128307a98ce8eac989bdc7a4eafebeeed",
+      "completed_at": "2026-12-28T16:46:37+00:00"
+    },
+    "de742072782acc123c3e0b3ab74c0778f0f4eb898d85e731e50bcf9f9d7518df": {
+      "app_id": "turbo-green-vita",
+      "identifier": "psvitaalive-turbo-green-vita",
+      "filename": "media_a81bdefee57e03c10f009d12d9dc3c4f502ebe9d9f5342cafdfbeaf0cbf5762c.png",
+      "source_url": "https://raw.githubusercontent.com/PoissMi/turbo-green-vita/f3f9827dd9f8a836835ac60ed20f69b8e3020d8d/static/sce_sys/livearea/contents/bg0.png",
+      "sha256": "a81bdefee57e03c10f009d12d9dc3c4f502ebe9d9f5342cafdfbeaf0cbf5762c",
+      "completed_at": "2026-12-29T03:56:56+00:00"
+    },
+    "b768f4f5ac00a524646af84fa1527fcf8c2015ba8b1afe28136ed33681868944": {
+      "app_id": "vita-auto",
+      "identifier": "psvitaalive-vita-auto",
+      "filename": "media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
+      "source_url": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-auto/716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
+      "sha256": "716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce",
+      "completed_at": "2026-12-29T14:12:22+00:00"
     }
   }
 }

@@ -36,8 +36,14 @@ on:
       - "scripts/orbit_auto_selection.py"
       - "scripts/archive_item_creation.py"
       - "scripts/archive_new_items_batch.py"
+      - "scripts/archive_zip_publication.py"
+      - "scripts/archive_daggerfall_multilingual.py"
+      - "scripts/archive_media_backup.py"
       - "tests/test_archive_item_creation.py"
       - "tests/test_archive_new_items_batch.py"
+      - "tests/test_archive_zip_publication.py"
+      - "tests/test_archive_daggerfall_multilingual.py"
+      - "tests/test_archive_media_backup.py"
       - "scripts/sync_release_updates.py"
       - "scripts/discord_notifications.py"
       - "tests/test_compact_game_catalogs_v2.py"
@@ -150,6 +156,15 @@ jobs:
           if [ -f requirements.txt ]; then
             pip install -r requirements.txt
           fi
+
+      - name: Test Archive.org Title ID naming and legacy compatibility (offline)
+        run: |
+          python -m pip install 'internetarchive==5.13.0' 'requests==2.32.5' 'Pillow==12.1.1'
+          python -m unittest discover -s tests -p 'test_archive_item_creation.py' -v
+          python -m unittest discover -s tests -p 'test_archive_new_items_batch.py' -v
+          python -m unittest discover -s tests -p 'test_archive_zip_publication.py' -v
+          python -m unittest discover -s tests -p 'test_archive_daggerfall_multilingual.py' -v
+          python -m unittest discover -s tests -p 'test_archive_media_backup.py' -v
 
       - name: Decide catalog mode (local only)
         id: mode

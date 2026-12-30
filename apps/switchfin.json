@@ -11,10 +11,10 @@
   "sids": [
     "streaming"
   ],
-  "v": "1.0.0",
-  "vd": "2026-12-08",
+  "v": "1.0.1",
+  "vd": "2026-12-14",
   "req": "Not specified",
-  "sz": 17944495,
+  "sz": 17998977,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-switchfin/icon0.png",
   "ss": [
@@ -28,7 +28,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-switchfin/switchfin%20v1.0.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-switchfin/switchfin%20v1.0.1.vpk",
       "rec": true
     },
     {

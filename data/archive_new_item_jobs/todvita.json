@@ -19,7 +19,7 @@
     "todvita v1.0.1.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-13T06:00:59+00:00",
   "source_spec": {
     "automatic": true,
@@ -41,5 +41,6 @@
       "md5": "d1512b880413100ab579e6a460e109c1",
       "sha256": "bc88fab19c3d437c34bdd3f944578947d6c40605ae92684f07365ee482988280"
     }
-  }
+  },
+  "completed_at": "2026-12-16T14:41:36+00:00"
 }

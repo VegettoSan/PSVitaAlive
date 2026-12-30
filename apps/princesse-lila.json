@@ -2,28 +2,32 @@
   "id": "princesse-lila",
   "tid": "PRLA00001",
   "n": "Princesse Lila",
-  "d": "Jeu homebrew PS Vita pour apprendre les jeux de plateforme à un enfant de 4 ans qui ne sait pas encore lire.",
-  "ld": "Jeu homebrew PS Vita pour apprendre les jeux de plateforme à un enfant de 4 ans qui ne sait pas encore lire. Toutes les consignes sont vocales. Le jeu n'a ni mort, ni chrono, ni game over, et tous les boutons font sauter.",
+  "d": "A first platformer for 4-year-olds: spoken hints in English, Spanish or French, no death, 42 levels in 7 worlds.",
+  "ld": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken, in English, Spanish or French (the console language by default, changeable on a settings screen), there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\n\n42 short levels in 7 worlds, picked on a world map: meadow, magic garden, beach, forest, snowy mountain, starry sky and night castle. Each level introduces one idea (jumping higher, gaps, enemies, moving and sinking platforms, slippery ice, low gravity, buttons that open doors). Progress is saved, with a crown for each finished level and a flag for each finished world. Runs at 60 fps.",
   "aids": [
     "hoopshaker"
   ],
-  "cid": "plugins",
+  "cid": "games",
   "sids": [
-    "other"
+    "platformer",
+    "casual"
   ],
-  "req": "- no data",
+  "req": "- Extended permissions (unsafe homebrew enabled in HENkaku settings)",
   "st": "Archive",
   "v": "02.10",
   "vd": "2026-12-13",
   "sz": 31774959,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/c8bf1677b40d832c5266f0624f52346bab4f466057a8cdc4eeaf907ae590c2ec.png"
+    "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/carte.png",
+    "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/champignons.png",
+    "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/radeaux.png",
+    "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/final.png"
   ],
   "sn": "Orbit",
   "si": "gh:1494718965",
   "su": "https://github.com/Hoopshaker/princesse-lila",
-  "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v01.11",
+  "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v02.10",
   "l": [
     {
       "t": "Repository",

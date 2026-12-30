@@ -9,13 +9,13 @@
 1. Prepare an official or authorized VPK download, its Title ID, version, file size, description, author information and available media.
 2. Select **Create** for a new application, or **Edit** and import the existing JSON to update one. Keep existing internal IDs and Title IDs stable; discuss identity changes with maintainers.
 3. Reuse existing author profiles and select official categories/subcategories. If a new author is needed, review and export its JSON as well. Multiple authors are supported.
-4. Add the primary **Download** link (name **VPK** for eligible automated updates), repository link where available, and any additional authorized files or references. Add extraction paths only for applicable types.
+4. Add the primary **Download** link (name **VPK** for eligible automated updates), an optional project/source link where available, and any additional authorized files or references. A public repository is recommended but never mandatory; link the best available official project or download page when no repository exists. Add extraction paths only for applicable types.
 5. Review the generator's final checks and export the files. Fork PSVitaAlive, put app files in `apps/` and new author files in `authors/`.
 6. Open a PR against `main` with the official project/release link and a summary of the changes. Address validation feedback and wait for maintainer review; a local export is not approval. Do not edit generated catalogs or unrelated records.
 
 Only submit metadata/media you have rights or permission to contribute. Do not represent another developer's work as your own or assume that a PR or a status label alone proves Verified identity. Automatic Verified approval remains a proposal.
 
-For advanced fields and examples, continue below, or read the [generator manual](../web/tools/app-generator/README.md), [release sync policy](../docs/AUTOMATIC_RELEASE_CATALOG_SYNC.md) and [validation workflow](../.github/workflows/validate.yml).
+For detailed VPK, Game Files, Data Files, ZIP, installed-root and image-hosting instructions, read the [Homebrew Distribution Guide](../docs/HOMEBREW_DISTRIBUTION_GUIDE.md). For advanced fields and examples, continue below, or read the [generator manual](../web/tools/app-generator/README.md), [release sync policy](../docs/AUTOMATIC_RELEASE_CATALOG_SYNC.md) and [validation workflow](../.github/workflows/validate.yml).
 
 ### Compact V2 example
 
@@ -134,6 +134,12 @@ Example (compact V2, illustrative URLs):
 
 This example illustrates link selection only; it is not a complete app record. The existing limit remains at most one recommended link per app.
 
+### File distribution requirements and recommendations
+
+Follow the [Homebrew Distribution Guide](../docs/HOMEBREW_DISTRIBUTION_GUIDE.md) when preparing installable files. In particular, use the exact primary VPK link name `VPK` for supported automatic release synchronization; classify required port data as `Game Files` and complementary resources such as shaders as `Data Files`; prefer ZIP Store (no compression); and declare only the top-level external installed root in `installed_paths`. Do not declare `installed_paths` for Game Files installed under `ux0:app/`.
+
+A `Repository` link is recommended, not required. If no public repository exists, provide the best available official project page, original announcement or primary download page using the appropriate link type.
+
 ### VitaDB link migration
 
 The automatic **VitaDB** catalog feed is no longer used. This does **not** mean that all existing VitaDB URLs in `apps/` have already been removed.
@@ -152,7 +158,7 @@ Use individual IDs:
 
 ## Media
 
-Use absolute HTTP(S) URLs for external icons/screenshots. Relative paths only if the file is published inside this repository’s public tree.
+Use absolute HTTP(S) URLs for external icons/screenshots. Relative paths only if the file is published inside this repository’s public tree. Use direct image-file URLs, not HTML gallery or item pages. Prefer GitHub RAW URLs (`raw.githubusercontent.com`) or direct Archive.org file URLs; other hosts may not be supported consistently by the PSVitaAlive client and website. See the [Homebrew Distribution Guide](../docs/HOMEBREW_DISTRIBUTION_GUIDE.md) for examples and checks.
 
 ## License
 

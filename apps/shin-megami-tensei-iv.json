@@ -1,0 +1,48 @@
+{
+  "id": "shin-megami-tensei-iv",
+  "tid": "SMTV00004",
+  "n": "Shin Megami Tensei IV",
+  "d": "Native PS Vita port of Shin Megami Tensei IV (3DS, USA), built from the game's decompiled code. Bring your own copy. Test build with both 3DS screens on one, HD textures and 2x upscaling.",
+  "ld": "A native PS Vita port of Shin Megami Tensei IV (3DS, USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nWhat it does\n- Both 3DS screens on the Vita's one screen: the menus of the bottom screen are laid out anew.\n- PlayStation button signs, or the Nintendo layout (settings menu, tab Controls).\n- Upscaling at 1.5x or 2x, a Glow switch and an FPS counter.\n- Can use the Citra/Azahar HD texture pack (optional, not included).\n- The right stick turns the camera.\n\nHold L + R and press Select for the settings menu.\n\nThis is a test build. Bugs are expected; known problems are listed with each release. Upscaling 2x can still be slow in some places.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own copy of Shin Megami Tensei IV (USA) with its v1.2.0 update, as decrypted dumps. The included script makes the port's four files from them on a PC (Python 3.8 or newer).\n- For the movies: ffmpeg on the PC. Without them the game skips its animated movies.\n\nThe first start builds the graphics once and takes about 7 minutes. A bar shows how far it is.\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the scripts are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (00.34), and send ux0:data/smt4/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Shin Megami Tensei IV decompilation, Masakado and Dagda for the one-screen interface, vitaGL by Rinnegatamante, and VitaSDK.",
+  "aids": [
+    "zilla416"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg"
+  ],
+  "v": "00.34",
+  "vd": "2026-12-26",
+  "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Shin Megami Tensei IV (USA) and its v1.2.0 update, both as decrypted dumps.\n- Four files made from them with the included script (needs Python 3.8+ on a PC): romfs.bin, romfs_update.bin, icon.bin and ngword.bin. Put them in ux0:data/smt4.\n- Optional: the movies folder (needs ffmpeg on the PC) and the textures folder (HD pack), in ux0:data/smt4 too.\n- Free space on ux0: about 2 GB, and about 1 GB more with the HD textures.\n- No game files are included in the VPK.",
+  "sz": 6143099,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.34/smt4_iv_00.34.vpk",
+      "sz": 6143099,
+      "rec": true
+    },
+    {
+      "t": "Data Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/megatenfourzip/smt4.zip",
+      "sz": 1503238554,
+      "xp": "ux0:data/",
+      "ips": [
+        "smt4"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "Releases and setup",
+      "u": "https://github.com/zilla416/SMT4-port-releases"
+    }
+  ],
+  "ic": "https://archive.org/download/smt4_vita_port/smt4_icon.png",
+  "ss": [
+    "https://archive.org/download/smt4_vita_port/smt4_kagome_tower.png"
+  ],
+  "rp": "https://github.com/zilla416/SMT4-port-releases/releases"
+}

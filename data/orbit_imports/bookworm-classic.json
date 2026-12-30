@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "bookworm-classic",
+  "candidate_key": "gh:1504032956",
+  "repo": "KartingSackboy06/bookworm-classic",
+  "tag": "v1.00",
+  "sha256": "58aaae242320ebed6ea29508fab608e93d48fa74b54414805643d1f6e045e061"
+}

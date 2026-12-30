@@ -1,0 +1,44 @@
+{
+  "id": "chex-quest-collection",
+  "tid": "CHEX00004",
+  "n": "Chex Quest Collection",
+  "d": "PS Vita collection launcher for Chex Quest 1, 2 and 3",
+  "ld": "One Vita app for **Chex Quest 1**, **Chex Quest 2** and **Chex Quest 3: Vanilla Edition**. Pick a game in the launcher and press **Cross** or **START** to play it: the games run at **60 frames per second** with a smooth, interpolated view, and **two to four consoles can play one game together over Wi-Fi**.",
+  "aids": [
+    "sanciopanza88"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- Copy your legally obtained game data into ux0:/data/chexquestcollection/: CHEX.WAD, CHEX2.WAD, chex3v.wad and chex3.deh. All four files go directly in that folder, with no subfolders.\n- The launcher. A proper menu: the three games plus a DATA FILES row, each game showing at a glance whether it is ready, menu music and blips, and the co-op and options screens. When a file is missing it does not fail: it opens a screen with a QR code for the game data, the folder to copy it into, and a live checklist that updates while you FTP the files across.\n- The VPK contains the launcher, not the game data. Copy your legally obtained files directly into ux0:/data/chexquestcollection/:\n- selecting the DATA FILES row (or pressing Square, or pressing Cross on a game that has no data yet) opens a screen with a QR code to download the data archive with your phone, a printable link, the folder to copy the files into, and a live checklist of the four files;\n- Every console needs the same game files. The consoles compare the",
+  "st": "Archive",
+  "v": "2.0",
+  "vd": "2026-10-10",
+  "sz": 2289411,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/32b86ed3a082d9dba074e3574ab0575f65f7860e84632726db110e6d66015348.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/d911884a34877cbc5c3bddc123933efb4c6df178c1c241e337e61b9d67b9806c.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/5c78952ee17e37bdf91341db53770daf759b646ac16eff6c5efeec9aea743a22.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/d5b56bb00a6f5a709cc480867ce22739e320a1181447cf0d2e5006dbb1743fd3.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/7396e3f22cc588345b723e0a788c034b08dd1745a28c5a23fba7bb85f7e9c54c.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chex-quest-collection/0089ba6345e630a6bac66bf6620e97c869bef1b163280e5ccf800580d53f0375.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1403131869",
+  "su": "https://github.com/SancioPanza88/chex-quest-collection",
+  "rp": "https://github.com/SancioPanza88/chex-quest-collection/releases/tag/v2.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SancioPanza88/chex-quest-collection"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/SancioPanza88/chex-quest-collection/releases/download/v2.0/ChexQuestCollection.vpk",
+      "rec": true
+    }
+  ]
+}

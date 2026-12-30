@@ -1,0 +1,70 @@
+{
+  "id": "settingsdeploy",
+  "tid": "SETTINGSDEPLOY",
+  "n": "SettingsDeploy",
+  "d": "The menu of VitaDeploy, by SKGleba, inside the Vita's own Settings. Experimental.",
+  "ld": "The menu of VitaDeploy, by SKGleba, inside the Vita's own Settings. Experimental.\n\nHow to use it:\n- Open the Vita's Settings and go to the last entry, VitaDeploy\n- Choose File Manager, Install a Different OS, App Downloader or Miscellaneous\n- Entries marked with ! can erase memories or change the firmware: they work only after you turn on I Know What I Am Doing, which goes off after each one\n\nWhat it does:\n- SD2Vita on grw0:, battery, volume limit and formatting work without the VitaDeploy app\n- Another firmware, App Downloader and internal memory card open VitaDeploy, which has to be installed\n- File Manager opens VitaShell, and Install HENkaku opens the browser at jailbreak.psp2.dev\n\nUsed on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 1.1 has only passed tests on a PC. Written with the help of AI.",
+  "aids": [
+    "silvercrow"
+  ],
+  "cid": "system",
+  "sids": [
+    "firmware-tools",
+    "system-manager"
+  ],
+  "v": "1.1",
+  "vd": "2026-12-28",
+  "req": "- Firmware 3.60 or 3.65, with Ensō or HENkaku\n- Another firmware, App Downloader and internal memory card need the VitaDeploy app\n- If you use yamt.suprx, its line has to stay last under *NPXS10015: move this one above it\n- Restart after installing, and keep a copy of config.txt on a PC. If the Vita does not start, turn it on holding L: plugins are skipped.",
+  "sz": 25190,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/AUTOPLUG2/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/screenshots/SETTINGSDEPLOY.png"
+  ],
+  "l": [
+    {
+      "t": "Plugin",
+      "n": "settingsdeploy.suprx",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/settingsdeploy.suprx",
+      "sz": 15548,
+      "xp": "ur0:tai/",
+      "sec": "*NPXS10015",
+      "ln": "ur0:tai/settingsdeploy.suprx",
+      "rq": true
+    },
+    {
+      "t": "Plugin",
+      "n": "cfgk_v05.skprx (VitaDeploy 1.2.3 by SKGleba)",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/cfgk_v05.skprx",
+      "sz": 5828,
+      "xp": "ur0:data/settingsdeploy/",
+      "sec": "none",
+      "rq": true
+    },
+    {
+      "t": "Plugin",
+      "n": "naavls.skprx (VitaDeploy 1.2.3 by SKGleba)",
+      "u": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/v3.1.1/AUTOPLUG2/resources/plugins/naavls.skprx",
+      "sz": 3814,
+      "xp": "ur0:data/settingsdeploy/",
+      "sec": "none",
+      "rq": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+    },
+    {
+      "t": "Documentation",
+      "n": "README",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/settingsdeploy/README.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+    }
+  ],
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/settingsdeploy-v1.1"
+}

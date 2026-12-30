@@ -16,7 +16,7 @@
   "v": "0.2.2",
   "vd": "2026-11-29",
   "sz": 750341,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-auto/716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
+  "ic": "https://archive.org/download/psvitaalive-vita-auto/media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png",
   "su": "https://github.com/Gavwalsh15/Vita_Auto",
   "rp": "https://github.com/Gavwalsh15/Vita_Auto/releases/tag/v0.2.2",
   "l": [
@@ -44,6 +44,6 @@
     }
   ],
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-auto/716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png"
+    "https://archive.org/download/psvitaalive-vita-auto/media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png"
   ]
 }

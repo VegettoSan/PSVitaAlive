@@ -1,0 +1,42 @@
+{
+  "id": "swamp-attack-to-vita",
+  "tid": "SWMP00001",
+  "n": "Swamp Attack",
+  "d": "Unofficial PS Vita wrapper/port of Swamp Attack (Only v3.0.1!, Android) with touchscreen controls and OpenAL audio.",
+  "ld": "Unofficial PS Vita wrapper/port of **Swamp Attack** (v3.0.1, Android / Marmalade SDK).",
+  "aids": [
+    "lukemcpe"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Note: No copyrighted game files are included in this repository. You must supply your own legitimately obtained Android APK (v3.0.1) of Swamp Attack.\n- PS Vita / PS TV with CFW (HENkaku / h-encore).\n- kubridge.skprx installed and loaded in ur0:tai/config.txt.\n- Copy the game data from your APK's assets/ folder into ux0:data/swampattack/ (you can skip mmadsdk/).\n- Place SwampAttack.s3e into ux0:data/swampattack/ (it is unpacked automatically on first launch).",
+  "st": "Archive",
+  "v": "1.1",
+  "vd": "2026-12-26",
+  "sz": 1183674,
+  "ic": "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/shot_02.png",
+    "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/shot_03.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1504166503",
+  "su": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita",
+  "rp": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita/releases/tag/1.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Lukemcpe/Swamp_Attack_to_Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-swamp-attack-to-vita-swmp00001/swamp-attack-to-vita%20v1.1.vpk",
+      "rec": true
+    }
+  ]
+}

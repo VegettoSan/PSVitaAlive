@@ -1,0 +1,42 @@
+{
+  "id": "ddnet-psvita",
+  "tid": "DDNT02003",
+  "n": "DDNet",
+  "d": "Hello everyone, this is a native port of the game ddnet on psvita",
+  "ld": "A native port of **DDraceNetwork (DDNet)** (v20.3) for the **PlayStation Vita**.",
+  "aids": [
+    "ilopiko"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-10",
+  "sz": 54108419,
+  "ic": "https://archive.org/download/psvitaalive-ddnet-psvita/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-ddnet-psvita/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-ddnet-psvita/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-ddnet-psvita/shot_03.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1491824506",
+  "su": "https://github.com/ilopiko/ddnet-psvita",
+  "rp": "https://github.com/ilopiko/ddnet-psvita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/ilopiko/ddnet-psvita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-ddnet-psvita/ddnet-psvita%20v1.0.vpk",
+      "rec": true
+    }
+  ]
+}

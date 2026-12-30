@@ -1,0 +1,56 @@
+{
+  "app_id": "vita-abs",
+  "identifier": "psvitaalive-vita-abs",
+  "source_url": "https://github.com/Breezyslasher/Vita_abs/releases/download/Beta-0.4.2/VitaABS.Beta-0.4.2.vpk",
+  "files": {
+    "vita-abs Beta-0.4.2--efa223ca41af157e6b0563ab.vpk": {
+      "size": 9952081,
+      "md5": "bcb085b48e6ff178048039bc7350fda3",
+      "sha256": "b5ed28a78cfe85348c279f9ea61eb4248768bc1370d9c05122e90899e912acaf"
+    },
+    "icon0.png": {
+      "size": 5069,
+      "md5": "864192a2e3164c5ac87c0c758340c937",
+      "sha256": "c6feab0a398d87d65512d477a20ca53334cbe3ded06b42c69c4d9ea23f115eea"
+    },
+    "shot_01.png": {
+      "size": 10491,
+      "md5": "f8a0a8f452214c560ccd4d5e12e63c2b",
+      "sha256": "5e2b7b5f69f8729aba68ef7314d5c3377c04cd8685d7f3a5749f375f0c19efaf"
+    },
+    "shot_02.png": {
+      "size": 146,
+      "md5": "e85a94b4169b562b99a7c4d0fa2b345f",
+      "sha256": "c8155d2b431ea566b7f6639d88e51c4475835b5d8a23030b23c94820e5457378"
+    },
+    "SOURCES.txt": {
+      "size": 829,
+      "md5": "7d3718d3f012e59c089f55d8397ed885",
+      "sha256": "147c4e62a0156de9b92361db1c90441a6a82e5832066aa12f983bf232672b58e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/c6feab0a398d87d65512d477a20ca53334cbe3ded06b42c69c4d9ea23f115eea.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/5e2b7b5f69f8729aba68ef7314d5c3377c04cd8685d7f3a5749f375f0c19efaf.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/c8155d2b431ea566b7f6639d88e51c4475835b5d8a23030b23c94820e5457378.png": "shot_02.png"
+  },
+  "attempted": [
+    "vita-abs Beta-0.4.2--efa223ca41af157e6b0563ab.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-16T22:11:12+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VABS00001",
+    "name": "VitaABS",
+    "search_title": "VitaABS",
+    "version": "Beta-0.4.2",
+    "repo": "Breezyslasher/Vita_abs",
+    "tag": "Beta-0.4.2",
+    "asset": "VitaABS.Beta-0.4.2.vpk",
+    "url": "https://github.com/Breezyslasher/Vita_abs/releases/download/Beta-0.4.2/VitaABS.Beta-0.4.2.vpk",
+    "size": 9952081,
+    "sha256": "b5ed28a78cfe85348c279f9ea61eb4248768bc1370d9c05122e90899e912acaf",
+    "creator": "Breezyslasher"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "app_id": "ddnet-psvita",
+  "identifier": "psvitaalive-ddnet-psvita",
+  "source_url": "https://github.com/ilopiko/ddnet-psvita/releases/download/v1.0/DDNet-PSVita-ilopiko.vpk",
+  "files": {
+    "ddnet-psvita v1.0.vpk": {
+      "size": 54108419,
+      "md5": "618c02858248ccb00115d387c35fc465",
+      "sha256": "aa3dd51879897cda002a2c2720662266c7b85cbaa5adbb51bc323214a66796c7"
+    },
+    "icon0.png": {
+      "size": 5028,
+      "md5": "c0d4d35188820fc0cd3cdfcbf5b4c072",
+      "sha256": "47844dd5feda8107322c101bb2a214a80ce6ebbd2d342103e124311fe14db288"
+    },
+    "shot_01.jpg": {
+      "size": 82944,
+      "md5": "6837ae524e68d3e1125a238871000cb8",
+      "sha256": "9d79d13b607dc695bb05c171cc7e9e33df95e2ac2a74c878b46b493068e35527"
+    },
+    "shot_02.jpg": {
+      "size": 91232,
+      "md5": "1166966e80aa75fd7aa9a94e129278c1",
+      "sha256": "e88fec9f218485addb0382ce91b7a56e79a1ec12bfc2aca4047876815afd3988"
+    },
+    "shot_03.jpg": {
+      "size": 69931,
+      "md5": "8323221a4c0c0e7071299e8a52797266",
+      "sha256": "e76eeea83dc0f7e97e6ad0a4c85d112f3df089e5e681ca2bd0feaf8953aeb324"
+    },
+    "SOURCES.txt": {
+      "size": 979,
+      "md5": "83b80590cb22ed5c84cd8021f3c7728b",
+      "sha256": "ad449be6b6bb7dd70d69c46dae816030dacbe062131c12a07da06117a0a88673"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/47844dd5feda8107322c101bb2a214a80ce6ebbd2d342103e124311fe14db288.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/9d79d13b607dc695bb05c171cc7e9e33df95e2ac2a74c878b46b493068e35527.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/e88fec9f218485addb0382ce91b7a56e79a1ec12bfc2aca4047876815afd3988.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ddnet-psvita/e76eeea83dc0f7e97e6ad0a4c85d112f3df089e5e681ca2bd0feaf8953aeb324.jpg": "shot_03.jpg"
+  },
+  "attempted": [
+    "ddnet-psvita v1.0.vpk",
+    "icon0.png",
+    "shot_01.jpg",
+    "shot_02.jpg",
+    "shot_03.jpg",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-13T23:50:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "DDNT02003",
+    "name": "DDNet",
+    "search_title": "DDNet",
+    "version": "1.0",
+    "repo": "ilopiko/ddnet-psvita",
+    "tag": "v1.0",
+    "asset": "DDNet-PSVita-ilopiko.vpk",
+    "url": "https://github.com/ilopiko/ddnet-psvita/releases/download/v1.0/DDNet-PSVita-ilopiko.vpk",
+    "size": 54108419,
+    "sha256": "aa3dd51879897cda002a2c2720662266c7b85cbaa5adbb51bc323214a66796c7",
+    "creator": "ilopiko"
+  },
+  "completed_at": "2026-12-14T04:16:21+00:00"
+}

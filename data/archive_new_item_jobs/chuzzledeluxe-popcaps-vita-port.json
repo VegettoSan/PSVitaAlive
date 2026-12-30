@@ -1,0 +1,82 @@
+{
+  "app_id": "chuzzledeluxe-popcaps-vita-port",
+  "identifier": "psvitaalive-chuzzledeluxe-popcaps-vita-port-pccz00001",
+  "source_url": "https://github.com/creeperhat4-del/chuzzledeluxe-popcaps-vita-port/releases/download/v1.0.1/chuzzle.vpk",
+  "files": {
+    "chuzzledeluxe-popcaps-vita-port v1.0.1.vpk": {
+      "size": 9466452,
+      "md5": "20f58a2ccfd4eddb95a1ccaf4a426a9b",
+      "sha256": "268fb4a6427a22e9836b2169d5429320abbe02d1dbc9b11594244cb994c24ab1"
+    },
+    "icon0.png": {
+      "size": 12480,
+      "md5": "8587ef3547220393631fbe724ed67ca1",
+      "sha256": "2b0b50d99c7fefd75d2bfa245dce0f744643861e250b134e7093591c35bcd3c0"
+    },
+    "shot_01.png": {
+      "size": 504799,
+      "md5": "033b7894db6b75beb64697b1bd7f709c",
+      "sha256": "42c9110b363ea2091d11400b89e4598e63b15f3fff66830597597d0df47176f4"
+    },
+    "shot_02.png": {
+      "size": 480419,
+      "md5": "5abbc0366393a6b61beed88a5974a9cb",
+      "sha256": "9f5e858132e338864f952c6ab5c3fb38b7f7e66392636ab63067b6f855244191"
+    },
+    "shot_03.png": {
+      "size": 232433,
+      "md5": "1f740d64d66415d78262cc000e603c3d",
+      "sha256": "eeb41b2a35e950e89645287d7bd694c1983254af844a3a21991e01aae38c6326"
+    },
+    "shot_04.png": {
+      "size": 531266,
+      "md5": "58896c836647a0f6aef17e9d7c290be5",
+      "sha256": "baa252b95d6529a299a7bab8aca23a64c7936230516f38433ffbffa7f5001a45"
+    },
+    "shot_05.png": {
+      "size": 504213,
+      "md5": "062dd1ae55442af258cfcdbe66ca2482",
+      "sha256": "3b0a31152772b0b2c028fbcc2211d032a30829c3bc5efd7f5496528518ef323b"
+    },
+    "SOURCES.txt": {
+      "size": 1520,
+      "md5": "ae9e9f9a0d778ef92fece77de278a8d4",
+      "sha256": "0b8c307934a00a0fc3cb308dc10ffbec54d1d42ce3bbb0970900e593c87fa328"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/2b0b50d99c7fefd75d2bfa245dce0f744643861e250b134e7093591c35bcd3c0.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/42c9110b363ea2091d11400b89e4598e63b15f3fff66830597597d0df47176f4.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/9f5e858132e338864f952c6ab5c3fb38b7f7e66392636ab63067b6f855244191.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/eeb41b2a35e950e89645287d7bd694c1983254af844a3a21991e01aae38c6326.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/baa252b95d6529a299a7bab8aca23a64c7936230516f38433ffbffa7f5001a45.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/chuzzledeluxe-popcaps-vita-port/3b0a31152772b0b2c028fbcc2211d032a30829c3bc5efd7f5496528518ef323b.png": "shot_05.png"
+  },
+  "attempted": [
+    "chuzzledeluxe-popcaps-vita-port v1.0.1.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "shot_03.png",
+    "shot_04.png",
+    "shot_05.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-28T16:36:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PCCZ00001",
+    "name": "Chuzzle Deluxe",
+    "search_title": "Chuzzle Deluxe",
+    "version": "1.0.1",
+    "repo": "creeperhat4-del/chuzzledeluxe-popcaps-vita-port",
+    "tag": "v1.0.1",
+    "asset": "chuzzle.vpk",
+    "url": "https://github.com/creeperhat4-del/chuzzledeluxe-popcaps-vita-port/releases/download/v1.0.1/chuzzle.vpk",
+    "size": 9466452,
+    "sha256": "268fb4a6427a22e9836b2169d5429320abbe02d1dbc9b11594244cb994c24ab1",
+    "creator": "creeperhat4-del"
+  },
+  "completed_at": "2026-12-29T00:35:32+00:00"
+}

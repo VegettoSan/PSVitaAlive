@@ -315,6 +315,186 @@
       "status": "PUBLISHED_VERIFIED",
       "created_at": "2026-12-08T17:40:33+00:00",
       "completed_at": "2026-12-08T17:52:31+00:00"
+    },
+    "a782a2ed6f2b17152a876b1c704ce5399c3fa8836564233fbf1a7cb4c7e31d59": {
+      "app_id": "aitd-series-engine-vita",
+      "title_id": "AITD00001",
+      "identifier": "psvitaalive-aitd-series-engine-vita",
+      "create": false,
+      "asset": {
+        "repo": "xesf/aitd",
+        "tag": "v0.7.3",
+        "release_id": 480841572,
+        "asset_id": 876548313,
+        "name": "aitd-vita-0.7.3.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-vita-0.7.3.zip",
+        "size": 767874,
+        "updated_at": "2026-12-13T21:47:18Z",
+        "digest": "sha256:76ae8f631ee18110718afc1ad69cdbe9b4b562ded9b82a8202a4e28433368106"
+      },
+      "inner": {
+        "entry": "aitd.vpk",
+        "size": 743288,
+        "sha256": "2140774c4765c5e137485660732f0a1541640c3c6aa753a566caa2f8447ab86e",
+        "title_id": "AITD00001"
+      },
+      "outer_sha256": "76ae8f631ee18110718afc1ad69cdbe9b4b562ded9b82a8202a4e28433368106",
+      "name": "aitd-series-engine-vita v0.7.3--zip-2140774c4765c5e1.vpk",
+      "sources": "aitd-series-engine-vita v0.7.3--zip-2140774c4765c5e1-SOURCES.txt",
+      "files": {
+        "aitd-series-engine-vita v0.7.3--zip-2140774c4765c5e1.vpk": {
+          "size": 743288,
+          "md5": "99e670878b7b64123ecc0e51d6525a9c",
+          "sha256": "2140774c4765c5e137485660732f0a1541640c3c6aa753a566caa2f8447ab86e"
+        },
+        "aitd-series-engine-vita v0.7.3--zip-2140774c4765c5e1-SOURCES.txt": {
+          "size": 483,
+          "md5": "58d31d2a0d51063dd12ba0a917766133",
+          "sha256": "376b56ab7c24d5b944786223f32ef221366847587843da7c44e02802f9e6b388"
+        }
+      },
+      "attempted": [
+        "aitd-series-engine-vita v0.7.3--zip-2140774c4765c5e1.vpk",
+        "aitd-series-engine-vita v0.7.3--zip-2140774c4765c5e1-SOURCES.txt"
+      ],
+      "status": "PUBLISHED_VERIFIED",
+      "created_at": "2026-12-14T05:29:52+00:00",
+      "completed_at": "2026-12-14T05:34:51+00:00"
+    },
+    "9980273b4dc7fb0b2475074a61903fa92e81f386e3cdacda37ed83ad5f482970": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "identifier": "pacn-jump-ps-vita",
+      "create": false,
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.2",
+        "release_id": 492189122,
+        "asset_id": 919253713,
+        "name": "PacNJump-v0.9.2-Vita.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.2/PacNJump-v0.9.2-Vita.zip",
+        "size": 1189144,
+        "updated_at": "2026-12-22T03:12:54Z",
+        "digest": "sha256:79f27dbc40a494d8b45d4069861b4feea117ae5c40f24d28d2a7c65d15713599"
+      },
+      "inner": {
+        "entry": "pacnjump-vita/pacnjump.vpk",
+        "size": 1188060,
+        "sha256": "d71b2d9f7a8ff79d3e4d202964fcd1d3993522ce156fc739f865af9a0428b62a",
+        "title_id": "PNJN00001"
+      },
+      "outer_sha256": "79f27dbc40a494d8b45d4069861b4feea117ae5c40f24d28d2a7c65d15713599",
+      "name": "pac-n-jump v0.9.2--zip-d71b2d9f7a8ff79d.vpk",
+      "sources": "pac-n-jump v0.9.2--zip-d71b2d9f7a8ff79d-SOURCES.txt",
+      "files": {
+        "pac-n-jump v0.9.2--zip-d71b2d9f7a8ff79d.vpk": {
+          "size": 1188060,
+          "md5": "65517fcc37215994aed291cd5827bca1",
+          "sha256": "d71b2d9f7a8ff79d3e4d202964fcd1d3993522ce156fc739f865af9a0428b62a"
+        },
+        "pac-n-jump v0.9.2--zip-d71b2d9f7a8ff79d-SOURCES.txt": {
+          "size": 548,
+          "md5": "504cdf84c28327d2a2c68f7c4f26d4cd",
+          "sha256": "9becb9661fc3295eff06af9787a62f46ec3ff6fa968108562e8fb0135fe107e7"
+        }
+      },
+      "attempted": [
+        "pac-n-jump v0.9.2--zip-d71b2d9f7a8ff79d.vpk",
+        "pac-n-jump v0.9.2--zip-d71b2d9f7a8ff79d-SOURCES.txt"
+      ],
+      "status": "PUBLISHED_VERIFIED",
+      "created_at": "2026-12-22T04:26:03+00:00",
+      "completed_at": "2026-12-22T06:48:07+00:00"
+    },
+    "056c6d3fc22ddeda59cbb06ed4f13e91a84c4dea4e3c268e765873f2f79fa9f6": {
+      "app_id": "pac-n-jump",
+      "title_id": "PNJN00001",
+      "identifier": "pacn-jump-ps-vita",
+      "create": false,
+      "asset": {
+        "repo": "heyjonanderson/pacnjumpnative",
+        "tag": "v0.9.4",
+        "release_id": 494132836,
+        "asset_id": 926318972,
+        "name": "PacNJump-v0.9.4-Vita.zip",
+        "url": "https://github.com/heyjonanderson/PacNJumpNative/releases/download/v0.9.4/PacNJump-v0.9.4-Vita.zip",
+        "size": 1188605,
+        "updated_at": "2026-12-23T06:46:08Z",
+        "digest": "sha256:e784152ebf0a6341d12fc9dce05e5c7154d6139e7a2aaaee2b91319d407f6baa"
+      },
+      "inner": {
+        "entry": "pacnjump-vita/pacnjump.vpk",
+        "size": 1187519,
+        "sha256": "3390bba7ed3f88cad4f6317ba13b9d29cfde66316bc0e249a2146436cbee0067",
+        "title_id": "PNJN00001"
+      },
+      "outer_sha256": "e784152ebf0a6341d12fc9dce05e5c7154d6139e7a2aaaee2b91319d407f6baa",
+      "name": "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca.vpk",
+      "sources": "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca-SOURCES.txt",
+      "files": {
+        "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca.vpk": {
+          "size": 1187519,
+          "md5": "2c474594011ec45db0fa9b077a547a3f",
+          "sha256": "3390bba7ed3f88cad4f6317ba13b9d29cfde66316bc0e249a2146436cbee0067"
+        },
+        "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca-SOURCES.txt": {
+          "size": 548,
+          "md5": "d4f86b245296a16a99c1b0f9bd69ad2c",
+          "sha256": "eb5018898af3f375bfcfe5bac6b9952834886c4923cf2c717b6533188fbcf55b"
+        }
+      },
+      "attempted": [
+        "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca.vpk",
+        "pac-n-jump v0.9.4--zip-3390bba7ed3f88ca-SOURCES.txt"
+      ],
+      "status": "PUBLISHED_VERIFIED",
+      "created_at": "2026-12-23T13:52:19+00:00",
+      "completed_at": "2026-12-23T15:02:45+00:00"
+    },
+    "5812cb2b7262aad9c711c2df8153fb1b0d8aa63a71f6680af898bc66b269b742": {
+      "app_id": "fheroes2",
+      "title_id": "FHOMM0002",
+      "identifier": "psvitaalive-fheroes2",
+      "create": false,
+      "asset": {
+        "repo": "ihhub/fheroes2",
+        "tag": "1.1.19",
+        "release_id": 498476031,
+        "asset_id": 946766510,
+        "name": "fheroes2_psv.zip",
+        "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_psv.zip",
+        "size": 15149923,
+        "updated_at": "2026-12-26T14:03:29Z",
+        "digest": "sha256:f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a"
+      },
+      "inner": {
+        "entry": "fheroes2.vpk",
+        "size": 15139047,
+        "sha256": "47b11379626c388c067e261bdca129ab350f1e17c571c851e2add545397d7185",
+        "title_id": "FHOMM0002"
+      },
+      "outer_sha256": "f031d764e6fb530ba73d841b57652ed0f3d1ce0decec43dd639c86107f37606a",
+      "name": "fheroes2 v1.1.19--zip-47b11379626c388c.vpk",
+      "sources": "fheroes2 v1.1.19--zip-47b11379626c388c-SOURCES.txt",
+      "files": {
+        "fheroes2 v1.1.19--zip-47b11379626c388c.vpk": {
+          "size": 15139047,
+          "md5": "c8949f5d052bb435fe95a95ebf2cd345",
+          "sha256": "47b11379626c388c067e261bdca129ab350f1e17c571c851e2add545397d7185"
+        },
+        "fheroes2 v1.1.19--zip-47b11379626c388c-SOURCES.txt": {
+          "size": 504,
+          "md5": "adbcd53cd79b52b4b2af4f7508a94d9d",
+          "sha256": "7ccbbc6f1a3291296ae22a322fd3c345564c14223afb5d4b2af5e1afa76f93d8"
+        }
+      },
+      "attempted": [
+        "fheroes2 v1.1.19--zip-47b11379626c388c.vpk",
+        "fheroes2 v1.1.19--zip-47b11379626c388c-SOURCES.txt"
+      ],
+      "status": "PUBLISHED_VERIFIED",
+      "created_at": "2026-12-26T16:09:43+00:00",
+      "completed_at": "2026-12-26T16:35:31+00:00"
     }
   }
 }

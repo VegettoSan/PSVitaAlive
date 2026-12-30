@@ -1,0 +1,53 @@
+{
+  "app_id": "vitanetview",
+  "identifier": "psvitaalive-vitanetview-vnsf00001",
+  "source_url": "https://github.com/radi7777/VitaNetView/releases/download/v0.1/VitaNetView.vpk",
+  "files": {
+    "vitanetview v0.1.vpk": {
+      "size": 11205884,
+      "md5": "d4e9e9ddcdd5d1c3894f2a16ab98b04c",
+      "sha256": "c39ed42d988518d3ee3d353dd1b3a993ffa7fde4bc6833361861fbb1ebae6ab3"
+    },
+    "icon0.png": {
+      "size": 6764,
+      "md5": "a1695a5bba7bb48768ece38248b763e1",
+      "sha256": "27f48ab0bf2210b92390dd47edde9b8244c5a33e34efd83a5d61f61e6e0409e4"
+    },
+    "shot_01.png": {
+      "size": 36866,
+      "md5": "3b71e50ee0822dfc4780e576f88ac9a9",
+      "sha256": "6192a5ea6ed945c285b3e751e0beac0ad258b3f3a0e379bc5904de8cb95f3f83"
+    },
+    "SOURCES.txt": {
+      "size": 644,
+      "md5": "09e87ca4dc7f5a83c4e247b3595112ba",
+      "sha256": "2acc9576c8c345363b14ad98a1a8d92477bc42db9c6c23d458a44fed0b7e13d5"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/27f48ab0bf2210b92390dd47edde9b8244c5a33e34efd83a5d61f61e6e0409e4.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/6192a5ea6ed945c285b3e751e0beac0ad258b3f3a0e379bc5904de8cb95f3f83.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitanetview v0.1.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-29T17:42:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VNSF00001",
+    "name": "VitaNetView",
+    "search_title": "VitaNetView",
+    "version": "0.1",
+    "repo": "radi7777/VitaNetView",
+    "tag": "v0.1",
+    "asset": "VitaNetView.vpk",
+    "url": "https://github.com/radi7777/VitaNetView/releases/download/v0.1/VitaNetView.vpk",
+    "size": 11205884,
+    "sha256": "c39ed42d988518d3ee3d353dd1b3a993ffa7fde4bc6833361861fbb1ebae6ab3",
+    "creator": "Thomas Radeck"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "app_id": "mdk-vita",
+  "identifier": "psvitaalive-mdk-vita-mdkr00001",
+  "source_url": "https://github.com/SuperVitaKDM/mdk-vita/releases/download/v2.0.22/MDK_Vita.vpk",
+  "files": {
+    "mdk-vita v2.0.22.vpk": {
+      "size": 2651390,
+      "md5": "84f440c41f6d4412f7931743497be9e7",
+      "sha256": "c6e96fe4a39abe45659bc4643b72e77ffec42cb9ba091090c4d13af096907958"
+    },
+    "icon0.png": {
+      "size": 3147,
+      "md5": "c9d8003af57d0a1994c722c3df9408f3",
+      "sha256": "50ce1bad8f0bf09b3e97596f2fd767f78be0701f01d6ad0f1fc0e3a39aff4595"
+    },
+    "shot_01.png": {
+      "size": 11418,
+      "md5": "a975b75f9a955401235bec166ae2fe2a",
+      "sha256": "751974a7b5f47a44b086dcd14680749b3c5a12e99d8c4915fdb692e56b21fb48"
+    },
+    "shot_02.png": {
+      "size": 10440,
+      "md5": "8e9588b72575d7e9b5a138eb92b6fda5",
+      "sha256": "59f87bbeca9061b8fa875a2ae42444754877b9af0d93a589e732209615bd9d8a"
+    },
+    "SOURCES.txt": {
+      "size": 807,
+      "md5": "8c013eec0df685be60eb39a7d0c47a94",
+      "sha256": "3fccb2b099a361fa3639edccbe3d2f1c4a06ff48f8d5e6d77b0c1d854530289f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/50ce1bad8f0bf09b3e97596f2fd767f78be0701f01d6ad0f1fc0e3a39aff4595.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/751974a7b5f47a44b086dcd14680749b3c5a12e99d8c4915fdb692e56b21fb48.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mdk-vita/59f87bbeca9061b8fa875a2ae42444754877b9af0d93a589e732209615bd9d8a.png": "shot_02.png"
+  },
+  "attempted": [
+    "mdk-vita v2.0.22.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-29T17:51:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MDKR00001",
+    "name": "MDK Vita",
+    "search_title": "MDK Vita",
+    "version": "2.0.22",
+    "repo": "SuperVitaKDM/mdk-vita",
+    "tag": "v2.0.22",
+    "asset": "MDK_Vita.vpk",
+    "url": "https://github.com/SuperVitaKDM/mdk-vita/releases/download/v2.0.22/MDK_Vita.vpk",
+    "size": 2651390,
+    "sha256": "c6e96fe4a39abe45659bc4643b72e77ffec42cb9ba091090c4d13af096907958",
+    "creator": "SuperVitaKDM"
+  },
+  "completed_at": "2026-12-29T18:30:32+00:00"
+}

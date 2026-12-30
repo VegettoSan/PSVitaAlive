@@ -1,0 +1,45 @@
+{
+  "id": "soccer-physics",
+  "tid": "SOCP00001",
+  "n": "Soccer Physics",
+  "d": "Christmas soccer with snowdrifts, keeper controls and local two-player matches.",
+  "ld": "Share a Vita with a friend or play solo against Normal, Godlike or adaptive Nightmare CPU opponents. In the Christmas Edition, snow builds up between goals, reduces grip and forms drifts. Toggle snow or choose a series to five or ten match wins in Settings. Press Up or Triangle for the whole team, or use Left, Square or the on-screen GK buttons for keeper-only jumps. Includes Endless mode and a local Nightmare win-streak record.",
+  "aids": [
+    "disp06"
+  ],
+  "cid": "ports",
+  "sids": [
+    "sports"
+  ],
+  "req": "All game data is included in the VPK.",
+  "st": "Archive",
+  "v": "1.04",
+  "vd": "2026-12-23",
+  "sz": 7547569,
+  "ic": "https://archive.org/download/psvitaalive-soccer-physics/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-soccer-physics/media_6768358ade05e1638f6a89a6c4b34a20ed5a77bd5ae8bf8e0e3f4386b51b1430.png",
+    "https://archive.org/download/psvitaalive-soccer-physics/media_b920fbac6c468d05a012feb4e3a1f4a753c08211114f91c994b0729cacf81370.png",
+    "https://archive.org/download/psvitaalive-soccer-physics/media_3e35fa61d1705dfb43ef6ff0e16405c9c0a66550ebc2b60740e6ffad0a8468ff.png",
+    "https://archive.org/download/psvitaalive-soccer-physics/media_68a24892307bfbe033f3831114995c8997fecdb6df9a7ddb4d37ddd22a38a1c7.png"
+  ],
+  "sn": "GitHub",
+  "si": "gh:1496755901",
+  "su": "https://github.com/disp06/Soccer_Physics_ps_vita",
+  "rp": "https://github.com/disp06/Soccer_Physics_ps_vita/releases/tag/v1.04",
+  "cl": "Christmas Edition adds snow and blizzards, keeper-only controls, match series and Nightmare streaks. Smaller touch controls and a compact series banner leave more of the pitch visible. Includes revised ball rebounds and automatic pause after sleep.",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-soccer-physics/soccer-physics%20v1.04.vpk",
+      "sz": 7547569,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/disp06/Soccer_Physics_ps_vita"
+    }
+  ]
+}

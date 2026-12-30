@@ -19,7 +19,7 @@
     "fluxvita Main--eb814be3ca3b78c0734c5605.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-02T04:54:32+00:00",
   "source_spec": {
     "automatic": true,
@@ -34,5 +34,6 @@
     "size": 1606606,
     "sha256": "ee1db769e6fd205cd6dc7230ec024607f0a4bc3b04a3307f3a4492edc77a46b2",
     "creator": "Matty"
-  }
+  },
+  "completed_at": "2026-12-16T22:10:31+00:00"
 }

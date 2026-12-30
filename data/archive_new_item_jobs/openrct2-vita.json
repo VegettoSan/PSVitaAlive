@@ -1,0 +1,50 @@
+{
+  "app_id": "openrct2-vita",
+  "identifier": "psvitaalive-openrct2-vita-orct00002",
+  "source_url": "https://github.com/nas-t/OpenRCT2-Vita/releases/download/v0.5.8-vita.1/OpenRCT2.vpk",
+  "files": {
+    "openrct2-vita 0.5.8-vita.1--9e69bd401924fccaddc0b9cd.vpk": {
+      "size": 77396960,
+      "md5": "a7d87e621ab4b5b1d69a093f6708b85e",
+      "sha256": "a523505bdf5a299a44846c4bd4b734c3a593f1312c61cb8ea8b20dfb9278580f"
+    },
+    "icon0.png": {
+      "size": 4747,
+      "md5": "5f401b203df59c19ca6e74b2f8fba29c",
+      "sha256": "47b38f078f93291924369a482c80105d91d593196415512526023aa204b3fddb"
+    },
+    "shot_01.png": {
+      "size": 11552,
+      "md5": "55b32d62913198429220cf109b926cd9",
+      "sha256": "6cbc5be7bb161eb441630f430762e0e309074bc780d7d64ff6e56905997081c9"
+    },
+    "SOURCES.txt": {
+      "size": 658,
+      "md5": "710e49b67dc9ba2772e1b806d491c27b",
+      "sha256": "77e4f84e56471bd1b737ef1a28125bb35baf6cb94c99d3cd372b986bbb93ecc7"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2-vita/47b38f078f93291924369a482c80105d91d593196415512526023aa204b3fddb.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/openrct2-vita/6cbc5be7bb161eb441630f430762e0e309074bc780d7d64ff6e56905997081c9.png": "shot_01.png"
+  },
+  "attempted": [
+    "openrct2-vita 0.5.8-vita.1--9e69bd401924fccaddc0b9cd.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-26T16:30:53+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "ORCT00002",
+    "name": "OpenRCT2",
+    "search_title": "OpenRCT2",
+    "version": "0.5.8-vita.1",
+    "repo": "nas-t/OpenRCT2-Vita",
+    "tag": "v0.5.8-vita.1",
+    "asset": "OpenRCT2.vpk",
+    "url": "https://github.com/nas-t/OpenRCT2-Vita/releases/download/v0.5.8-vita.1/OpenRCT2.vpk",
+    "size": 77396960,
+    "sha256": "a523505bdf5a299a44846c4bd4b734c3a593f1312c61cb8ea8b20dfb9278580f",
+    "creator": "nas-t"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dqvi-vita",
+  "tid": "DQVIN0001",
+  "n": "Dragon Quest VI",
+  "d": "Dragon Quest VI (Android) native Unity-free port for PS Vita",
+  "ld": "A native PS Vita port of the Android version of *Dragon Quest VI: Realms of Revelation* (Square Enix, v1.0.4).",
+  "aids": [
+    "frangarcj"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Install dqvin.vpk, kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (skip FdFix if you already use rePatch).\n- Convert your own Google Play v1.0.4 APK and OBB main.112 with the web converter (https://frangarcj.github.io/dqvi_vita/) or tools/make_data.py, then copy the result to ux0:data/dqvi/. See the README (https://github.com/frangarcj/dqvi_vita#readme) for the full steps.\n- No Unity runtime is involved and no game data is included: you convert your own copy of the game once, on a PC.\n- A hacked PS Vita with taiHEN (https://github.com/yifanlu/taiHEN). Install kubridge: copy kubridge.skprx (releases (https://github.com/bythos14/kubridge/releases/)) to ux0:tai/ and add it under KERNEL in ux0:tai/config.txt:\n- Install FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (not needed if you use rePatch) so the game files stay open across a console suspend; the port also reopens them itself when a read fails.\n- Copy the contents of dqvi_data/ (or of the folder you chose in the web page; or the dqvi folder of dqvi.zip) to ux0:data/dqvi/ on the Vita (FTP via VitaShell, or USB). Total size ~430 MB.",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-09",
+  "sz": 1673887,
+  "ic": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_04.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1441049860",
+  "su": "https://github.com/frangarcj/dqvi_vita",
+  "rp": "https://github.com/frangarcj/dqvi_vita/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/frangarcj/dqvi_vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/dqvi-vita%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

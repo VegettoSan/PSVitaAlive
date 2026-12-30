@@ -1,0 +1,40 @@
+{
+  "id": "bully-vitamodmenu",
+  "tid": "BMMI00001",
+  "n": "Bully Mod Menu",
+  "d": "An in-game mod menu for the PS Vita port of Bully: Anniversary Edition: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing.",
+  "ld": "An in-game mod menu for the PS Vita port of **Bully: Anniversary Edition**: fast travel, weapons, cars, cheats, unlocks, fighting styles, a money multiplier, time and weather, plus a minimap with the real town map, waypoints with directions on the map, and car stealing. Hold **D-pad Down** in free roam to open it.",
+  "aids": [
+    "dustinbeckford"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "other"
+  ],
+  "req": "- This repository contains no game files. The installer builds what it needs from your own copy of the game.\n- You need a PS Vita with HENkaku/Ensō, taiHEN and VitaShell, and the Bully Vita port with its game data in\n- opacity. The overlay plugin corrects that when the game starts; nothing needs to be switched on.\n- Settings: the same way back. string.format(\"BM?k\", place) goes through the library's sprintf pointer, where the plugin answers with a",
+  "st": "Archive",
+  "v": "1.7",
+  "vd": "2026-12-22",
+  "sz": 306145,
+  "ic": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/icon0.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1497130710",
+  "su": "https://github.com/dustinbeckford/bully-vitamodmenu",
+  "rp": "https://github.com/dustinbeckford/bully-vitamodmenu/releases/tag/v1.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/dustinbeckford/bully-vitamodmenu"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-bully-vitamodmenu-bmmi00001/bully-vitamodmenu%20v1.7.vpk",
+      "rec": true
+    }
+  ]
+}

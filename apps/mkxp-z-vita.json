@@ -13,9 +13,9 @@
   ],
   "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
   "st": "Archive",
-  "v": "0.7.0-alpha",
-  "vd": "2026-12-07",
-  "sz": 43101054,
+  "v": "0.7.5-alpha",
+  "vd": "2026-12-16",
+  "sz": 45653103,
   "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/mkxp-z-vita%20v0.7.0-alpha.vpk",
+      "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/mkxp-z-vita%20v0.7.5-alpha.vpk",
       "rec": true
     },
     {

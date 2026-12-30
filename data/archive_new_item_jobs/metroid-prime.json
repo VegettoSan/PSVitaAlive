@@ -1,0 +1,33 @@
+{
+  "app_id": "metroid-prime",
+  "identifier": "psvitaalive-metroid-prime-ps-vita",
+  "source_url": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.12/MetroidPrimeVita.vpk",
+  "files": {
+    "metroid-prime v1.12.vpk": {
+      "size": 14271776,
+      "md5": "7731245b369ff37c6fae42dfbf3d1dd3",
+      "sha256": "fcf3ba370f803c60a181fb84b1a26e36f12394ba6f952a373fe4803535c2187d"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "metroid-prime v1.12.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-25T09:35:56+00:00",
+  "existing_item": true,
+  "source_spec": {
+    "automatic": true,
+    "title_id": "MPPT00001",
+    "name": "Metroid Prime",
+    "search_title": "Metroid Prime",
+    "version": "1.12",
+    "repo": "CuriousFox446/Metroid-Prime-Vita-Port",
+    "tag": "1.12",
+    "asset": "MetroidPrimeVita.vpk",
+    "url": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.12/MetroidPrimeVita.vpk",
+    "size": 14271776,
+    "sha256": "fcf3ba370f803c60a181fb84b1a26e36f12394ba6f952a373fe4803535c2187d",
+    "creator": "CuriousFox446"
+  }
+}

@@ -29,9 +29,9 @@
     },
     {
       "t": "Game Files",
-      "n": "Game Files English",
-      "u": "https://archive.org/download/halo-ce-ps-vita-direct3d/Game%20Files%20English.zip",
-      "sz": 1857573356,
+      "n": "Game Files + Multiplayer English",
+      "u": "https://archive.org/download/halo-ce-ps-vita-direct3d/Game%20Files%20for%20PSVA%20Halo%20CE%20EN.zip",
+      "sz": 2147483648,
       "xp": "ux0:data/",
       "ips": [
         "haloce-vita"
@@ -43,6 +43,7 @@
       "u": "https://github.com/BirchWoodGod/halo-ce-vita"
     }
   ],
+  "dr": 1,
   "ic": "https://archive.org/download/halo-ce-ps-vita-direct3d/icon0.png",
   "ss": [
     "https://archive.org/download/halo-ce-ps-vita-direct3d/shot0.png",

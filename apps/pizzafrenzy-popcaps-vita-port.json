@@ -1,0 +1,44 @@
+{
+  "id": "pizzafrenzy-popcaps-vita-port",
+  "tid": "PCPF00001",
+  "n": "Pizza Frenzy",
+  "d": "An unofficial port of the Windows version of Pizza Frenzy (Sprout Games / PopCap Games, 2005) to the PlayStation Vita.",
+  "ld": "An unofficial port of the Windows version of Pizza Frenzy (Sprout Games / PopCap Games, 2005) to the PlayStation Vita. It uses static recompilation. The game's x86 program is translated to C ahead of time and built for the Vita's ARM CPU. It is not emulation.",
+  "aids": [
+    "creeperhat4-del"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Make the data folder from your own copy of the game (see the README) and copy release/pizza/ to ux0:data/popcap/.\n- libshacccg.suprx must be at ur0:data/libshacccg.suprx. NoTrpDrm is needed for trophies.\n- executable. It does not run without them. You copy your game's folder to ux0:data/popcap/pizza/ on your Vita (see [Installing](#installing)).\n- Trophies, 28 of them with a platinum, with icons made from the game's own art. This needs the NoTrpDrm plugin, see\n- A PS Vita or PS TV on HENkaku/Ensō.\n- libshacccg.suprx at ur0:data/libshacccg.suprx. The port uses it once, on the first launch, to prepare its drawing\n- About 40 MB of free space on ux0:.\n- Copy the folder release/pizza/ to ux0:data/popcap/ on the Vita, so that the game is in ux0:data/popcap/pizza/.\n- Trophies need the NoTrpDrm (https://github.com/Rinnegatamante/NoTrpDrm) plugin. The VPK has the trophy pack in it:",
+  "st": "Archive",
+  "v": "1.0.0",
+  "vd": "2026-12-23",
+  "sz": 8680538,
+  "ic": "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_02.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_03.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_04.png",
+    "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/shot_05.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1508138834",
+  "su": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port",
+  "rp": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/tag/v1.0.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/pizzafrenzy-popcaps-vita-port%20v1.0.0.vpk",
+      "rec": true
+    }
+  ]
+}

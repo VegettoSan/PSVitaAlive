@@ -1,0 +1,40 @@
+{
+  "id": "tales-of-guybrush-vita",
+  "tid": "TOMI00001",
+  "n": "Tales of Monkey Island",
+  "d": "Unofficial readable C++ rewrite of the engine behind Tales of Monkey Island, for the PS Vita",
+  "ld": "An unofficial, non-commercial fan port of all five chapters of Telltale Games' 2009 adventure Tales of Monkey Island* to the **PS Vita**. Chapter 1 is the furthest along; see Status for what has and has not been tested.",
+  "aids": [
+    "maxxieheart"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- This download contains no game data. You need your own copy of the PC release. The port is made and checked with the GOG version; others, such as Steam's, may work but have not been tested.\n- Your saved games are in ux0:data, apart from the program. A copy of the TOMI00001_pc folders there is still a good idea before any update.\n- reads the data files of the PC release, which you copy from your own copy of the game.\n- This repository contains no game data and no original code. To play, you need your own legally\n- Enable Unsafe Homebrew turned on in Settings → HENkaku Settings, because the port raises the\n- Copy TOMI.vpk (from a release, or built as below) to ux0: and install it in VitaShell (X → Install).",
+  "st": "Archive",
+  "v": "1.2",
+  "vd": "2026-12-27",
+  "sz": 2302014,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1513053235",
+  "su": "https://github.com/maxxieheart/tales-of-guybrush-vita",
+  "rp": "https://github.com/maxxieheart/tales-of-guybrush-vita/releases/tag/v1.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/maxxieheart/tales-of-guybrush-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-tales-of-guybrush-vita-tomi00001/tales-of-guybrush-vita%20v1.2.vpk",
+      "rec": true
+    }
+  ]
+}

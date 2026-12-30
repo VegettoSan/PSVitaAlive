@@ -1,0 +1,40 @@
+{
+  "id": "vitanetview",
+  "tid": "VNSF00001",
+  "n": "VitaNetView",
+  "d": "Small, fast web browser for the PS Vita, based on NetSurf",
+  "ld": "A small, fast web browser for the PS Vita (homebrew), based on NetSurf. It is meant for quickly looking something up on the go. There is no JavaScript, so pages that depend on it do not work or are incomplete.",
+  "aids": [
+    "radi7777"
+  ],
+  "cid": "networking",
+  "sids": [
+    "web-browser"
+  ],
+  "req": "- Install: copy VitaNetView.vpk to the Vita and install it with VitaShell (\"Enable unsafe homebrew\" has to be on in the HENkaku settings).\n- to the Vita and install it with VitaShell. \"Enable unsafe homebrew\" has to be on in the HENkaku",
+  "st": "Archive",
+  "v": "0.1",
+  "vd": "2026-12-27",
+  "sz": 11205884,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/27f48ab0bf2210b92390dd47edde9b8244c5a33e34efd83a5d61f61e6e0409e4.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitanetview/6192a5ea6ed945c285b3e751e0beac0ad258b3f3a0e379bc5904de8cb95f3f83.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1513802199",
+  "su": "https://github.com/radi7777/VitaNetView",
+  "rp": "https://github.com/radi7777/VitaNetView/releases/tag/v0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/radi7777/VitaNetView"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/radi7777/VitaNetView/releases/download/v0.1/VitaNetView.vpk",
+      "rec": true
+    }
+  ]
+}

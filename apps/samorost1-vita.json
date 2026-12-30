@@ -1,0 +1,40 @@
+{
+  "id": "samorost1-vita",
+  "tid": "SAMOR0001",
+  "n": "Samorost 1",
+  "d": "Samorost 1 native port for PS Vita (reads your own Android APK) - v1.0 open test",
+  "ld": "This is a filler release: the author is busy with a Gran Turismo 4 port, so this one is released as an open test. Feedback and bug reports are welcome (open an issue).",
+  "aids": [
+    "pkpro4"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Not affiliated with or endorsed by Amanita Design. Samorost is © Amanita Design. You need your own copy of the game: the port reads the data from the official Android version (v1.14.4, net.amanita_design.Samorost1). The VPK contains no game data; its LiveArea icon and background use the game's own icon art (© Amanita Design).\n- Copy the base.apk of your Android copy to ux0:data/samorost1/base.apk.\n- Copy your own base.apk of the Android version to ux0:data/samorost1/base.apk (VitaShell → USB or",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-16",
+  "sz": 868660,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/samorost1-vita/4cb85ced60c5f4d4f9f3994270c625e4dda2295b300488360e3bde380d6a6d61.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/samorost1-vita/d6742b1164ad39d95a2d7ac8cd3e7215970381d53777f9d0c459d3ad768cdab2.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1499461117",
+  "su": "https://github.com/PKpro4/samorost1-vita",
+  "rp": "https://github.com/PKpro4/samorost1-vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/PKpro4/samorost1-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/PKpro4/samorost1-vita/releases/download/v1.0/samorost1-vita.vpk",
+      "rec": true
+    }
+  ]
+}

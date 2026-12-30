@@ -1,0 +1,47 @@
+{
+  "app_id": "spotivita",
+  "identifier": "psvitaalive-spotivita-spotivita",
+  "source_url": "https://github.com/klNuno/spotivita/releases/download/v0.1.1/spotivita.vpk",
+  "files": {
+    "spotivita v0.1.1.vpk": {
+      "size": 3517974,
+      "md5": "40a95dcf7c3864ce7f2342bc7fb2c21a",
+      "sha256": "0ae98ce69af41181f0918138974118469c17e80e9b8444d8f575d8c7414e09ee"
+    },
+    "icon0.png": {
+      "size": 935,
+      "md5": "62b0050fd53a7f0ce69e3bab5a559806",
+      "sha256": "e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0"
+    },
+    "SOURCES.txt": {
+      "size": 458,
+      "md5": "0f4621c5f09a74a6deeb966232c0c2fa",
+      "sha256": "a8b7dd9c88a2e4d52a0deb626256175f0eaa72a4efafe0ebc6e635a63ebc0979"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/spotivita/e70b6d175b00c22b483a3d78dc9197e8e8f0352eae085735ace040752a4a07c0.png": "icon0.png"
+  },
+  "attempted": [
+    "spotivita v0.1.1.vpk",
+    "icon0.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-28T06:21:52+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SPOTIVITA",
+    "name": "Spotivita",
+    "search_title": "Spotivita",
+    "version": "0.1.1",
+    "repo": "klNuno/spotivita",
+    "tag": "v0.1.1",
+    "asset": "spotivita.vpk",
+    "url": "https://github.com/klNuno/spotivita/releases/download/v0.1.1/spotivita.vpk",
+    "size": 3517974,
+    "sha256": "0ae98ce69af41181f0918138974118469c17e80e9b8444d8f575d8c7414e09ee",
+    "creator": "meetsu"
+  },
+  "completed_at": "2026-12-28T12:35:22+00:00"
+}

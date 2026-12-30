@@ -9,6 +9,29 @@ from scripts.archive_backup_batch import Deferred
 
 
 class MediaBackupTests(unittest.TestCase):
+    def test_pending_media_cannot_consume_entire_batch(self):
+        pending = [(False, True, Path("apps/old.json"), f"https://raw.githubusercontent.com/o/r/{i}.png", "old-item")
+                   for i in range(3)]
+        fresh = [(True, True, Path("apps/new.json"), f"https://raw.githubusercontent.com/o/r/{i}.png", "new-item")
+                 for i in range(3)]
+        selected = a.select_batch_tasks(pending + fresh, 3, rotation=0)
+        self.assertEqual(len(selected), 3)
+        self.assertEqual(sum(1 for task in selected if task[0]), 2)
+        self.assertEqual(sum(1 for task in selected if not task[0]), 1)
+
+    def test_pending_tasks_rotate_between_runs(self):
+        pending = [(False, True, Path("apps/old.json"), f"https://raw.githubusercontent.com/o/r/{i}.png", "old-item")
+                   for i in range(3)]
+        first = a.select_batch_tasks(pending, 1, rotation=0)
+        second = a.select_batch_tasks(pending, 1, rotation=1)
+        self.assertNotEqual(first[0][3], second[0][3])
+
+    def test_fresh_tasks_are_not_starved_by_pending_tasks(self):
+        pending = [(False, True, Path("apps/old.json"), "https://raw.githubusercontent.com/o/r/old.png", "old-item")]
+        fresh = [(True, True, Path("apps/new.json"), "https://raw.githubusercontent.com/o/r/new.png", "new-item")]
+        selected = a.select_batch_tasks(pending + fresh, 3, rotation=0)
+        self.assertEqual({task[3] for task in selected}, {pending[0][3], fresh[0][3]})
+
     def test_only_media_fields_change_and_order_preserved(self):
         raw = {"id": "test", "ic": "external", "ss": ["old", "external", "new"],
                "v": "1.0", "l": [{"t": "Download", "u": "external"}]}

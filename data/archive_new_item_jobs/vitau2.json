@@ -1,0 +1,54 @@
+{
+  "app_id": "vitau2",
+  "identifier": "psvitaalive-vitau2-nfsu2port",
+  "source_url": "https://github.com/badgerfromhell/VitaU2/releases/download/v0.91.4/VitaU2-0.91.4.vpk",
+  "files": {
+    "vitau2 v0.91.4-preview.vpk": {
+      "size": 6500632,
+      "md5": "3e49ef33d646e692fd22a5e173f63a43",
+      "sha256": "1be1ac08404c36fdd4ad81f451f750e1c707d737b35dba7faefb60ade1c44004"
+    },
+    "icon0.png": {
+      "size": 12147,
+      "md5": "0c46987070235f44856d803826a48f39",
+      "sha256": "2c69bb65410434e820b08fd94eec63e2c469c08c3204ba06c829050a0f6f69d1"
+    },
+    "shot_01.png": {
+      "size": 234245,
+      "md5": "1f733ffdb6332583b6866fba93883450",
+      "sha256": "0515c220ae9be218f3a4fd52c81f7f35350c62f908ed544673d440e3a34acac2"
+    },
+    "SOURCES.txt": {
+      "size": 644,
+      "md5": "9bb80fcf1d9ada1a41bb5bb3c39947e1",
+      "sha256": "ac137a57fa6d50949a80b7252347aef4d7710e92b6b5a45f5bffc74e9b5a2bd4"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/2c69bb65410434e820b08fd94eec63e2c469c08c3204ba06c829050a0f6f69d1.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitau2/0515c220ae9be218f3a4fd52c81f7f35350c62f908ed544673d440e3a34acac2.png": "shot_01.png"
+  },
+  "attempted": [
+    "vitau2 v0.91.4-preview.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-23T07:16:58+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NFSU2PORT",
+    "name": "VitaU2",
+    "search_title": "VitaU2",
+    "version": "0.91.4-preview",
+    "repo": "badgerfromhell/VitaU2",
+    "tag": "v0.91.4",
+    "asset": "VitaU2-0.91.4.vpk",
+    "url": "https://github.com/badgerfromhell/VitaU2/releases/download/v0.91.4/VitaU2-0.91.4.vpk",
+    "size": 6500632,
+    "sha256": "1be1ac08404c36fdd4ad81f451f750e1c707d737b35dba7faefb60ade1c44004",
+    "creator": "badgerfromhell"
+  },
+  "completed_at": "2026-12-23T12:00:14+00:00"
+}

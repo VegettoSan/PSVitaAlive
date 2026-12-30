@@ -14,7 +14,10 @@ from scripts.archive_backup_batch import (
     Deferred, expected_filename, source_matches_approved, candidate_proposal,
     save_canonical, existing_file, safe_host, stream_download, run_one, load_state, MIB,
     git_publish, write_state, public_url, verify_public_download, load_policy, policy_entry, should_stop_batch,
+    enqueue_deferred, persist_deferred_queue, mark_checkpoint_checked,
+    checkpoint_matches_item, checkpoint_recheck_due,
 )
+from scripts.archive_backup_batch_preview import prioritize_deferred
 
 
 def release_app():
@@ -62,6 +65,88 @@ class DownloadFake:
 
     def close(self):
         self.closed = True
+
+
+class DeferredQueuePriorityTests(unittest.TestCase):
+    def test_fifo_deferrals_persist_and_precede_newer_candidates(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            state = load_state(root)
+            queue = {}
+            older = dict(candidate(), app_id="older-deferred", version="0.1")
+            newer = dict(candidate(), app_id="newer-deferred", version="0.2")
+            fresh = dict(candidate(), app_id="fresh-release", version="9.0")
+            enqueue_deferred(queue, older, "DEFERRED")
+            enqueue_deferred(queue, newer, "TIME_BUDGET_PENDING")
+            persist_deferred_queue(root, state, queue, publish=lambda *a, **k: None)
+            restored = load_state(root)
+            ordered = prioritize_deferred([fresh, newer, older], restored)
+            self.assertEqual([row["app_id"] for row in ordered],
+                             ["fresh-release", "older-deferred", "newer-deferred"])
+            self.assertEqual([row["app_id"] for row in restored["deferred"]],
+                             ["older-deferred", "newer-deferred"])
+
+    def test_transient_failure_rotates_to_fifo_tail_without_losing_age(self):
+        first = dict(candidate(), app_id="first-pending")
+        second = dict(candidate(), app_id="second-pending")
+        queue = {}
+        enqueue_deferred(queue, first, "DEFERRED")
+        enqueue_deferred(queue, second, "DEFERRED")
+        original_queued_at = queue["first-pending"]["queued_at"]
+        enqueue_deferred(queue, first, "VERIFYING", move_to_end=True)
+        self.assertEqual(list(queue), ["second-pending", "first-pending"])
+        self.assertEqual(queue["first-pending"]["queued_at"], original_queued_at)
+        self.assertEqual(queue["first-pending"]["last_status"], "VERIFYING")
+
+    def test_stale_queue_entries_are_ignored_and_inflight_checks_rotate(self):
+        fresh = dict(candidate(), app_id="fresh-release")
+        pending = [dict(candidate(), app_id=f"checkpoint-{index}") for index in range(6)]
+        state = {
+            "deferred": [{
+                "app_id": "no-longer-eligible", "version": "1",
+                "source_url": "https://github.com/owner/repo/releases/download/v1/app.vpk",
+                "queued_at": "2026-12-01T00:00:00+00:00", "last_status": "DEFERRED",
+            }],
+            "inflight": {
+                row["app_id"]: {
+                    "version": row["version"], "source_url": row["source_url"],
+                    "archive_identifier": row["archive_identifier"],
+                    "created_at": f"2026-12-{index + 1:02d}T00:00:00+00:00",
+                }
+                for index, row in enumerate(pending)
+            },
+        }
+        items = [fresh, *pending]
+        first = prioritize_deferred(items, state)
+        self.assertEqual([row["app_id"] for row in first[:5]],
+                         ["fresh-release", "checkpoint-0", "checkpoint-1",
+                          "checkpoint-2", "checkpoint-3"])
+        for index in range(4):
+            state["inflight"][f"checkpoint-{index}"]["last_checked_at"] = "2026-12-15T12:00:00+00:00"
+        second = prioritize_deferred(items, state)
+        self.assertEqual([row["app_id"] for row in second[:3]],
+                         ["fresh-release", "checkpoint-4", "checkpoint-5"])
+        self.assertNotIn("no-longer-eligible", [row["app_id"] for row in second])
+
+    def test_checkpoint_reconciliation_timestamp_is_recorded(self):
+        state = {"inflight": {"fmvita": {"version": "0.6.2"}}}
+        self.assertTrue(mark_checkpoint_checked(state, "fmvita"))
+        self.assertTrue(state["inflight"]["fmvita"]["last_checked_at"])
+        self.assertFalse(mark_checkpoint_checked(state, "missing"))
+
+    def test_checkpoint_match_and_three_hour_backoff(self):
+        checkpoint = {
+            "version": "0.6.2", "source_url": candidate()["source_url"],
+            "archive_identifier": candidate()["archive_identifier"],
+            "title_id": "FMVITA001",
+        }
+        self.assertTrue(checkpoint_matches_item(checkpoint, candidate()))
+        self.assertFalse(checkpoint_matches_item(checkpoint, dict(candidate(), version="0.6.3")))
+        recent = {"last_checked_at": "2026-12-16T10:00:00+00:00"}
+        self.assertFalse(checkpoint_recheck_due(
+            recent, now=__import__("datetime").datetime.fromisoformat("2026-12-16T12:59:00+00:00")))
+        self.assertTrue(checkpoint_recheck_due(
+            recent, now=__import__("datetime").datetime.fromisoformat("2026-12-16T13:00:00+00:00")))
 
 
 class GitPublicationTests(unittest.TestCase):
@@ -352,7 +437,7 @@ class BatchTests(unittest.TestCase):
     def test_processing_404_does_not_abort_other_jobs(self):
         self.assertFalse(should_stop_batch("VERIFYING"))
         self.assertFalse(should_stop_batch("PUBLISHED_VERIFIED"))
-        self.assertTrue(should_stop_batch("WAITING_ARCHIVE"))
+        self.assertFalse(should_stop_batch("WAITING_ARCHIVE"))
         self.assertTrue(should_stop_batch("UPLOAD_RESULT_UNCERTAIN"))
         self.assertTrue(should_stop_batch("CATALOG_PUSH_BLOCKED"))
 
@@ -408,25 +493,152 @@ class BatchTests(unittest.TestCase):
                 "app_id,identifier,status,files,error,url\n"
                 "fmvita,psvitaalive-fmvita,ok,old.vpk,,\n", encoding="utf-8")
             state = {"schema_version": 1, "inflight": {
-                "fmvita": {"version": "0.6.2", "filename": "fmvita v0.6.2.vpk",
-                          "source_url": candidate()["source_url"],
-                          "archive_identifier": candidate()["archive_identifier"]}}}
+                "fmvita": {
+                    "version": "0.6.2", "filename": "fmvita v0.6.2.vpk",
+                    "source_url": candidate()["source_url"],
+                    "archive_identifier": candidate()["archive_identifier"],
+                    "size_bytes": 2071824, "title_id": "FMVITA001",
+                    "sha256": "b" * 64, "md5": "a" * 32,
+                    "status": "TRANSFER_PREPARED",
+                }}}
             mock_md = {"metadata": {"uploader": "owner@example.test"}, "files": []}
-            with patch("scripts.archive_backup_batch.load_policy", return_value=policy()), \
-                 patch("scripts.archive_backup_batch.owned_metadata", return_value=mock_md), \
-                 patch("scripts.archive_backup_batch.download_source",
-                       return_value=("a" * 32, "b" * 64)) as download, \
-                 patch("scripts.archive_backup_batch.attempt_upload") as upload:
+            with (
+                patch("scripts.archive_backup_batch.load_policy", return_value=policy()),
+                patch("scripts.archive_backup_batch.owned_metadata", return_value=mock_md),
+                patch("scripts.archive_backup_batch.verify_public_download",
+                      side_effect=Deferred("VERIFYING", "public file not visible")) as public,
+                patch("scripts.archive_backup_batch.download_source") as download,
+                patch("scripts.archive_backup_batch.attempt_upload") as upload,
+            ):
                 with self.assertRaises(Deferred) as caught:
                     run_one(root, candidate(), {}, state, ("ACCESS", "SECRET", "owner@example.test"),
                             max_file=10 * MIB)
-            # Do not download the GitHub VPK again while the Archive.org
-            # manifest has not yet shown the old checkpointed filename.
             self.assertEqual(caught.exception.status, "VERIFYING")
-            self.assertIn("read-only", caught.exception.reason)
+            public.assert_called_once()
             download.assert_not_called()
             upload.assert_not_called()
+            self.assertEqual(state["inflight"]["fmvita"]["reconcile_checks"], 1)
             self.assertFalse(should_stop_batch("VERIFYING"))
+
+    def test_public_file_can_complete_checkpoint_when_manifest_lags(self):
+        name = "fmvita v0.6.2.vpk"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "apps").mkdir()
+            (root / "scripts").mkdir()
+            path = root / "apps/fmvita.json"
+            path.write_text(json.dumps(release_app()), encoding="utf-8")
+            (root / "scripts/archive_upload_log.csv").write_text(
+                "app_id,identifier,status,files,error,url\n"
+                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\n", encoding="utf-8")
+            state = {"schema_version": 1, "inflight": {"fmvita": {
+                "version": "0.6.2", "filename": name,
+                "source_url": candidate()["source_url"],
+                "archive_identifier": "psvitaalive-fmvita",
+                "status": "TRANSFER_PREPARED", "size_bytes": 2071824,
+                "title_id": "FMVITA001", "sha256": "b" * 64, "md5": "a" * 32,
+            }}}
+            md = {"metadata": {"uploader": "owner@example.test"}, "files": []}
+            with (
+                patch("scripts.archive_backup_batch.load_policy", return_value=policy()),
+                patch("scripts.archive_backup_batch.owned_metadata", return_value=md),
+                patch("scripts.archive_backup_batch.verify_public_download") as verify_public,
+                patch("scripts.archive_backup_batch.download_source") as download,
+                patch("scripts.archive_backup_batch.attempt_upload") as upload,
+            ):
+                status, _ = run_one(
+                    root, dict(candidate(), kind="CATALOG_BACKFILL"), {},
+                    state, ("ACCESS", "SECRET", "owner@example.test"),
+                    max_file=10 * MIB, publish=lambda *args, **kwargs: None)
+            self.assertEqual(status, "PUBLISHED_VERIFIED")
+            verify_public.assert_called_once_with(
+                "psvitaalive-fmvita", name, 2071824, "b" * 64)
+            download.assert_not_called()
+            upload.assert_not_called()
+            self.assertNotIn("fmvita", state["inflight"])
+            updated = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(updated["links"][0]["url"], public_url("psvitaalive-fmvita", name))
+
+    def test_spaced_checkpoint_checks_make_identical_retry_ready(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "apps").mkdir()
+            (root / "scripts").mkdir()
+            (root / "apps/fmvita.json").write_text(json.dumps(release_app()), encoding="utf-8")
+            (root / "scripts/archive_upload_log.csv").write_text(
+                "app_id,identifier,status,files,error,url\n"
+                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\n", encoding="utf-8")
+            checkpoint = {
+                "version": "0.6.2", "filename": "fmvita v0.6.2.vpk",
+                "source_url": candidate()["source_url"],
+                "archive_identifier": "psvitaalive-fmvita",
+                "status": "TRANSFER_PREPARED", "size_bytes": 2071824,
+                "title_id": "FMVITA001", "sha256": "b" * 64, "md5": "a" * 32,
+                "reconcile_checks": 2, "retry_uploads": 0,
+            }
+            state = {"schema_version": 1, "inflight": {"fmvita": checkpoint}}
+            md = {"metadata": {"uploader": "owner@example.test"}, "files": []}
+            with (
+                patch("scripts.archive_backup_batch.load_policy", return_value=policy()),
+                patch("scripts.archive_backup_batch.owned_metadata", return_value=md),
+                patch("scripts.archive_backup_batch.verify_public_download",
+                      side_effect=Deferred("VERIFYING", "not published")),
+            ):
+                with self.assertRaises(Deferred) as caught:
+                    run_one(root, candidate(), {}, state,
+                            ("ACCESS", "SECRET", "owner@example.test"), max_file=10 * MIB)
+            self.assertEqual(caught.exception.status, "VERIFYING")
+            self.assertEqual(checkpoint["reconcile_checks"], 3)
+            self.assertEqual(checkpoint["recovery_status"], "RETRY_READY")
+
+    def test_retry_ready_reuploads_only_the_same_checkpointed_version_and_bytes(self):
+        name = "fmvita v0.6.2.vpk"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "apps").mkdir()
+            (root / "scripts").mkdir()
+            path = root / "apps/fmvita.json"
+            path.write_text(json.dumps(release_app()), encoding="utf-8")
+            (root / "scripts/archive_upload_log.csv").write_text(
+                "app_id,identifier,status,files,error,url\n"
+                "fmvita,psvitaalive-fmvita,ok,old.vpk,,\n", encoding="utf-8")
+            checkpoint = {
+                "version": "0.6.2", "filename": name,
+                "source_url": candidate()["source_url"],
+                "archive_identifier": "psvitaalive-fmvita",
+                "status": "TRANSFER_PREPARED", "size_bytes": 2071824,
+                "title_id": "FMVITA001", "sha256": "b" * 64, "md5": "a" * 32,
+                "reconcile_checks": 3, "retry_uploads": 0,
+                "recovery_status": "RETRY_READY",
+            }
+            state = {"schema_version": 1, "inflight": {"fmvita": checkpoint}}
+            md = {"metadata": {"uploader": "owner@example.test"}, "files": []}
+            uploaded = []
+            def upload(item, *_args):
+                uploaded.append((item["version"], item["source_url"]))
+                self.assertEqual(state["inflight"]["fmvita"]["retry_uploads"], 1)
+            persisted = []
+            def publish(*args, **kwargs):
+                persisted.append(json.loads(json.dumps(state)))
+            with (
+                patch("scripts.archive_backup_batch.load_policy", return_value=policy()),
+                patch("scripts.archive_backup_batch.owned_metadata", return_value=md),
+                patch("scripts.archive_backup_batch.download_source",
+                      return_value=("a" * 32, "b" * 64)) as download,
+                patch("scripts.archive_backup_batch.verify_file_metadata"),
+                patch("scripts.archive_backup_batch.verify_public_download"),
+                patch("scripts.archive_backup_batch.attempt_upload", side_effect=upload) as attempt,
+            ):
+                status, _ = run_one(
+                    root, candidate(), {}, state, ("ACCESS", "SECRET", "owner@example.test"),
+                    max_file=10 * MIB, publish=publish)
+            self.assertEqual(status, "PUBLISHED_VERIFIED")
+            self.assertEqual(uploaded, [("0.6.2", candidate()["source_url"])])
+            download.assert_called_once()
+            attempt.assert_called_once()
+            self.assertTrue(persisted)
+            self.assertEqual(persisted[0]["inflight"]["fmvita"]["retry_uploads"], 1)
+            self.assertNotIn("fmvita", state["inflight"])
 
     def test_existing_checkpoint_verifies_remote_and_publishes_without_second_put(self):
         app = release_app()
@@ -444,7 +656,9 @@ class BatchTests(unittest.TestCase):
                 "version": "0.6.2", "filename": name,
                 "source_url": candidate()["source_url"],
                 "archive_identifier": "psvitaalive-fmvita",
-                "status": "TRANSFER_PREPARED",
+                "status": "TRANSFER_PREPARED", "size_bytes": 2071824,
+                "title_id": "FMVITA001", "sha256": "b" * 64, "md5": "a" * 32,
+                "reconcile_checks": 0, "retry_uploads": 0,
             }}}
             md = {"metadata": {"uploader": "owner@example.test"},
                   "files": [{"name": name, "size": "2071824",
@@ -465,9 +679,10 @@ class BatchTests(unittest.TestCase):
                     max_file=10 * MIB, publish=lambda *args, **kwargs: published.append(args)
                 )
             self.assertEqual(status, "PUBLISHED_VERIFIED")
-            download.assert_called_once()
-            verify_md.assert_called_once()
-            verify_public.assert_called_once()
+            download.assert_not_called()
+            verify_md.assert_not_called()
+            verify_public.assert_called_once_with(
+                "psvitaalive-fmvita", name, 2071824, "b" * 64)
             upload.assert_not_called()
             self.assertNotIn("fmvita", state["inflight"])
             self.assertEqual(len(published), 1)
@@ -518,7 +733,7 @@ class BatchTests(unittest.TestCase):
             self.assertEqual(len(snapshots), 3)
             self.assertNotIn("fmvita", snapshots[0]["inflight"])
             self.assertEqual(snapshots[0]["superseded"]["fmvita"][old["filename"]]["recovery_status"],
-                             "NOT_VISIBLE")
+                             "SUPERSEDED_ABANDONED")
             self.assertNotIn("fmvita", state["inflight"])
             self.assertEqual(json.loads(path.read_text())["version"], "0.6.2")
 

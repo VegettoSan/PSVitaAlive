@@ -29,7 +29,7 @@ from scripts.archive_backup_batch import (
 from scripts.archive_backup_batch_preview import (
     archive_id, media_archive_id, upload_map, resolve_item,
 )
-from scripts.archive_item_creation import put_file, verify_remote, identifier_options
+from scripts.archive_item_creation import put_file, verify_remote, recognized_identifier_options
 from scripts.catalog_schema_v2 import to_v1
 from scripts.sync_release_updates import select_current_download
 
@@ -127,7 +127,7 @@ def resolve_target(app, known):
     primary = archive_id(link.get("url")) if link else None
     refs = {i for u in media_urls(app) if (i := media_archive_id(u))}
     if primary and (refs == {primary} or
-                    (not refs and primary in identifier_options(app["id"]))):
+                    (not refs and primary in recognized_identifier_options(app["id"], app.get("title_id")))):
         return primary, "primary-vpk-corroborated"
     return None, "No unambiguous managed item; review required"
 
@@ -413,6 +413,35 @@ def run_one(root, path, source, identifier, state, creds, known):
     return "PUBLISHED_VERIFIED"
 
 
+def select_batch_tasks(tasks, limit, rotation=0):
+    """Reserve fresh-work capacity and fairly rotate pending checkpoints."""
+    pending = sorted((task for task in tasks if not task[0]),
+                     key=lambda x: (x[1], str(x[2]), x[3]))
+    fresh = sorted((task for task in tasks if task[0]),
+                   key=lambda x: (x[1], str(x[2]), x[3]))
+
+    def rotated(items):
+        if not items:
+            return []
+        offset = rotation % len(items)
+        return items[offset:] + items[:offset]
+
+    pending, fresh = rotated(pending), rotated(fresh)
+    if pending and fresh:
+        pending_quota = min(1, limit // 2)
+        fresh_quota = limit - pending_quota
+    elif pending:
+        pending_quota, fresh_quota = limit, 0
+    else:
+        pending_quota, fresh_quota = 0, limit
+
+    selected = pending[:pending_quota] + fresh[:fresh_quota]
+    remaining = limit - len(selected)
+    if remaining:
+        selected.extend(pending[pending_quota:pending_quota + remaining])
+    return selected
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--root", type=Path, default=ROOT)
@@ -460,10 +489,12 @@ def main():
                     rows.append({"app_id": app_id, "status": exc.status, "reason": exc.reason})
                     continue
                 tasks.append((key not in state["pending"], not reviewed, path, url, target))
-    # Recover in-flight writes first, then handle exact reviewed replacements.
+    # Pending writes are reconciled first, but cannot consume every slot.
+    # Rotate each lane hourly so repeated source failures do not starve peers.
     tasks.sort(key=lambda x: (x[0], x[1], str(x[2]), x[3]))
+    batch_tasks = select_batch_tasks(tasks, args.max_images, int(time.time() // 3600))
     deadline = time.monotonic() + 5 * 60
-    for idx, (_, _, path, url, target) in enumerate(tasks):
+    for idx, (_, _, path, url, target) in enumerate(batch_tasks):
         if not args.execute:
             rows.append({"app_id": path.stem, "status": "PREVIEW", "identifier": target})
             continue

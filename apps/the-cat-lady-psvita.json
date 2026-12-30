@@ -1,0 +1,41 @@
+{
+  "id": "the-cat-lady-psvita",
+  "tid": "CATLADY01",
+  "n": "The Cat Lady",
+  "d": "A native PS Vita port of The Cat Lady (AGS 3.6.3.17 + SDL2).",
+  "ld": "English** | 中文",
+  "aids": [
+    "liujianhang0712-afk"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure"
+  ],
+  "req": "- No game assets included — you must supply the data from your own legally purchased PC copy.\n- TheCatLady.vpk — the game application (required; contains no game data).\n- Install TheCatLady.vpk and copy your own PC game data to ux0:data/TheCatLady/game/ (see README).\n- Extract TheCatLady-ChinesePack.zip and copy German.tra and agsfnt0.ttf … agsfnt13.ttf into ux0:data/TheCatLady/game/ (overwrite existing files).\n- You must supply the game data from your own legally purchased PC copy to run this port.",
+  "st": "Archive",
+  "v": "0.2",
+  "vd": "2026-12-16",
+  "sz": 4174778,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-cat-lady-psvita/1293de031c36db8a139875295787707eedcf2bfe1a74d3bdee5963fe5591ba42.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-cat-lady-psvita/b2df021a55d5d0e1a5f42bde8578077d7a5c45255f160a5ff0285658181f33a5.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-cat-lady-psvita/cfcc5c399851bb04ed2d737967a78dfd35757d22230b596ace4675ffef67bc3b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1498708365",
+  "su": "https://github.com/liujianhang0712-afk/the-cat-lady-psvita",
+  "rp": "https://github.com/liujianhang0712-afk/the-cat-lady-psvita/releases/tag/v0.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/liujianhang0712-afk/the-cat-lady-psvita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/liujianhang0712-afk/the-cat-lady-psvita/releases/download/v0.2/TheCatLady.vpk",
+      "rec": true
+    }
+  ]
+}

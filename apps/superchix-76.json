@@ -1,0 +1,51 @@
+{
+  "id": "superchix-76",
+  "tid": "SCHIX0076",
+  "n": "SuperChix '76",
+  "d": "Unofficial PS Vita port of SuperChix '76 (2000), with CD image (.cue/.bin) included.",
+  "ld": "A 2000 Windows racing game by Fiendish Games and Small Rockets. Choose from 8 drivers and 8 muscle cars to race across the Amazon, desert, England, and San Francisco at night in Rally Race or Cop Chase modes. Game Files include the required .cue/.bin CD image.",
+  "aids": [
+    "mctery"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "v": "0.5",
+  "vd": "2026-12-28",
+  "req": "HENkaku/Enso + VitaShell, install VPK, extract Game Files to ux0:data/SuperChix76/ (auto-installs on first launch), ~220 MB free space. Optional: CapUnlocker.",
+  "sz": 4773308,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-superchix-76-schix0076/superchix-76%20v0.5.vpk",
+      "sz": 4773308,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/chix76-gs-03_20261222/SuperChix76.zip",
+      "sz": 177419059,
+      "xp": "ux0:data/SuperChix76/",
+      "ips": [
+        "SuperChix76"
+      ]
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/mctery/superchix76-vita"
+    }
+  ],
+  "ic": "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_ec0e2d384605dd824adbd264a03edb04a761edc7a27d4a1ac7fce454206d6aaa.png",
+  "ss": [
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/desert.jpg",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/san-francisco.jpg",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/cop-chase.jpg",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/england.jpg",
+    "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/drivers.jpg"
+  ]
+}

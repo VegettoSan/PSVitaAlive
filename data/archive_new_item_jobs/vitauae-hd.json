@@ -1,0 +1,81 @@
+{
+  "app_id": "vitauae-hd",
+  "identifier": "psvitaalive-vitauae-hd-uaea00001",
+  "source_url": "https://github.com/radi7777/VitaUAE-HD/releases/download/v0.95/VitaUAE-HD.vpk",
+  "files": {
+    "vitauae-hd v0.95.vpk": {
+      "size": 3785343,
+      "md5": "5d6189e62277862f45f5ade2fb0815d6",
+      "sha256": "768887bb18b2a2fb0376c2dd332415af8f90179c81b37bc65c09b3c067a936c2"
+    },
+    "icon0.png": {
+      "size": 4297,
+      "md5": "43eb07e762602439aecc2387c860bee9",
+      "sha256": "2b810c050909d976aea21d9f6df29349f9bb0d7b9c75e01d19223135d4cedca2"
+    },
+    "shot_01.png": {
+      "size": 78608,
+      "md5": "d32ece99404be14fc1467f9e62d3bcaf",
+      "sha256": "02f689172495e7ff134e6b7d8a82c277ed97164226b1f98cb03f037847efecf2"
+    },
+    "shot_02.png": {
+      "size": 61117,
+      "md5": "b72177d183786abcc2349c5a22ca51f2",
+      "sha256": "828ff3e065a6f1d5edaacde2f10d29f0783e2fcd8edaeb7955bd45f71db693ce"
+    },
+    "shot_03.png": {
+      "size": 69708,
+      "md5": "9aef22b55306d46acdca45811acf7307",
+      "sha256": "80ffb1025b5529015f325c4d362afede22f3e799bc17f6abe991a321f4156d4a"
+    },
+    "shot_04.png": {
+      "size": 89538,
+      "md5": "806427f6490aa1559ef0403f27e0e8fe",
+      "sha256": "8b281790681e57ce7a0a4529fff52396c78f795ddf7d75546f0ded8a3c74f725"
+    },
+    "shot_05.png": {
+      "size": 115119,
+      "md5": "ee62e3c94ee68ce6bccbe604a5e69730",
+      "sha256": "548bd84182f6d76b5d8986e0a53f7c637cfc214a73fa0d3c89c5deaa49b58624"
+    },
+    "SOURCES.txt": {
+      "size": 1304,
+      "md5": "e103b317c2ded0be695f77cea2edad1c",
+      "sha256": "5d13be36ab67e8285095f2f2e0f37c8f5a984a1e30e97acd6588054588334207"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/2b810c050909d976aea21d9f6df29349f9bb0d7b9c75e01d19223135d4cedca2.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/02f689172495e7ff134e6b7d8a82c277ed97164226b1f98cb03f037847efecf2.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/828ff3e065a6f1d5edaacde2f10d29f0783e2fcd8edaeb7955bd45f71db693ce.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/80ffb1025b5529015f325c4d362afede22f3e799bc17f6abe991a321f4156d4a.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/8b281790681e57ce7a0a4529fff52396c78f795ddf7d75546f0ded8a3c74f725.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitauae-hd/548bd84182f6d76b5d8986e0a53f7c637cfc214a73fa0d3c89c5deaa49b58624.png": "shot_05.png"
+  },
+  "attempted": [
+    "vitauae-hd v0.95.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "shot_03.png",
+    "shot_04.png",
+    "shot_05.png",
+    "SOURCES.txt"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-27T00:50:41+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "UAEA00001",
+    "name": "VitaUAE HD",
+    "search_title": "VitaUAE HD",
+    "version": "0.95",
+    "repo": "radi7777/VitaUAE-HD",
+    "tag": "v0.95",
+    "asset": "VitaUAE-HD.vpk",
+    "url": "https://github.com/radi7777/VitaUAE-HD/releases/download/v0.95/VitaUAE-HD.vpk",
+    "size": 3785343,
+    "sha256": "768887bb18b2a2fb0376c2dd332415af8f90179c81b37bc65c09b3c067a936c2",
+    "creator": "Thomas Radeck"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "supercow-vita",
+  "tid": "SPCW00001",
+  "n": "Supercow",
+  "d": "PS Vita wrapper/port of Supercow (Android Paid release)",
+  "ld": "PS Vita port wrapper for **Supercow** (originally by Nevosoft), built on top of the Marmalade `XE3U` loader from shadowfight2-vita.",
+  "aids": [
+    "lukemcpe"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Note: This repository contains no copyrighted game assets or binaries. You must supply your own legally obtained Android Paid game files.\n- Make sure kubridge.skprx is loaded and libshacccg.suprx is installed. When updating, keep your game files, saves and settings.\n- Copy your own Android Paid game files into ux0:data/supercow/.",
+  "st": "Archive",
+  "v": "1.0.4",
+  "vd": "2026-12-23",
+  "sz": 1172967,
+  "ic": "https://archive.org/download/psvitaalive-supercow-vita-spcw00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-supercow-vita-spcw00001/shot_01.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1502051679",
+  "su": "https://github.com/Lukemcpe/supercow-vita",
+  "rp": "https://github.com/Lukemcpe/supercow-vita/releases/tag/1.0.4",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Lukemcpe/supercow-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-supercow-vita-spcw00001/supercow-vita%20v1.0.4.vpk",
+      "rec": true
+    }
+  ]
+}

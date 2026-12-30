@@ -1,0 +1,75 @@
+{
+  "app_id": "rance-01-quest-for-hikari",
+  "identifier": "psvitaalive-rance-01-quest-for-hikari",
+  "source_url": "https://github.com/Anvi097/xsystem4/releases/download/v1.00/Rance01-Vita-v1.00.vpk",
+  "files": {
+    "rance-01-quest-for-hikari v1.00.vpk": {
+      "size": 19492768,
+      "md5": "a4046326f66fa0bb9ef6b5c5660612b0",
+      "sha256": "2637e64745dbbc2e58395e10378139f464011d015832b04b041218f8216994a6"
+    },
+    "icon0.png": {
+      "size": 12269,
+      "md5": "77ffdce4ded44cf2557e7957b0ede276",
+      "sha256": "61c101cde6ad9857c6deb66d80ebbbd5e34b1406d8fca0fd7d6013ebfb5c2543"
+    },
+    "shot_01.jpg": {
+      "size": 137691,
+      "md5": "bde096248d6b191e1c62fca1610c92ff",
+      "sha256": "04880d37ecf0091f24bb09ca46bbc70a6af4cd2e5a8f207b041070a928102a89"
+    },
+    "shot_02.jpg": {
+      "size": 140693,
+      "md5": "3660b34c85b7567e796cc68b4b82ce64",
+      "sha256": "f51bca6f1f78045ed28da1aeee31acc42b3b6f7799332d2ccf441977e8e8dee7"
+    },
+    "shot_03.jpg": {
+      "size": 148986,
+      "md5": "8e4e090309f27f92987204b9d547f8c4",
+      "sha256": "ffa6a499b59dc2636f65014381eacae64a63448714f08b2c24854299f92d133a"
+    },
+    "shot_04.jpg": {
+      "size": 112277,
+      "md5": "5a3ce218caf13d0f4c3cd62a0cffa45f",
+      "sha256": "1c156adcf5862755936a600554f2c3f9533ef30197921b092a7de2e29fa69895"
+    },
+    "SOURCES.txt": {
+      "size": 773,
+      "md5": "d69bc05400e7f8dc043031891569df54",
+      "sha256": "2117e832d3d01040650ed88dee36645a2d208abe50a23a96c20f4b3efbb460ef"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot2.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot4.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot1.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/Anvi097/xsystem4/store-assets/screenshot3.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "rance-01-quest-for-hikari v1.00.vpk",
+    "icon0.png",
+    "shot_01.jpg",
+    "shot_02.jpg",
+    "shot_03.jpg",
+    "shot_04.jpg",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-14T02:20:06+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "XSRN00001",
+    "name": "Rance 01: Quest for Hikari",
+    "search_title": "Rance 01  Quest for Hikari",
+    "version": "1.00",
+    "repo": "Anvi097/xsystem4",
+    "tag": "v1.00",
+    "asset": "Rance01-Vita-v1.00.vpk",
+    "url": "https://github.com/Anvi097/xsystem4/releases/download/v1.00/Rance01-Vita-v1.00.vpk",
+    "size": 19492768,
+    "sha256": "2637e64745dbbc2e58395e10378139f464011d015832b04b041218f8216994a6",
+    "creator": "Anvi"
+  },
+  "completed_at": "2026-12-14T04:25:34+00:00"
+}

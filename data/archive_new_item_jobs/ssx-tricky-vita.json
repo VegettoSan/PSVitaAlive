@@ -1,0 +1,74 @@
+{
+  "app_id": "ssx-tricky-vita",
+  "identifier": "psvitaalive-ssx-tricky-vita-ssxt00001",
+  "source_url": "https://github.com/aspartam3/SSX-Tricky-Vita/releases/download/v0.9.0/SSX-Tricky-Vita.vpk",
+  "files": {
+    "ssx-tricky-vita v0.9.0.vpk": {
+      "size": 4779278,
+      "md5": "f5131ad9dd6e27c31a333d53227f9f50",
+      "sha256": "e335d5a8879e5a8aa031733dbcb8c6f3486057351dc8cb2dac0ca910766c1cb2"
+    },
+    "icon0.png": {
+      "size": 5693,
+      "md5": "29e797ed12fd76ef1f6487b11c04c8d3",
+      "sha256": "b51c66c70b06a6c627337e4d2be0f474cabd1ac207b7d964194050b00e76e787"
+    },
+    "shot_01.png": {
+      "size": 63246,
+      "md5": "6bd7a87758c2c8ddfcab2383e46ee55e",
+      "sha256": "1bde48f504b72b9fea12e7a05c25952fc69a0ed70ab27d9d1721073344f5ab72"
+    },
+    "shot_02.png": {
+      "size": 63509,
+      "md5": "72ba7835be6503bcd0ada73260d790e6",
+      "sha256": "7f6771fc270da44766c76ff5e8b31641c6e1ea37cac1b008acf1854e7dc8b547"
+    },
+    "shot_03.png": {
+      "size": 449933,
+      "md5": "0f5b243a905f3cc9e10239da87bdbfbf",
+      "sha256": "a52b15d21c0d1a47ab5c816d83bd8cdfd61bef06628ffe667e0e7f866a543164"
+    },
+    "shot_04.png": {
+      "size": 445350,
+      "md5": "28c87a43ea54e74a2fe69de818d61e00",
+      "sha256": "ae35c3823c1a3a7363e30fc965e8c15602edee59ee0c50b60088428ac8c69b1c"
+    },
+    "shot_05.png": {
+      "size": 452126,
+      "md5": "2f04ab9955a0168b922a27479e00eaee",
+      "sha256": "da1bcf7fda87df0787aa50ab6f2b3609944ec17dfb7cd2bba7e244992dac7449"
+    },
+    "SOURCES.txt": {
+      "size": 1356,
+      "md5": "d87f2d827412fbba45c8b16d42889a45",
+      "sha256": "01842b63a53dd7f238ccf4d85c811e33a94bdf693f89127f5f5f7d5149a1a1d1"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ssx-tricky-vita/b51c66c70b06a6c627337e4d2be0f474cabd1ac207b7d964194050b00e76e787.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ssx-tricky-vita/1bde48f504b72b9fea12e7a05c25952fc69a0ed70ab27d9d1721073344f5ab72.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ssx-tricky-vita/7f6771fc270da44766c76ff5e8b31641c6e1ea37cac1b008acf1854e7dc8b547.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ssx-tricky-vita/a52b15d21c0d1a47ab5c816d83bd8cdfd61bef06628ffe667e0e7f866a543164.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ssx-tricky-vita/ae35c3823c1a3a7363e30fc965e8c15602edee59ee0c50b60088428ac8c69b1c.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/ssx-tricky-vita/da1bcf7fda87df0787aa50ab6f2b3609944ec17dfb7cd2bba7e244992dac7449.png": "shot_05.png"
+  },
+  "attempted": [
+    "ssx-tricky-vita v0.9.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-24T22:05:50+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SSXT00001",
+    "name": "SSX Tricky",
+    "search_title": "SSX Tricky",
+    "version": "0.9.0",
+    "repo": "aspartam3/SSX-Tricky-Vita",
+    "tag": "v0.9.0",
+    "asset": "SSX-Tricky-Vita.vpk",
+    "url": "https://github.com/aspartam3/SSX-Tricky-Vita/releases/download/v0.9.0/SSX-Tricky-Vita.vpk",
+    "size": 4779278,
+    "sha256": "e335d5a8879e5a8aa031733dbcb8c6f3486057351dc8cb2dac0ca910766c1cb2",
+    "creator": "aspartam3"
+  }
+}

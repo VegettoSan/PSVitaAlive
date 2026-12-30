@@ -1,0 +1,40 @@
+{
+  "id": "mediocrelaunchervita",
+  "tid": "MEDL00001",
+  "n": "Mediocre Launcher",
+  "d": "A launcher that runs the Android versions of Mediocre's games on the PS Vita.",
+  "ld": "A launcher that runs the Android versions of Mediocre's games on the PS Vita. It loads a game's ARMv7 library straight out of your own APK and gives it a small imitation of the Android NDK to run against: a native activity and input queue, the asset manager, OpenSL ES, EGL and OpenGL ES 2 (through vitaGL).",
+  "aids": [
+    "swisha33"
+  ],
+  "cid": "utilities",
+  "sids": [
+    "launcher"
+  ],
+  "req": "- the first run on a console to need fixes; ux0:data/mediocre/log.txt is\n- Install kubridge (https://github.com/bythos14/kubridge/releases) (kubridge.skprx\n- Copy your .apk files into ux0:data/mediocre/. Any file names work and",
+  "st": "Archive",
+  "v": "build-19",
+  "vd": "2026-12-25",
+  "sz": 2294581,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mediocrelaunchervita/a112f26620d33b6f8355b318e06d79721476d39e13ee083aa6717ecf73252097.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/mediocrelaunchervita/fc917e6b2eb36dfe8a6e0c42cd1dd817edbac4c50f128b0695c2596502ce8a3e.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1510466357",
+  "su": "https://github.com/Swisha33/MediocreLauncherVita",
+  "rp": "https://github.com/Swisha33/MediocreLauncherVita/releases/tag/build-19",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Swisha33/MediocreLauncherVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Swisha33/MediocreLauncherVita/releases/download/build-19/MediocreLauncher.vpk",
+      "rec": true
+    }
+  ]
+}

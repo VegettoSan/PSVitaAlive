@@ -1,0 +1,40 @@
+{
+  "id": "vitaluna",
+  "tid": "VLUN00001",
+  "n": "VitaLuna",
+  "d": "Unofficial Amazon Luna cloud gaming client for the PS Vita (pre-alpha)",
+  "ld": "VitaLuna is my unofficial Amazon Luna client for the PS Vita. It signs in with a code on your phone, lists your Luna games, and streams them to the Vita over WebRTC with the Vita's hardware H.264 decoder doing the heavy lifting.",
+  "aids": [
+    "arterious"
+  ],
+  "cid": "networking",
+  "sids": [
+    "client"
+  ],
+  "req": "- A PS Vita on HENkaku or Ensō\n- Decent 2.4 GHz Wi-Fi. The Vita doesn't do 5 GHz, so being close to the router makes a real difference\n- To upgrade, install the new VPK over the old one. Settings and logs live in ux0:data/VitaLuna/.\n- Login lives in memory by default. Close the app and it's gone. Saved login is opt-in, needs a hold-to-confirm, and stores only an AES-256-GCM encrypted refresh token. The key is kept in the Vita's Safe Memory, never in a file. If that storage fails, it refuses to save rather than falling back to plaintext.",
+  "st": "Archive",
+  "v": "0.63-preview",
+  "vd": "2026-12-17",
+  "sz": 3556081,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaluna/68d944b47f8e47b67031b5370f507671547ffd5479525953eec4bcfaff2f5e49.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vitaluna/693c910cc076a0fcc2f95a8f0df38b2a9fa8658aa1800069c70f55f01ab0480a.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1499461770",
+  "su": "https://github.com/Arterious/VitaLuna",
+  "rp": "https://github.com/Arterious/VitaLuna/releases/tag/v0.63",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Arterious/VitaLuna"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Arterious/VitaLuna/releases/download/v0.63/VitaLuna.vpk",
+      "rec": true
+    }
+  ]
+}

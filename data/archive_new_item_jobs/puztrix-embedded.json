@@ -1,0 +1,68 @@
+{
+  "app_id": "puztrix-embedded",
+  "identifier": "psvitaalive-puztrix-embedded-joyr00010",
+  "source_url": "https://github.com/joyrider3774/puztrix_embedded/releases/download/v1.1/Vita_Puztrix.vpk",
+  "files": {
+    "puztrix-embedded v1.1.vpk": {
+      "size": 102453,
+      "md5": "400cb9ee9907c375ea56e7d763b70d02",
+      "sha256": "913b027fd857a2acd6b995fc620acc1741d3db1d44842efd2aa3bff6b13ed62b"
+    },
+    "icon0.png": {
+      "size": 886,
+      "md5": "4d1074aa120c2a5d81ea5a9e8bdc2854",
+      "sha256": "cf001ac49639b0902c0b92d2c64e032bd5e561b417135c4762d976157f5bfbce"
+    },
+    "shot_01.png": {
+      "size": 5135,
+      "md5": "72c2d53c9660ff436eaef2b836a0e709",
+      "sha256": "cbc5db3168d203548bb51ac23f1ac6e2cb306142c499090f59aed26e45230b01"
+    },
+    "shot_02.png": {
+      "size": 11354,
+      "md5": "a754ca1a1dd054d0a71eaed3c56b95f6",
+      "sha256": "602ad732b08d2aa13a623b7d9416e7d0c95cd87c887df8864ac4f264e66bd576"
+    },
+    "shot_03.png": {
+      "size": 2140,
+      "md5": "c5f2e5fb07a7f7a4e2d72562e8ebce68",
+      "sha256": "ebf17057ffdf4fc1c3786f132b00c80989aec789115a09d9881a68e9a69d87cc"
+    },
+    "SOURCES.txt": {
+      "size": 1021,
+      "md5": "fdbb0e65a4b7e62bcb3c7946f0e3fb93",
+      "sha256": "7476f1f6b18b0b83e7c25924a89c9263ad588b05073c6c4dd0f8d7c614bf0139"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/cf001ac49639b0902c0b92d2c64e032bd5e561b417135c4762d976157f5bfbce.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/cbc5db3168d203548bb51ac23f1ac6e2cb306142c499090f59aed26e45230b01.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/602ad732b08d2aa13a623b7d9416e7d0c95cd87c887df8864ac4f264e66bd576.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/puztrix-embedded/ebf17057ffdf4fc1c3786f132b00c80989aec789115a09d9881a68e9a69d87cc.png": "shot_03.png"
+  },
+  "attempted": [
+    "puztrix-embedded v1.1.vpk",
+    "icon0.png",
+    "shot_01.png",
+    "shot_02.png",
+    "shot_03.png",
+    "SOURCES.txt"
+  ],
+  "status": "PUBLISHED_VERIFIED",
+  "created_at": "2026-12-23T15:00:29+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "JOYR00010",
+    "name": "Puztrix",
+    "search_title": "Puztrix",
+    "version": "1.1",
+    "repo": "joyrider3774/puztrix_embedded",
+    "tag": "v1.1",
+    "asset": "Vita_Puztrix.vpk",
+    "url": "https://github.com/joyrider3774/puztrix_embedded/releases/download/v1.1/Vita_Puztrix.vpk",
+    "size": 102453,
+    "sha256": "913b027fd857a2acd6b995fc620acc1741d3db1d44842efd2aa3bff6b13ed62b",
+    "creator": "Willems Davy"
+  },
+  "completed_at": "2026-12-23T16:49:35+00:00"
+}

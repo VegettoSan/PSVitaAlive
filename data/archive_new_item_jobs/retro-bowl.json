@@ -27,7 +27,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2026-12-06T03:21:19+00:00",
   "source_spec": {
     "automatic": true,
@@ -42,5 +42,6 @@
     "size": 3079949,
     "sha256": "4f0078e36256de4e310db9bf275d1724ff4e3478656f6711230a67326f3ef59e",
     "creator": "SennaBrady"
-  }
+  },
+  "completed_at": "2026-12-15T17:17:09+00:00"
 }

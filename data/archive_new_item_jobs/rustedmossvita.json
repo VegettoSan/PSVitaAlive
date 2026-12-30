@@ -1,0 +1,56 @@
+{
+  "app_id": "rustedmossvita",
+  "identifier": "psvitaalive-rustedmossvita-rmss00001",
+  "source_url": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.3/RustedMossVita.vpk",
+  "files": {
+    "rustedmossvita v0.3-preview.vpk": {
+      "size": 2277397,
+      "md5": "150fe6509071981fb9fe3323fa810ff5",
+      "sha256": "40c651a2b8f93b9a1e4b524397081165ddb00b1e7688392df985cf21fdca35d6"
+    },
+    "icon0.png": {
+      "size": 16394,
+      "md5": "ed76adfa2e854899f812b7adea06752b",
+      "sha256": "c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6"
+    },
+    "shot_01.png": {
+      "size": 206913,
+      "md5": "6344e1b514332cd0e8645682c5d2ef27",
+      "sha256": "e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06"
+    },
+    "shot_02.png": {
+      "size": 302976,
+      "md5": "1681e845c4f87255352bfba009572d38",
+      "sha256": "6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75"
+    },
+    "SOURCES.txt": {
+      "size": 839,
+      "md5": "e2b33ea9d7d2a891b54a14d051bb521d",
+      "sha256": "99b590891c0633907dabc8823534b682866fc20b3dd8e1238798c49ba1a5792d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/e4a573980eee065af43dda722c363336a0bdb01eebc5729d6d8f21b714529d06.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/rustedmossvita/6fb8ee2ab9de25939636891427c6fd59ca78ca8adcc90a30caf5336664e42c75.png": "shot_02.png"
+  },
+  "attempted": [
+    "rustedmossvita v0.3-preview.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-25T17:46:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RMSS00001",
+    "name": "Rusted Moss",
+    "search_title": "Rusted Moss",
+    "version": "0.3-preview",
+    "repo": "Botarguirix/RustedMossVita",
+    "tag": "v0.3",
+    "asset": "RustedMossVita.vpk",
+    "url": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.3/RustedMossVita.vpk",
+    "size": 2277397,
+    "sha256": "40c651a2b8f93b9a1e4b524397081165ddb00b1e7688392df985cf21fdca35d6",
+    "creator": "Botarguirix"
+  }
+}

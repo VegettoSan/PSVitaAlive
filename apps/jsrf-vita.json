@@ -1,0 +1,41 @@
+{
+  "id": "jsrf-vita",
+  "tid": "JSRF00001",
+  "n": "Jet Set Radio Future",
+  "d": "PS Vita port of Jet Set Radio Future, based on the Jet2 source port, with its own libgxm renderer. Bring your own copy of the game.",
+  "ld": "A PlayStation Vita port of *Jet Set Radio Future* (Xbox, NTSC-U), built from source on your PC.",
+  "aids": [
+    "sonicmastr"
+  ],
+  "cid": "ports",
+  "sids": [
+    "source-port"
+  ],
+  "req": "- Coming from 1.0? Just install the new JSRF-Vita.vpk over it. You don't need to copy the game files again, and your save stays.\n- On a Windows PC, unzip PrepareGame.zip and start PrepareGame.exe. Choose your disc image or its extracted folder, then your Vita's memory card, and press Copy files.\n- You need your own copy of the game. This repository holds no game data and none of the game's code.",
+  "st": "Archive",
+  "v": "1.01",
+  "vd": "2026-12-27",
+  "sz": 5076011,
+  "ic": "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/icon0.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/shot_02.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1400820724",
+  "su": "https://github.com/SonicMastr/JSRF-Vita",
+  "rp": "https://github.com/SonicMastr/JSRF-Vita/releases/tag/v1.01",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SonicMastr/JSRF-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://archive.org/download/psvitaalive-jsrf-vita-jsrf00001/jsrf-vita%20v1.01.vpk",
+      "rec": true
+    }
+  ]
+}

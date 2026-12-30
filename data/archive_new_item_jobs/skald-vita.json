@@ -1,0 +1,50 @@
+{
+  "app_id": "skald-vita",
+  "identifier": "psvitaalive-skald-vita",
+  "source_url": "https://github.com/jannygat/skald-vita/releases/download/v.0.5/skald.vpk",
+  "files": {
+    "skald-vita v.0.5.vpk": {
+      "size": 3137232,
+      "md5": "22d7a1d0769f071e856a641e4807fc5e",
+      "sha256": "5f19a08469f41a789664591e259731297cb2e6170b21aa6e94b78890a6ede5c4"
+    },
+    "icon0.png": {
+      "size": 1300,
+      "md5": "1c37995a23b991b96df87911692587a2",
+      "sha256": "2f044589045a173f18205f8473c531c6b7c74604624036193b6e693ab8125181"
+    },
+    "shot_01.png": {
+      "size": 7505,
+      "md5": "a670fd5f0addc4f0a8e8c7bde3c66fa5",
+      "sha256": "670122f6bb8d4f384f8dd1b48b4b8979d9bcf8090f22531e0ee158579a467578"
+    },
+    "SOURCES.txt": {
+      "size": 633,
+      "md5": "880d0b492862cd4ac5c9147c044cd223",
+      "sha256": "b03018964336c16e23855eeb5931a82fb5404960a00f47afff4cfb34cd6df38d"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/skald-vita/2f044589045a173f18205f8473c531c6b7c74604624036193b6e693ab8125181.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/skald-vita/670122f6bb8d4f384f8dd1b48b4b8979d9bcf8090f22531e0ee158579a467578.png": "shot_01.png"
+  },
+  "attempted": [
+    "skald-vita v.0.5.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-16T22:12:47+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SKLD00001",
+    "name": "Skald Vita",
+    "search_title": "Skald Vita",
+    "version": "v.0.5",
+    "repo": "jannygat/skald-vita",
+    "tag": "v.0.5",
+    "asset": "skald.vpk",
+    "url": "https://github.com/jannygat/skald-vita/releases/download/v.0.5/skald.vpk",
+    "size": 3137232,
+    "sha256": "5f19a08469f41a789664591e259731297cb2e6170b21aa6e94b78890a6ede5c4",
+    "creator": "somanygames"
+  }
+}

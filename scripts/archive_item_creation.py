@@ -38,13 +38,37 @@ MAX_MEDIA = 8 * 1024 * 1024
 PILOT_SHA256 = "fa5a0990bd6858c0cf6d40714f74d520ebc20967ce4820efcfbb23df62c80504"
 
 
-def archive_hints(app, known):
-    urls = [app.get("icon"), *(app.get("screenshots") or [])]
+def archive_link_candidates(app):
+    """Return linked Archive.org VPK, Game Files and Data Files identifiers.
+
+    VPK links take priority, followed by Game Files and then Data Files.
+    Artwork references are recorded separately and never used as VPK targets.
+    """
+    vpks, game_items, data_items = set(), set(), set()
     for link in app.get("links", []):
-        if str(link.get("type", "")).casefold() not in {
-            "game files", "data files", "plugin", "plugins", "dlc", "update"
-        }:
-            urls.append(link.get("url"))
+        if not isinstance(link, dict):
+            continue
+        url = link.get("url")
+        if not isinstance(url, str):
+            continue
+        identifier = archive_id(url)
+        if not identifier:
+            continue
+        kind = str(link.get("type", "")).strip().casefold()
+        filename = unquote(urlparse(url).path.rsplit("/", 1)[-1]).casefold()
+        if kind == "download" and filename.endswith(".vpk"):
+            vpks.add(identifier)
+        elif kind == "game files":
+            game_items.add(identifier)
+        elif kind == "data files":
+            data_items.add(identifier)
+    return {"vpk": vpks, "game": game_items, "data": data_items}
+
+
+def archive_hints(app, known):
+    """All Archive.org references count, including Game Files and Data Files."""
+    urls = [app.get("icon"), *(app.get("screenshots") or [])]
+    urls.extend(link.get("url") for link in app.get("links", []) if isinstance(link, dict))
     hints = set(known.get(app["id"], set()))
     for url in urls:
         if not isinstance(url, str):
@@ -65,7 +89,9 @@ def inventory(root):
     for app in apps:
         if app.get("status") not in {"Verified", "Legacy", "Archive"}:
             continue
-        if archive_hints(app, known):
+        linked = archive_link_candidates(app)
+        # Game/Data Files and artwork do not prove that the VPK is preserved.
+        if known.get(app["id"]) or linked["vpk"]:
             continue
         asset, reason = catalog_current_asset(app)
         status = "DISCOVERY_REQUIRED" if asset else "SOURCE_REVIEW"
@@ -91,9 +117,36 @@ def lookup(identifier):
     return data
 
 
-def identifier_options(app_id):
+def legacy_identifier_options(app_id):
+    """Read-only compatibility names used before Title ID was added."""
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,70}", str(app_id or "")):
+        raise Deferred("PENDING_MANUAL", "Invalid application ID for Archive.org identifier")
     base = "psvitaalive-" + app_id
     return (base, base + "-psvita", base + "-homebrew", base + "-archive")
+
+
+def identifier_options(app_id, title_id):
+    """New Archive.org destinations always include the canonical PS Vita Title ID."""
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,70}", str(app_id or "")):
+        raise Deferred("PENDING_MANUAL", "Invalid application ID for Archive.org identifier")
+    if (not isinstance(title_id, str)
+            or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", title_id.strip())):
+        raise Deferred("PENDING_MANUAL", "Missing or unsafe Title ID for new Archive.org item")
+    base = "psvitaalive-" + app_id + "-" + title_id.strip().lower()
+    options = [base] if len(base) <= 100 else []
+    for suffix in ("-psvita", "-homebrew", "-archive"):
+        candidate = base + suffix
+        if len(candidate) <= 100:
+            options.append(candidate)
+    if not options:
+        raise Deferred("PENDING_MANUAL", "Application and Title ID exceed Archive.org identifier limit")
+    return tuple(options)
+
+
+def recognized_identifier_options(app_id, title_id=None):
+    """Accept both generations when locating/resuming; only the modern set is creatable."""
+    modern = identifier_options(app_id, title_id) if title_id is not None else ()
+    return tuple(dict.fromkeys((*modern, *legacy_identifier_options(app_id))))
 
 
 def safe_search_title(name):
@@ -112,7 +165,7 @@ def safe_search_title(name):
     return title if any(c.isalnum() for c in title) else ""
 
 
-def search_pilot(owner, app_id=PILOT, title="VitaForge"):
+def search_pilot(owner, app_id=PILOT, title="VitaForge", title_id=None):
     # Scope search to configured account; check exact identifier occupancy separately.
     owner = owner.strip()
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,90}", app_id) or not title or safe_search_title(title) != title:
@@ -125,7 +178,13 @@ def search_pilot(owner, app_id=PILOT, title="VitaForge"):
     legacy = re.sub(r"[^A-Za-z0-9 ._()-]", " ", title).strip()[:100].strip()
     if legacy != title and any(c.isalnum() for c in legacy):
         phrases.append(legacy)
-    terms = " OR ".join([f'title:"{phrase}"' for phrase in phrases] + [f"identifier:*{app_id}*"])
+    identity_terms = [f"identifier:*{app_id}*"]
+    if title_id is not None:
+        if (not isinstance(title_id, str)
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", title_id.strip())):
+            raise Deferred("PENDING_MANUAL", "Unsafe Title ID search identity")
+        identity_terms.append(f"identifier:*{title_id.strip().lower()}*")
+    terms = " OR ".join([f'title:"{phrase}"' for phrase in phrases] + identity_terms)
     try:
         r = requests.get("https://archive.org/advancedsearch.php", params={
             "q": f'uploader:"{owner}" AND ({terms})',
@@ -161,20 +220,14 @@ def vpk_name_family(name):
 
 
 def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
-    """Recognize search hits already assigned to a different canonical VPK.
+    """Ignore a conflicting owned search hit only after proving its VPKs are another package.
 
-    A title substring or an uploader match alone is not identity. Require an
-    unambiguous canonical Download/VPK reference and its actual remote file.
-    Unknown, shared, conflicting or multi-package items stay under review.
-    This never authorizes reuse of the other item's identifier.
+    The VPK's embedded Title ID is authoritative. Archive.org title/source metadata
+    and filenames may be stale or shared by separate ports, so they never override
+    a verified binary identity. Ambiguous or unverifiable items remain manual.
     """
     indexed = {}
-    target_tid = str(app.get("title_id") or "").casefold()
-    target_repos = app_repositories(app)
-    target_link, _ = select_current_download(app.get("links"))
-    target_file = unquote(urlparse(target_link["url"]).path.rsplit("/", 1)[-1]).casefold() if target_link and isinstance(target_link.get("url"), str) else ""
-    def title_key(value):
-        return " ".join(re.findall(r"\w+", str(value or "").casefold()))
+    target_tid = str(app.get("title_id") or "").strip()
     for path in sorted((root / "apps").glob("*.json")):
         other = to_v1(json.loads(path.read_text("utf-8")))
         link, _ = select_current_download(other.get("links"))
@@ -183,76 +236,112 @@ def catalog_search_exclusions(root, app, *, verify_other_vpks=None):
         if not ident:
             continue
         name = unquote(urlparse(url).path.rsplit("/", 1)[-1])
-        if not name.casefold().endswith(".vpk"):
-            continue
-        indexed.setdefault(ident, []).append((other, name))
+        if name.casefold().endswith(".vpk"):
+            indexed.setdefault(ident, []).append((other, name))
 
     def unrelated(identifier, md):
+        if (verify_other_vpks is None
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", target_tid)):
+            return False
         records = indexed.get(identifier, [])
-        if len(records) != 1:
+        if len(records) > 1:
             return False
-        other, name = records[0]
-        other_tid = str(other.get("title_id") or "").casefold()
-        if (not target_tid or not other_tid or target_tid == other_tid
-                or other.get("id") == app.get("id")
-                or target_repos & app_repositories(other)):
-            return False
-        metadata = md.get("metadata", {})
-        if title_key(metadata.get("title")) == title_key(app.get("name")):
-            return False
-        for field in ("title_id", "titleid", "psvita_title_id"):
-            value = metadata.get(field)
-            values = value if isinstance(value, list) else [value]
-            if any(str(v or "").casefold() == target_tid for v in values):
-                return False
-        source = metadata.get("source")
-        sources = source if isinstance(source, list) else [source]
-        if any(normalized_repo(v) in target_repos for v in sources):
-            return False
-        files = md.get("files", [])
+        files = md.get("files", []) if isinstance(md, dict) else []
         if not isinstance(files, list):
             return False
-        vpks = [f["name"] for f in files if isinstance(f, dict)
-                and isinstance(f.get("name"), str) and f["name"].casefold().endswith(".vpk")]
-        if name not in vpks or any(target_tid in v.casefold() for v in vpks):
-            return False
-        if all(v.casefold() != target_file and vpk_name_family(v) == vpk_name_family(name) for v in vpks):
-            return True
-        # Older and newer builds can have different filenames. Treat the
-        # candidate as unrelated only after checking every embedded Title ID.
-        if verify_other_vpks is None:
-            return False
-        entries = [f for f in files if isinstance(f, dict) and f.get("name") in vpks]
-        return verify_other_vpks(identifier, entries, other_tid)
+        entries = [row for row in files if isinstance(row, dict)
+                   and isinstance(row.get("name"), str)
+                   and row["name"].casefold().endswith(".vpk")]
+        if len(records) == 1:
+            other, canonical_name = records[0]
+            other_tid = str(other.get("title_id") or "").strip()
+            names = {row["name"] for row in entries}
+            if (not other_tid or other_tid.casefold() == target_tid.casefold()
+                    or other.get("id") == app.get("id")
+                    or canonical_name not in names):
+                return False
+            # Verify every VPK against the other canonical record's Title ID.
+            return verify_other_vpks(identifier, entries, other_tid.casefold())
+        # An unindexed legacy item is another app only if all its VPKs prove
+        # one consistent embedded Title ID different from the requested app.
+        return verify_other_vpks(identifier, entries, "!different:" + target_tid.casefold())
 
     return unrelated
 
 
-def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot, unrelated=None):
-    """First free stable identifier; never duplicate a known owned item.
+def catalog_search_matches(app, *, verify_vpks=None):
+    """Recognize an owned search hit as the same package only from every VPK's embedded Title ID.
 
-    Check all four options for ownership before selecting a free one.
-    Alternatives are allowed only before any upload checkpoint exists.
+    This is called only for account-scoped search hits that would otherwise block
+    creation; it never scans the account inventory.
     """
-    options = identifier_options(app_id)
-    free = []
+    target_tid = str(app.get("title_id") or "").strip()
+    if (verify_vpks is None
+            or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,31}", target_tid)):
+        return lambda _identifier, _md: False
+
+    def matches(identifier, md):
+        if not isinstance(md, dict):
+            return False
+        # Archive.org metadata can be stale; the embedded VPK Title ID decides.
+        files = md.get("files", [])
+        if not isinstance(files, list):
+            return False
+        entries = [row for row in files if isinstance(row, dict)
+                   and isinstance(row.get("name"), str)
+                   and row["name"].casefold().endswith(".vpk")]
+        return verify_vpks(identifier, entries, target_tid)
+
+    return matches
+
+
+def select_destination(app_id, owner, *, title_id, fetch=lookup, search=None, unrelated=None, same_package=None):
+    """Choose a new destination or reuse one owned item after binary identity verification.
+
+    Legacy identifiers remain lookup-only. A similar search hit is reused only
+    when every VPK proves the requested embedded Title ID; a different package
+    is ignored, while an unverifiable collision remains under manual review.
+    """
+    options = identifier_options(app_id, title_id)
+    legacy_options = legacy_identifier_options(app_id)
     checked = {}
-    for candidate in options:
+    free = []
+    verified_different_legacy = set()
+    for candidate in (*options, *legacy_options):
         md = fetch(candidate)
         checked[candidate] = md
         if md is None:
-            print(f"Archive discovery: {candidate} available", flush=True)
-            free.append(candidate)
+            if candidate in options:
+                print(f"Archive discovery: {candidate} available", flush=True)
+                free.append(candidate)
             continue
         if item_owned_by_account(md, owner)[0]:
+            if same_package is not None and same_package(candidate, md):
+                print(f"Archive discovery: {candidate} contains the requested Title ID; reusing owned item", flush=True)
+                return candidate
+            # Legacy identifiers are lookup-only, but an old owned item must
+            # not block a new Title-ID destination when its VPKs prove that it
+            # belongs to a different application. Exact modern identifiers
+            # remain protected and unverifiable legacy items stay manual.
+            if (candidate in legacy_options and unrelated is not None
+                    and unrelated(candidate, md)):
+                verified_different_legacy.add(candidate)
+                print(f"Archive discovery: {candidate} is a verified different legacy package; ignoring", flush=True)
+                continue
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
         uploader = md.get("metadata", {}).get("uploader")
         if not isinstance(uploader, str) or not uploader.strip():
             raise Deferred("PENDING_MANUAL", f"Unknown owner: {candidate}")
         print(f"Archive discovery: {candidate} occupied by another account", flush=True)
-    matches = search(owner)
+    matches = (search(owner) if search is not None
+               else search_pilot(owner, app_id, title_id=title_id))
     print(f"Archive discovery: {len(matches)} account search identifiers: {', '.join(matches) or 'none'}", flush=True)
+    exact_options = set(options) | set(legacy_options)
     for candidate in matches:
+        # A legacy candidate already proven unrelated during the lookup pass
+        # must not be reconsidered as a search collision.
+        if candidate in verified_different_legacy:
+            continue
         md = checked[candidate] if candidate in checked else fetch(candidate)
         if md is None:
             raise Deferred("WAITING_ARCHIVE", f"Search metadata not visible: {candidate}")
@@ -260,15 +349,21 @@ def select_destination(app_id, owner, *, fetch=lookup, search=search_pilot, unre
         if not isinstance(uploader, str) or not uploader.strip():
             raise Deferred("PENDING_MANUAL", f"Unknown owner: {candidate}")
         if item_owned_by_account(md, owner)[0]:
-            # Only broad search hits may be ruled out. Occupied exact
-            # destination options remain protected, regardless of metadata.
-            if candidate not in options and unrelated is not None and unrelated(candidate, md):
+            # Reuse only after every VPK in this one conflicting search hit
+            # has been downloaded, integrity-checked and matched by embedded
+            # Title ID. This also safely handles an occupied exact identifier.
+            if same_package is not None and same_package(candidate, md):
+                print(f"Archive discovery: {candidate} contains the requested Title ID; reusing owned item", flush=True)
+                return candidate
+            # A verified different package may be ignored only for broad
+            # search hits; exact modern and legacy identities stay protected.
+            if candidate not in exact_options and unrelated is not None and unrelated(candidate, md):
                 print(f"Archive discovery: {candidate} belongs to a different canonical VPK; ignoring search hit", flush=True)
                 continue
             raise Deferred("PENDING_MANUAL", f"Existing own candidate: {candidate}")
         print(f"Archive discovery: {candidate} belongs to another account", flush=True)
     if not free:
-        raise Deferred("PENDING_MANUAL", "All four identifier options are occupied")
+        raise Deferred("PENDING_MANUAL", "All Title-ID-qualified identifier options are occupied")
     print(f"Archive discovery: selected {free[0]}", flush=True)
     return free[0]
 
@@ -437,11 +532,14 @@ def validate_job(job, app, item, expected_sha=PILOT_SHA256):
         raise Deferred("PENDING_MANUAL", "Invalid creation checkpoint manifest")
     vpk = expected_filename(item)
     expected_urls = {u for u in [app.get("icon"), *(app.get("screenshots") or [])] if u}
+    existing_item = job.get("existing_item") is True
+    expected_files = {vpk} if existing_item else {vpk, "SOURCES.txt", *media.values()}
     if (job.get("source_url") != item["source_url"]
-            or set(media) != expected_urls
+            or not set(media) <= expected_urls
+            or (existing_item and media)
             or any(not isinstance(n, str) or not re.fullmatch(r"(?:icon0|shot_[0-9]{2})\.(?:png|jpg|webp)", n)
                    for n in media.values())
-            or set(files) != {vpk, "SOURCES.txt", *media.values()}):
+            or set(files) != expected_files):
         raise Deferred("PENDING_MANUAL", "Creation checkpoint does not match current source")
     for name, info in files.items():
         if (not isinstance(info, dict) or type(info.get("size")) is not int
@@ -591,8 +689,10 @@ def run_pilot(root, creds):
         raise Deferred("SOURCE_REVIEW", reason)
     if asset["version"] != "0.1.15":
         raise Deferred("PENDING_MANUAL", "Pilot is pinned to reviewed release 0.1.15")
-    identifier = job.get("identifier") if job else select_destination(PILOT, creds[2])
-    if identifier not in identifier_options(PILOT):
+    identifier = job.get("identifier") if job else select_destination(
+        PILOT, creds[2], title_id=app["title_id"],
+        search=lambda owner: search_pilot(owner, PILOT, app["name"], title_id=app["title_id"]))
+    if identifier not in recognized_identifier_options(PILOT, app["title_id"]):
         raise Deferred("PENDING_MANUAL", "Invalid creation checkpoint identifier")
     item = {"app_id": PILOT, "version": asset["version"], "source_url": asset["url"],
             "size_bytes": 6353031, "archive_identifier": identifier}  # pinned official VitaForge bytes
@@ -614,7 +714,9 @@ def run_pilot(root, creds):
             if files != staged_files or media != staged_media:
                 raise Deferred("PENDING_MANUAL", "Source payload changed since checkpoint")
         else:
-            identifier = select_destination(PILOT, creds[2])
+            identifier = select_destination(
+                PILOT, creds[2], title_id=app["title_id"],
+                search=lambda owner: search_pilot(owner, PILOT, app["name"], title_id=app["title_id"]))
             item["archive_identifier"] = identifier
             files, media = staged_files, staged_media
             job = {"identifier": identifier, "source_url": asset["url"],

@@ -1,0 +1,42 @@
+{
+  "id": "vita-abs",
+  "tid": "VABS00001",
+  "n": "VitaABS",
+  "d": "A native Audiobookshelf client for PlayStation Vita enabling audiobook and podcast playback from your Audiobookshelf server with full controller support.",
+  "ld": "A native Audiobookshelf client for PlayStation Vita enabling audiobook and podcast playback from your Audiobookshelf server with full controller support.",
+  "aids": [
+    "breezyslasher"
+  ],
+  "cid": "media",
+  "sids": [
+    "audiobooks",
+    "audio"
+  ],
+  "req": "- PlayStation Vita with HENkaku/Enso",
+  "st": "Archive",
+  "v": "Beta-0.4.2",
+  "vd": "2026-08-23",
+  "sz": 9952081,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/c6feab0a398d87d65512d477a20ca53334cbe3ded06b42c69c4d9ea23f115eea.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/5e2b7b5f69f8729aba68ef7314d5c3377c04cd8685d7f3a5749f375f0c19efaf.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vita-abs/c8155d2b431ea566b7f6639d88e51c4475835b5d8a23030b23c94820e5457378.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1129952216",
+  "su": "https://github.com/Breezyslasher/Vita_abs",
+  "rp": "https://github.com/Breezyslasher/Vita_abs/releases/tag/Beta-0.4.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Breezyslasher/Vita_abs"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Breezyslasher/Vita_abs/releases/download/Beta-0.4.2/VitaABS.Beta-0.4.2.vpk",
+      "rec": true
+    }
+  ]
+}

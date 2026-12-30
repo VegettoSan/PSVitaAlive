@@ -2,8 +2,8 @@
   "id": "demonstar-vita",
   "tid": "DMST00001",
   "n": "DemonStar + Secret Missions 1",
-  "d": "PS Vita port of the PC vertical shooters DemonStar and DemonStar Secret Missions 1.",
-  "ld": "Vita port by disp06 with in-game selection between both titles. The port supports two consoles over ad hoc or shared Wi-Fi with matching game data.",
+  "d": "Two vertical shooters in one VPK with two-player ad hoc co-op on two PS Vitas.",
+  "ld": "Play DemonStar and DemonStar Secret Missions 1 by Mountain King Studios from one launcher. Fly solo or team up on two PS Vitas over direct ad hoc wireless without a router. Select HOST on one Vita and JOIN on the other. Shared Wi-Fi is also supported. Both games are included.",
   "aids": [
     "disp06"
   ],
@@ -12,24 +12,25 @@
     "arcade",
     "shooter"
   ],
-  "req": "- Install the VPK with VitaShell.\n- Copy the files from your own PC games to ux0:data/DemonStar/ds1/ or ux0:data/DemonStar/sm1/, according to the game. Original game files are not included.",
+  "req": "Install the standalone VPK on each Vita. Enable Wi-Fi for two-player co-op. No separate game data is needed.",
   "st": "Verified",
-  "v": "1.0.4",
-  "vd": "2026-11-24",
-  "sz": 30480032,
+  "v": "1.05",
+  "vd": "2026-12-15",
+  "sz": 39787920,
   "ic": "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png",
   "su": "https://github.com/disp06/ps-vita-recomp-demonstar",
-  "rp": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/tag/v1.0.4",
+  "rp": "https://github.com/disp06/ps-vita-recomp-demonstar/releases/tag/v1.05",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-demonstar-vita/demonstar-vita%20v1.0.4.vpk",
-      "sz": 30480032,
+      "u": "https://archive.org/download/psvitaalive-demonstar-vita/demonstar-vita%20v1.05.vpk",
+      "sz": 39787920,
       "rec": true
     }
   ],
   "ss": [
     "https://archive.org/download/psvitaalive-demonstar-vita/icon0.png"
-  ]
+  ],
+  "cl": "Both games now load directly from the VPK. Existing saves and settings are preserved. Updated two-Vita multiplayer instructions."
 }
