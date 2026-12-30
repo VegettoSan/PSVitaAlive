@@ -47,6 +47,52 @@
     "ua": "2026-12-29T02:19:31+00:00"
   },
   {
+    "id": "shin-megami-tensei-iii-nocturne",
+    "tid": "SMT3PORT1",
+    "n": "Shin Megami Tensei III: Nocturne",
+    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
+    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r56",
+    "vd": "2026-12-30",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 8279488,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/r56/smt3_rp56.vpk",
+        "sz": 8279488,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/smt3psvita/smt3.zip",
+        "sz": 2469606195,
+        "xp": "ux0:data/",
+        "ips": [
+          "smt3"
+        ]
+      }
+    ],
+    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
+    "ss": [
+      "https://archive.org/download/nocturne_title/nocturne_title.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/zilla416/SMT3-port-releases",
+    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
+    "ua": "2026-12-19T05:33"
+  },
+  {
     "id": "minecraft-story-mode",
     "tid": "MCSM00001",
     "n": "Minecraft: Story Mode",
@@ -100,6 +146,103 @@
     "su": "https://github.com/LeZergan/mcsm-vita",
     "rp": "https://github.com/LeZergan/mcsm-vita/releases",
     "ua": "2026-08-13T15:34:48.324263+00:00"
+  },
+  {
+    "id": "vitarps5",
+    "tid": "VRPS50001",
+    "n": "VitaRPS5",
+    "d": "PS5 streaming application for PSVita.",
+    "ld": "This is a fork built on top of ywnico's excellent vitaki-fork, which itself is based on AAGaming00's Vitaki.\nCredit where it's due: ywnico did the vast majority of the hard work, implementing audio, controls, external network support, wakeup functionality, and numerous critical fixes. AAGaming did the foundational work of porting Chiaki to PS Vita. This fork simply adds UI enhancements and quality-of-life improvements on top of their solid foundation.",
+    "aids": [
+      "solidem",
+      "ywnico",
+      "aagaming"
+    ],
+    "cid": "networking",
+    "sids": [
+      "game-streaming"
+    ],
+    "v": "4.2.3-beta.2",
+    "vd": "2026-12-30",
+    "req": "Not specified",
+    "sz": 3558950,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-vitarps5/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitarps5/shot_01.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_02.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_03.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_04.png",
+      "https://archive.org/download/psvitaalive-vitarps5/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases"
+      }
+    ],
+    "sn": "NeoVitaDB",
+    "si": "1356",
+    "su": "https://github.com/mauricio-gg/vitaki-vitarps5",
+    "rp": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3",
+    "ua": "2026-08-10T00:00:00+00:00"
+  },
+  {
+    "id": "bubblix-manager",
+    "tid": "BBLX00000",
+    "n": "Bubblix Manager",
+    "d": "Bubblix Manager is LiveArea bubble manager for PlayStation Vita.",
+    "ld": "Bubblix Manager** (`BBLX00000`, v01.02) by **theheroGAC** is a native C/C++17 LiveArea bubble manager for PlayStation Vita built with **VitaSDK**, **Dear ImGui**, and **vitaGL**.",
+    "aids": [
+      "theherogac"
+    ],
+    "cid": "customization",
+    "sids": [
+      "bubbles"
+    ],
+    "req": "- Note: vitashark is statically linked into eboot.bin — no external libshark or kubridge plugin is required.",
+    "st": "Archive",
+    "v": "1.03",
+    "vd": "2026-12-30",
+    "sz": 3900800,
+    "ic": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1508512844",
+    "su": "https://github.com/theheroGAC/Bubblix-Manager",
+    "rp": "https://github.com/theheroGAC/Bubblix-Manager/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/theheroGAC/Bubblix-Manager"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.03/BubblixManager.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "coverflow-vita",
@@ -458,6 +601,93 @@
     ]
   },
   {
+    "id": "mkxp-z-vita",
+    "tid": "HARDRPG01",
+    "n": "HardRPG",
+    "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
+    "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
+    "aids": [
+      "asukate"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
+    "st": "Archive",
+    "v": "0.8.0-beta",
+    "vd": "2026-12-30",
+    "sz": 48401353,
+    "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1400262917",
+    "su": "https://github.com/Asukate/mkxp-z-vita",
+    "rp": "https://github.com/Asukate/mkxp-z-vita/releases/tag/v0.6.1-alpha",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Asukate/mkxp-z-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Asukate/HardRPG/releases/download/v0.8.0-beta/HardRPG-0.8.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (EasyRPG Test Demo)",
+        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 36400559,
+        "xp": "ux0:data/",
+        "ips": [
+          "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phantasy-star-zero",
+    "tid": "PSZD00001",
+    "n": "Phantasy Star Zero",
+    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
+    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "0.10.0",
+    "vd": "2026-12-30",
+    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+    "sz": 4628671,
+    "st": "Verified",
+    "su": "https://github.com/kion-dgl/psz-decomp",
+    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
+    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
+        "sz": 4628671,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "project-zero",
     "tid": "PZEROEU01",
     "n": "Project Zero (Fatal Frame)",
@@ -582,6 +812,47 @@
     ]
   },
   {
+    "id": "punisher-vita",
+    "tid": "PUNR00001",
+    "n": "The Punisher",
+    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
+    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
+    "aids": [
+      "henrykun55"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
+    "st": "Archive",
+    "v": "0.8.1",
+    "vd": "2026-12-30",
+    "sz": 11203596,
+    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1502482790",
+    "su": "https://github.com/HenryKun55/punisher-vita",
+    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/HenryKun55/punisher-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.1/punisher.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "ridge-racer-slipstream",
     "tid": "RRSS00001",
     "n": "Ridge Racer Slipstream",
@@ -633,6 +904,55 @@
       "https://archive.org/download/ridge-racer-slipstream-vita/shot2.jpg",
       "https://archive.org/download/ridge-racer-slipstream-vita/shot3.jpg"
     ]
+  },
+  {
+    "id": "shin-megami-tensei-digital-devil-saga-2",
+    "tid": "DDSPORT02",
+    "n": "Shin Megami Tensei: Digital Devil Saga 2",
+    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "r066",
+    "vd": "2026-12-30",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
+    "sz": 8265290,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/r066/dds2_d2g066.vpk",
+        "sz": 8265290,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
+        "sz": 4939212390,
+        "xp": "ux0:data/",
+        "ips": [
+          "dds2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/DDS2-port-releases"
+      }
+    ],
+    "apr": true,
+    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
+    "ss": [
+      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
+    ],
+    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
     "id": "shin-megami-tensei-iv",
@@ -768,6 +1088,222 @@
     "ic": "https://raw.githubusercontent.com/televimulatorsc/slayer-vita/main/image_cf1d31be.jpg",
     "ss": [
       "https://raw.githubusercontent.com/televimulatorsc/slayer-vita/main/image_cf1d31be.jpg"
+    ]
+  },
+  {
+    "id": "soundshaper",
+    "tid": "SSHP00001",
+    "n": "SoundShaper",
+    "d": "Mod engine for the VITA and PS3 versions of Sound Shapes!",
+    "ld": "Mods for Sound Shapes on the PS Vita and the PS3, installed with rePatch on the Vita and r3patch on the PS3.",
+    "aids": [
+      "nyirsh"
+    ],
+    "cid": "modding",
+    "sids": [
+      "mods"
+    ],
+    "req": "- A downloaded mod goes into ux0:data/soundshaper/, in the folder of the mod that has its id already (which it replaces), or else in a folder named after its id. Each download is checked against the size and SHA-256 the server gives it, and replaces the old folder only once it is unpacked whole. The mod is then chosen in your list, with what it needs, so START installs it.",
+    "st": "Archive",
+    "v": "2.0",
+    "vd": "2026-12-30",
+    "sz": 831255,
+    "ic": "https://archive.org/download/psvitaalive-soundshaper/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-soundshaper/shot_01.png",
+      "https://archive.org/download/psvitaalive-soundshaper/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1478544341",
+    "su": "https://github.com/nyirsh/soundshaper",
+    "rp": "https://github.com/nyirsh/soundshaper/releases/tag/1.60",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/nyirsh/soundshaper"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/nyirsh/soundshaper/releases/download/2.0/soundshaper.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "spotivita",
+    "tid": "SPOTIVITA",
+    "n": "Spotivita",
+    "d": "Spotify player for the PS Vita: your playlists, search, playback and Spotify Connect. Fork of cspot_vita.",
+    "ld": "A Spotify player for the PS Vita. Open your playlists, search, browse artists and albums, and play it all on the console. Your phone can also pick the Vita as a speaker from the Spotify app.",
+    "aids": [
+      "klnuno"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- and \"Enable Unsafe Homebrew\" turned on in HENkaku Settings.",
+    "st": "Archive",
+    "v": "0.2.0",
+    "vd": "2026-12-30",
+    "sz": 3205045,
+    "ic": "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1389774888",
+    "su": "https://github.com/klNuno/spotivita",
+    "rp": "https://github.com/klNuno/spotivita/releases/tag/v0.1.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/klNuno/spotivita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/klNuno/spotivita/releases/download/v0.2.0/spotivita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "the-x-files-game",
+    "tid": "XFIL00001",
+    "n": "X-Files engine",
+    "d": "The X-Files Game Reimplementation (episode 3x99)",
+    "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
+    "st": "Archive",
+    "v": "0.5.4",
+    "vd": "2026-12-30",
+    "sz": 932237,
+    "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
+      "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420562222",
+    "su": "https://github.com/xesf/the-x-files-game",
+    "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/the-x-files-game"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.4/xfiles-v0.5.4-vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "ultimate-mortal-kombat-3",
+    "tid": "UMKT00003",
+    "n": "Ultimate Mortal Kombat 3",
+    "d": "A native PlayStation Vita port of Ultimate Mortal Kombat 3 for iOS",
+    "ld": "A native PlayStation Vita port of Ultimate Mortal Kombat 3 for iOS, built from the decompilation of the iOS release (v1.2.59).",
+    "aids": [
+      "gmejia11"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "action",
+      "arcade",
+      "strategy",
+      "source-port"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-30",
+    "req": "- libshacccg.suprx\n- kubridge is not needed\n- The game's data, from your .ipa",
+    "sz": 2863871,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/gmejia11/UMK3-Vita/releases/download/v1.1/UMK3-Vita.vpk",
+        "sz": 2863871,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/Game%20Files%20for%20PSVA.zip",
+        "sz": 751199846,
+        "xp": "ux0:data/",
+        "ips": [
+          "umk3"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/gmejia11/UMK3-Vita"
+      }
+    ],
+    "ic": "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot0.jpg",
+      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot1.jpg",
+      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot2.jpg",
+      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot3.jpg"
+    ]
+  },
+  {
+    "id": "umd-player",
+    "tid": "UMDP00001",
+    "n": "UMD Player",
+    "d": "A PS Vita UMD Player",
+    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
+    "st": "Archive",
+    "v": "1.3.2",
+    "vd": "2026-12-30",
+    "sz": 1236021,
+    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1420539122",
+    "su": "https://github.com/xesf/umd-player",
+    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/umd-player"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/umd-player/releases/download/v1.3.2/umdplayer-v1.3.2.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -1379,47 +1915,6 @@
     ]
   },
   {
-    "id": "the-x-files-game",
-    "tid": "XFIL00001",
-    "n": "X-Files engine",
-    "d": "The X-Files Game Reimplementation (episode 3x99)",
-    "ld": "A portable C99 reimplementation of the VirtualCinema engine for The X-Files Game* (HyperBole Studios / Fox Interactive, 1998). It has no third-party dependencies. You need your own copy of the original game data: this project ships none of it.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "games",
-    "sids": [
-      "other"
-    ],
-    "req": "- third-party dependencies. You need your own copy of the original game\n- game folder. On the Vita, copy the game files to ux0:data/xfiles. The\n- On Android, install the APK, start it once, then copy the game files",
-    "st": "Archive",
-    "v": "0.5.2",
-    "vd": "2026-12-29",
-    "sz": 932197,
-    "ic": "https://archive.org/download/psvitaalive-the-x-files-game/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-the-x-files-game/shot_01.png",
-      "https://archive.org/download/psvitaalive-the-x-files-game/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420562222",
-    "su": "https://github.com/xesf/the-x-files-game",
-    "rp": "https://github.com/xesf/the-x-files-game/releases/tag/v0.5.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/the-x-files-game"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.2.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vud09",
     "tid": "PSDNP0001",
     "n": "VUD09",
@@ -1593,52 +2088,6 @@
         "u": "https://github.com/vitaenterprise/youvita/issues"
       }
     ]
-  },
-  {
-    "id": "shin-megami-tensei-iii-nocturne",
-    "tid": "SMT3PORT1",
-    "n": "Shin Megami Tensei III: Nocturne",
-    "d": "Native PS Vita port of Shin Megami Tensei III: Nocturne (USA), built from the game's decompiled code.",
-    "ld": "A native PS Vita port of Shin Megami Tensei III: Nocturne (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nYou need your own disc image of Shin Megami Tensei III: Nocturne (USA), a plain .iso. Nothing from the game is included. Put it in ux0:data/smt3 as disc.iso, together with the movies folder made from the same disc with tools/player_data.py (see the README on the releases page). The game makes its other folders, including the memory card, by itself.\n\nPort extras (hold L + R and press Select):\n- Widescreen: shows more of the scene; ON 2D 4:3 keeps menus and text in their 4:3 shape.\n- Upscaling at 1.5x or 2x for sharper edges and text (slower).\n- FPS counter, 4x screenshots, Random encounters on or off, Music on or off, Soft reset.\n- Debug switches for testing: Invincible party, Enemies at 1 HP, Skip movies and more.\n\nThis is a test build. Only the start of the game has been played; known problems are listed with each release.\n\nNeeds libshacccg.suprx extracted once (as for other vitaGL ports).",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "r55",
-    "vd": "2026-12-28",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Nocturne (USA) disc image, renamed disc.iso, in ux0:data/smt3.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/smt3 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7986260,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/SMT3-port-releases/releases/download/r55/smt3_rp55.vpk",
-        "sz": 7986260,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/smt3psvita/smt3.zip",
-        "sz": 2469606195,
-        "xp": "ux0:data/",
-        "ips": [
-          "smt3"
-        ]
-      }
-    ],
-    "ic": "https://archive.org/download/nocturne_icon/nocturne_icon.png",
-    "ss": [
-      "https://archive.org/download/nocturne_title/nocturne_title.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/zilla416/SMT3-port-releases",
-    "rp": "https://github.com/zilla416/SMT3-port-releases/releases",
-    "ua": "2026-12-19T05:33"
   },
   {
     "id": "retroflow-launcher",
@@ -2323,55 +2772,6 @@
       }
     ],
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/settingsdeploy-v1.1"
-  },
-  {
-    "id": "shin-megami-tensei-digital-devil-saga-2",
-    "tid": "DDSPORT02",
-    "n": "Shin Megami Tensei: Digital Devil Saga 2",
-    "d": "Native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA), built from the game's decompiled code. Bring your own disc image. Test build with GPU drawing, widescreen and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei: Digital Devil Saga 2 (USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita.\n\nWhat it does\n- Draws on the Vita's GPU, including the characters.\n- Widescreen and 2x Upscaling options in the port menu, both on by default.\n- Saves and the memory card work like the original.\n- Many scenes run near full speed. Heavy scenes, such as some battles and effects, are slower.\n\nThis is a test build. Bugs are expected. Known issue: with Widescreen on, some menus and text can look stretched sideways.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- The at3 (music) and movies folders, made from your own disc with the included script (Python 3.8 or newer and ffmpeg on a PC).\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the script are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (rp417), and send ux0:data/dds2/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Digital Devil Saga decompilation, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "r062",
-    "vd": "2026-12-28",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Digital Devil Saga (USA) disc image, renamed disc.iso, in ux0:data/dds2.\n- Two folders made from your own disc with the included script (needs Python 3.8+ and ffmpeg on a PC): at3 (music) and movies. Put them in ux0:data/dds2 too.\n- Free space on ux0: about the size of your disc image plus the converted music and movies (several GB).\n- No game files are included in the VPK.",
-    "sz": 7998575,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/DDS2-port-releases/releases/download/r062/dds2_d2g062.vpk",
-        "sz": 7998575,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/dds2zipppie/dds2.zip",
-        "sz": 4939212390,
-        "xp": "ux0:data/",
-        "ips": [
-          "dds2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Releases and setup",
-        "u": "https://github.com/zilla416/DDS2-port-releases"
-      }
-    ],
-    "apr": true,
-    "ic": "https://archive.org/download/dds2_icon/dds2_icon.png",
-    "ss": [
-      "https://archive.org/download/dds2_title_16x9/dds2_title_16x9.png"
-    ],
-    "rp": "https://github.com/zilla416/DDS2-port-releases/releases"
   },
   {
     "id": "superchix-76",
@@ -4247,47 +4647,6 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
   },
   {
-    "id": "punisher-vita",
-    "tid": "PUNR00001",
-    "n": "The Punisher",
-    "d": "The Punisher (PC, 2005) native PS Vita port - releases (bring your own copy of the game)",
-    "ld": "The Punisher (PC, 2005) running natively on the PS Vita. No emulator.",
-    "aids": [
-      "henrykun55"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- No game files are included. You need your own copy of The Punisher for PC.\n- To install CapUnlocker, copy CapUnlocker.skprx to ur0:tai/, add this line under KERNEL in ur0:tai/config.txt and restart the Vita:\n- Copy your game folder (the PC installation, the folder that has pun.exe and dvd_pc) to ux0:data/punisher/pc/ over USB or FTP with VitaShell.",
-    "st": "Archive",
-    "v": "0.8.0",
-    "vd": "2026-12-26",
-    "sz": 11180694,
-    "ic": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-punisher-vita-punr00001/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1502482790",
-    "su": "https://github.com/HenryKun55/punisher-vita",
-    "rp": "https://github.com/HenryKun55/punisher-vita/releases/tag/v0.3.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/HenryKun55/punisher-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.8.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "silent-hill-3",
     "tid": "SILH00003",
     "n": "Silent Hill 3",
@@ -4577,46 +4936,6 @@
       "https://raw.githubusercontent.com/Masturbeto/abgo-187-vita/main/sce_sys/livearea/contents/bg.png"
     ],
     "rp": "https://github.com/Masturbeto/abgo-187-vita/releases"
-  },
-  {
-    "id": "bubblix-manager",
-    "tid": "BBLX00000",
-    "n": "Bubblix Manager",
-    "d": "Bubblix Manager is LiveArea bubble manager for PlayStation Vita.",
-    "ld": "Bubblix Manager** (`BBLX00000`, v01.02) by **theheroGAC** is a native C/C++17 LiveArea bubble manager for PlayStation Vita built with **VitaSDK**, **Dear ImGui**, and **vitaGL**.",
-    "aids": [
-      "theherogac"
-    ],
-    "cid": "customization",
-    "sids": [
-      "bubbles"
-    ],
-    "req": "- Note: vitashark is statically linked into eboot.bin — no external libshark or kubridge plugin is required.",
-    "st": "Archive",
-    "v": "1.02",
-    "vd": "2026-12-25",
-    "sz": 3887367,
-    "ic": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1508512844",
-    "su": "https://github.com/theheroGAC/Bubblix-Manager",
-    "rp": "https://github.com/theheroGAC/Bubblix-Manager/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/theheroGAC/Bubblix-Manager"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/bubblix-manager%20v1.02.vpk",
-        "rec": true
-      }
-    ]
   },
   {
     "id": "capri2-vita",
@@ -6765,46 +7084,6 @@
     "sn": "GitHub"
   },
   {
-    "id": "umd-player",
-    "tid": "UMDP00001",
-    "n": "UMD Player",
-    "d": "A PS Vita UMD Player",
-    "ld": "A UMD Video player for the PS Vita, Windows, Linux (Steam Deck and Steam Machine included) and macOS. It plays the movies, TV episodes and concerts that Sony sold on UMD for the PSP, from `.iso`, `.cso` or `.zso` disc images. On the Vita it runs natively: no Adrenaline, no PSP firmware. It can also play a disc through its own menus, as a PSP does.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Turn on \"Enable unsafe homebrew\" in the HENkaku settings (Adrenaline needs it too).\n- Copy UMD Video disc images (and DVD images, if you like) to ux0:umd/ or ux0:pspemu/ISO/VIDEO/.",
-    "st": "Archive",
-    "v": "1.3.1",
-    "vd": "2026-12-23",
-    "sz": 1233606,
-    "ic": "https://archive.org/download/psvitaalive-umd-player/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-umd-player/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1420539122",
-    "su": "https://github.com/xesf/umd-player",
-    "rp": "https://github.com/xesf/umd-player/releases/tag/v0.9.15",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/umd-player"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.3.1.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vibe-ps-vita-music-player",
     "tid": "VIBE00001",
     "n": "Vibe",
@@ -8070,42 +8349,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-otakio/otakio%20v1.1.7.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "phantasy-star-zero",
-    "tid": "PSZD00001",
-    "n": "Phantasy Star Zero",
-    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
-    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
-    "aids": [
-      "kion-dgl"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "0.9.4",
-    "vd": "2026-12-20",
-    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
-    "sz": 4556506,
-    "st": "Verified",
-    "su": "https://github.com/kion-dgl/psz-decomp",
-    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
-    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.9.4.vpk",
-        "sz": 4556506,
         "rec": true
       }
     ]
@@ -9536,57 +9779,6 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-kingdomrush-vita-krsh00001/kingdomrush-vita%20v1.1.vpk",
         "rec": true
-      }
-    ]
-  },
-  {
-    "id": "mkxp-z-vita",
-    "tid": "HARDRPG01",
-    "n": "HardRPG",
-    "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
-    "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
-    "aids": [
-      "asukate"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
-    "st": "Archive",
-    "v": "0.7.5-alpha",
-    "vd": "2026-12-16",
-    "sz": 45653103,
-    "ic": "https://archive.org/download/psvitaalive-mkxp-z-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-mkxp-z-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1400262917",
-    "su": "https://github.com/Asukate/mkxp-z-vita",
-    "rp": "https://github.com/Asukate/mkxp-z-vita/releases/tag/v0.6.1-alpha",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Asukate/mkxp-z-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/mkxp-z-vita%20v0.7.5-alpha.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files (EasyRPG Test Demo)",
-        "u": "https://archive.org/download/psvitaalive-mkxp-z-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 36400559,
-        "xp": "ux0:data/",
-        "ips": [
-          "hardrpg/games/PSVitaAlive - EasyRPG TestGame 2000"
-        ]
       }
     ]
   },
@@ -16456,47 +16648,6 @@
     ]
   },
   {
-    "id": "soundshaper",
-    "tid": "SSHP00001",
-    "n": "SoundShaper",
-    "d": "Mod engine for the VITA and PS3 versions of Sound Shapes!",
-    "ld": "Mods for Sound Shapes on the PS Vita and the PS3, installed with rePatch on the Vita and r3patch on the PS3.",
-    "aids": [
-      "nyirsh"
-    ],
-    "cid": "modding",
-    "sids": [
-      "mods"
-    ],
-    "req": "- A downloaded mod goes into ux0:data/soundshaper/, in the folder of the mod that has its id already (which it replaces), or else in a folder named after its id. Each download is checked against the size and SHA-256 the server gives it, and replaces the old folder only once it is unpacked whole. The mod is then chosen in your list, with what it needs, so START installs it.",
-    "st": "Archive",
-    "v": "1.60",
-    "vd": "2026-11-30",
-    "sz": 546964,
-    "ic": "https://archive.org/download/psvitaalive-soundshaper/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-soundshaper/shot_01.png",
-      "https://archive.org/download/psvitaalive-soundshaper/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1478544341",
-    "su": "https://github.com/nyirsh/soundshaper",
-    "rp": "https://github.com/nyirsh/soundshaper/releases/tag/1.60",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/nyirsh/soundshaper"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-soundshaper/soundshaper%20v1.60.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "vitadb-downloader",
     "tid": "VITADBDLD",
     "n": "VitaDB Downloader",
@@ -21305,60 +21456,6 @@
     ]
   },
   {
-    "id": "ultimate-mortal-kombat-3",
-    "tid": "UMKT00003",
-    "n": "Ultimate Mortal Kombat 3",
-    "d": "A native PlayStation Vita port of Ultimate Mortal Kombat 3 for iOS",
-    "ld": "A native PlayStation Vita port of Ultimate Mortal Kombat 3 for iOS, built from the decompilation of the iOS release (v1.2.59).",
-    "aids": [
-      "gmejia11"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fighting",
-      "action",
-      "arcade",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.0.0",
-    "vd": "2026-11-14",
-    "req": "- libshacccg.suprx\n- kubridge is not needed\n- The game's data, from your .ipa",
-    "sz": 2831155,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/UMK3-Vita%20v1.0.0.vpk",
-        "sz": 2831155,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/Game%20Files%20for%20PSVA.zip",
-        "sz": 751199846,
-        "xp": "ux0:data/",
-        "ips": [
-          "umk3"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/gmejia11/UMK3-Vita"
-      }
-    ],
-    "ic": "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot0.jpg",
-      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot1.jpg",
-      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot2.jpg",
-      "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/shot3.jpg"
-    ]
-  },
-  {
     "id": "vampire-survivors",
     "tid": "VSPH00001",
     "n": "Vampire Survivors",
@@ -24951,63 +25048,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "vitarps5",
-    "tid": "VRPS50001",
-    "n": "VitaRPS5",
-    "d": "PS5 streaming application for PSVita.",
-    "ld": "This is a fork built on top of ywnico's excellent vitaki-fork, which itself is based on AAGaming00's Vitaki.\nCredit where it's due: ywnico did the vast majority of the hard work, implementing audio, controls, external network support, wakeup functionality, and numerous critical fixes. AAGaming did the foundational work of porting Chiaki to PS Vita. This fork simply adds UI enhancements and quality-of-life improvements on top of their solid foundation.",
-    "aids": [
-      "solidem",
-      "ywnico",
-      "aagaming"
-    ],
-    "cid": "networking",
-    "sids": [
-      "game-streaming"
-    ],
-    "v": "4.2.2",
-    "vd": "2026-11-01",
-    "req": "Not specified",
-    "sz": 3557791,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-vitarps5/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitarps5/shot_01.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_02.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_03.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_04.png",
-      "https://archive.org/download/psvitaalive-vitarps5/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitarps5/vitarps5%20v4.2.2.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/mauricio-gg/vitaki-vitarps5"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/mauricio-gg/vitaki-vitarps5/releases"
-      }
-    ],
-    "sn": "NeoVitaDB",
-    "si": "1356",
-    "su": "https://github.com/mauricio-gg/vitaki-vitarps5",
-    "rp": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/tag/v3.0.3",
-    "ua": "2026-08-10T00:00:00+00:00"
   },
   {
     "id": "batman-arkham-origins",
@@ -30648,46 +30688,6 @@
     "ic": "https://archive.org/download/shadow-guardian-ps-vita/icon0.png",
     "ss": [
       "https://archive.org/download/shadow-guardian-ps-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "spotivita",
-    "tid": "SPOTIVITA",
-    "n": "Spotivita",
-    "d": "Spotify player for the PS Vita: your playlists, search, playback and Spotify Connect. Fork of cspot_vita.",
-    "ld": "A Spotify player for the PS Vita. Open your playlists, search, browse artists and albums, and play it all on the console. Your phone can also pick the Vita as a speaker from the Spotify app.",
-    "aids": [
-      "klnuno"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "other"
-    ],
-    "req": "- and \"Enable Unsafe Homebrew\" turned on in HENkaku Settings.",
-    "st": "Archive",
-    "v": "0.1.1",
-    "vd": "2026-09-27",
-    "sz": 3517974,
-    "ic": "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1389774888",
-    "su": "https://github.com/klNuno/spotivita",
-    "rp": "https://github.com/klNuno/spotivita/releases/tag/v0.1.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/klNuno/spotivita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-spotivita-spotivita/spotivita%20v0.1.1.vpk",
-        "rec": true
-      }
     ]
   },
   {
