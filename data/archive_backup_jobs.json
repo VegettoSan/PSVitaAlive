@@ -87,9 +87,11 @@
       "title_id": "SHIL00002",
       "sha256": "2c42c7a0e66e1038fa9d31761f5d8f0f3742dde0ed3da3a3b53058882d7364f2",
       "md5": "8d1dc27be838b151ecc46ad8ad6ce245",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-30T17:18:49+00:00"
+      "last_checked_at": "2026-12-30T20:21:05+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     },
     "project-zero": {
       "version": "2.3.0",
@@ -541,14 +543,6 @@
   },
   "deferred": [
     {
-      "app_id": "silent-hill-2",
-      "version": "0.8.1",
-      "source_url": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
-      "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T19:45:54+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "project-zero",
       "version": "2.3.0",
       "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.3.0/Project-Zero-EU-25th.vpk",
@@ -565,19 +559,27 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-30T20:10:37+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "dqvi-vita",
       "version": "1.0.1",
       "source_url": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.1/dqvin.vpk",
       "queued_at": "2026-12-30T17:04:35+00:00",
       "last_deferred_at": "2026-12-30T20:12:25+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-30T20:19:20+00:00",
+      "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "silent-hill-2",
+      "version": "0.8.1",
+      "source_url": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T20:21:05+00:00",
       "last_status": "VERIFYING"
     }
   ]
