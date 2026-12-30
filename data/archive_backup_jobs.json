@@ -116,7 +116,8 @@
       "sha256": "201d799189a6a113429340496898ddd89a6d9b1f66f14304492b3da965292468",
       "md5": "dbe4d9b510f4f53533d2fba8c29a5b62",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-30T19:45:26+00:00"
     }
   },
   "superseded": {
@@ -542,40 +543,16 @@
       "version": "1.0.1",
       "source_url": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.1/dqvin.vpk",
       "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T17:18:49+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "coverflow-vita",
-      "version": "1.29",
-      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk",
-      "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T17:04:35+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-digital-devil-saga-1",
-      "version": "r423",
-      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
-      "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T17:04:35+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T17:04:35+00:00",
-      "last_status": "BATCH_INTERRUPTED"
+      "last_deferred_at": "2026-12-30T19:45:54+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "silent-hill-2",
       "version": "0.8.1",
       "source_url": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
       "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T17:18:49+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2026-12-30T19:45:54+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "vitatrophy",
@@ -591,6 +568,14 @@
       "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.3.0/Project-Zero-EU-25th.vpk",
       "queued_at": "2026-12-30T17:04:35+00:00",
       "last_deferred_at": "2026-12-30T19:40:55+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "coverflow-vita",
+      "version": "1.29",
+      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk",
+      "queued_at": "2026-12-30T17:04:35+00:00",
+      "last_deferred_at": "2026-12-30T19:45:26+00:00",
       "last_status": "VERIFYING"
     }
   ]
