@@ -122,6 +122,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T19:45:26+00:00"
+    },
+    "umd-player": {
+      "version": "1.3.2",
+      "source_url": "https://github.com/xesf/umd-player/releases/download/v1.3.2/umdplayer-v1.3.2.vpk",
+      "archive_identifier": "psvitaalive-umd-player",
+      "filename": "umd-player v1.3.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-30T23:43:13+00:00",
+      "size_bytes": 1236021,
+      "title_id": "UMDP00001",
+      "sha256": "8ff7cd0743cc8725135c190b676afb3eadf3ce4e87e2a57e1480c39848e4124a",
+      "md5": "ea9ee0c57b092c4ab433874b41ec5bab",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
