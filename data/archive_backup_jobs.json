@@ -71,6 +71,21 @@
       "sha256": "9e961f8d1c78ad048e1f12096258e59e80b79fd7de5ad2b7f0167ca0f418a60f",
       "md5": "91ab7fdd21dfc77e4b3d98b3cb9cb425",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-30T06:23:51+00:00"
+    },
+    "project-zero": {
+      "version": "2.2.0",
+      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.2.0/Project-Zero-EU-25th.vpk",
+      "archive_identifier": "psvitaalive-project-zero",
+      "filename": "project-zero v2.2.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-30T06:24:01+00:00",
+      "size_bytes": 11609738,
+      "title_id": "PZEROEU01",
+      "sha256": "fe306d929781c9d4bd343433fd48c0ee3ec4cca2ddfaae2bcb48a32ad5b29f91",
+      "md5": "647fa635333fbddec0ccd8fb960107d0",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -499,6 +514,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-30T04:05:26+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "vitatube",
+      "version": "2.5.1",
+      "source_url": "https://github.com/DIGP1/VitaTube/releases/download/v2.5.1/VitaTube.vpk",
+      "queued_at": "2026-12-30T06:23:51+00:00",
+      "last_deferred_at": "2026-12-30T06:23:51+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
