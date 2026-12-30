@@ -82,7 +82,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.06/AmigaNexus.vpk",
+        "u": "https://archive.org/download/psvitaalive-amiganexus-amgnxs001/amiganexus%20v1.06.vpk",
         "rec": true
       }
     ]
@@ -274,6 +274,54 @@
     "cl": "Performance:\n- Load the members of a large space with shorter stalls: the list updates after the first page and once at the end, not after every page\n- Keep network handling short: members are regrouped outside it, and answers are taken one at a time\n- Regroup members faster when someone comes online or goes offline, and spread the work over two frames\n\nChanged:\n- In spaces of more than 100 members, nicknames and role colours beyond the first 100 members show once the whole list has loaded"
   },
   {
+    "id": "hl2-the-orange-box",
+    "tid": "HLTFTOB00",
+    "n": "HL2 - The Orange Box",
+    "d": "Half-Life 2, Episode One, Episode Two and Portal in a single package. Unofficial native port of the Source engine (2007).",
+    "ld": "Three years ago I started my impossible project. Today Half-Life 2, Episode One, Episode Two and Portal run natively on PS Vita, from a single menu.\n\n- Usually 30 to 60 fps with the CPU at 500 MHz, with drops in big fights and large open areas\n- Real per-pixel flashlight, water reflections, characters animated by the GPU\n- Runs on the original, untouched .gcf files of the 2007 Orange Box\n- No kernel plugin required\n- Settings app in 10 languages\n\nNo Valve game files are included or linked: you must own The Orange Box and copy the data from your own copy. Team Fortress 2 is not included.\n\nThis is a beta: expect some slowdowns, visual glitches and occasional crashes.\n\nCoded by Barabbo. Design by Lucky13x and Barabbo. Based on nillerusr's source-engine. vitaGL by Rinnegatamante. Unofficial fan project, not affiliated with Valve or Sony.",
+    "aids": [
+      "barabbo"
+    ],
+    "cid": "ports",
+    "sids": [
+      "action",
+      "adventure",
+      "fps",
+      "shooter",
+      "engine-port",
+      "source-port",
+      "game-engine",
+      "game-collection"
+    ],
+    "v": "0.4.0",
+    "vd": "2026-12-29",
+    "req": "- PS Vita or PS TV with HENkaku/Enso.\n- libshacccg.suprx in ur0:data/ (install it with ShaRKBR33D).\n- Your own copy of The Orange Box (Steam 2007 .gcf files), copied to ux0:data/hl2tob/ as explained in the README. About 15 GB for HL2 and the Episodes.\n- Recommended: CPU at 444/500 MHz with an overclock plugin.",
+    "sz": 145218869,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Barabbo/TheOrangeBox_PsVita/releases/download/v0.4.0/HL2_OrangeBox_beta4.vpk",
+        "sz": 145218869,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Barabbo/TheOrangeBox_PsVita"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/banner.png",
+      "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/half-life-2.png",
+      "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/episode-one.png",
+      "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/episode-two.png",
+      "https://raw.githubusercontent.com/Barabbo/TheOrangeBox_PsVita/main/portal.png"
+    ]
+  },
+  {
     "id": "metroid-fusion-vita",
     "tid": "MFSREU001",
     "n": "Metroid Fusion Vita",
@@ -298,7 +346,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/martir5913/metroid-fs-vita/releases/download/v1.0.0/MetroidFusion-Vita-v1.0.0-EU.vpk",
+        "u": "https://archive.org/download/psvitaalive-metroid-fusion-vita-mfsreu001/metroid-fusion-vita%20v1.0.0.vpk",
         "sz": 1415578,
         "rec": true
       },
@@ -308,13 +356,13 @@
         "u": "https://github.com/martir5913/metroid-fs-vita"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-metroid-fusion-vita-mfsreu001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/01_title_screen.png",
-      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/02_gameplay_widescreen.png",
-      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/03_vita_button_prompts.png",
-      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/04_settings_menu.png",
-      "https://raw.githubusercontent.com/martir5913/metroid-fs-vita/main/docs/images/05_map_and_dialogue.png"
+      "https://archive.org/download/psvitaalive-metroid-fusion-vita-mfsreu001/shot_01.png",
+      "https://archive.org/download/psvitaalive-metroid-fusion-vita-mfsreu001/shot_02.png",
+      "https://archive.org/download/psvitaalive-metroid-fusion-vita-mfsreu001/shot_03.png",
+      "https://archive.org/download/psvitaalive-metroid-fusion-vita-mfsreu001/shot_04.png",
+      "https://archive.org/download/psvitaalive-metroid-fusion-vita-mfsreu001/shot_05.png"
     ],
     "sn": "GitHub",
     "su": "https://github.com/martir5913/metroid-fs-vita",
