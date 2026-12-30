@@ -1,5 +1,46 @@
 [
   {
+    "id": "summer-life-in-the-countryside",
+    "tid": "SUMM3RLCS",
+    "n": "Summer: Life in the Countryside",
+    "d": "The adult simulation game \"Summer~Life in the Countryside~\" by Dieselmine running natively on the PS Vita - +DLC\n\nDISCLAIMER: This game includes explicit adult content.",
+    "ld": "A PlayStation Vita port of Summer ~Life in the Countryside~, the adult slice-of-life adventure and simulation game originally developed by Dieselmine.\n\n-\n\nOriginal Description:\n\"You're spending a boring summer vacation cooped up in your postage stamp-sized apartment, when you receive a call from your relative's mom.\nIt seems she and her husband are going on a trip, so they want you to come back to the countryside, and look after your old childhood friend Hazuki for a while.\nWell, it certainly beats melting here in the city, so you decide to accept the offer.\nSo you start preparing for the journey...​\"\n\n-\n\n18+ Only: This game contains explicit adult content, nudity, and mature themes.",
+    "aids": [
+      "akureyhaha"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "simulation",
+      "other"
+    ],
+    "v": "0.9.5",
+    "vd": "2026-12-29",
+    "req": "The game files are already inside the .vpk. DMR IS NEEDED, READ BELOW.\n\nDMR Plugin (GrapheneCt), highly recommended:\nThe game asks DMR for extra memory at startup. On your Vita it gets 16 MB more.\nWithout DMR the game still starts and carries on, just with less spare memory. That setup hasn't been tested.\nIt goes in ur0:tai/ under *KERNEL; follow DMR's own readme.\n\nRequired while installing: 3.4 GB free\nTotal size after installed: 2.6 GB",
+    "sz": 789053440,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/summer-life-in-the-countryside-vita-v-0.9.5/Summer-Life-InThe-Countryside-Vita-v0.9.5.vpk",
+        "sz": 788004864,
+        "rec": true
+      }
+    ],
+    "ic": "https://archive.org/download/icon0_20261228/icon0.png",
+    "ss": [
+      "https://archive.org/download/sc980e/sc980e.jpg",
+      "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-23f-311e-6744e-78de-50223bb-03524c-268/632044360eda6de0a00b74e6_23f311e6744e78de50223bb03524c268.png",
+      "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-4885e-6589b-91c-9e-274f-78b-37247efd-0b/632044360eda6de0a00b74e6_4885e6589b91c9e274f78b37247efd0b.png",
+      "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-243f-0019e-7c-92d-573b-975e-9181ecda-59/632044360eda6de0a00b74e6_243f0019e7c92d573b975e9181ecda59.png"
+    ],
+    "sn": ".vpk",
+    "cl": "Update 0.9.5 (Latest - Stable)\n- 4 NEW Languages! (Spanish, Portuguese [BR], Italian and German)\n- Fixed all crashes and game closing by itself on boot.",
+    "ua": "2026-12-29T11:06",
+    "dl": 751.5
+  },
+  {
     "id": "modernflow",
     "tid": "MODFLWC01",
     "n": "ModernFlow",
@@ -2683,48 +2724,6 @@
     ]
   },
   {
-    "id": "summer-life-in-the-countryside",
-    "tid": "SUMM3RLCS",
-    "n": "Summer: Life in the Countryside",
-    "d": "The adult simulation game \"Summer~Life in the Countryside~\" by Dieselmine running natively on the PS Vita - +DLC\n\nDISCLAIMER: This game includes explicit adult content.",
-    "ld": "A PlayStation Vita port of Summer ~Life in the Countryside~, the adult slice-of-life adventure and simulation game originally developed by Dieselmine.\n\n-\n\nOriginal Description:\n\"You're spending a boring summer vacation cooped up in your postage stamp-sized apartment, when you receive a call from your relative's mom.\nIt seems she and her husband are going on a trip, so they want you to come back to the countryside, and look after your old childhood friend Hazuki for a while.\nWell, it certainly beats melting here in the city, so you decide to accept the offer.\nSo you start preparing for the journey...​\"\n\n-\n\n18+ Only: This game contains explicit adult content, nudity, and mature themes.",
-    "aids": [
-      "akureyhaha"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "simulation",
-      "other"
-    ],
-    "v": "0.9.0",
-    "vd": "2026-12-27",
-    "req": "The game files are already inside the .vpk. DMR IS NEEDED, READ BELOW.\n\nDMR Plugin (GrapheneCt), highly recommended:\nThe game asks DMR for extra memory at startup. On your Vita it gets 16 MB more.\nWithout DMR the game still starts and carries on, just with less spare memory. That setup hasn't been tested.\nIt goes in ur0:tai/ under *KERNEL; follow DMR's own readme.\n\nRequired while installing: 3.4 GB free\nTotal size after installed: 2.6 GB",
-    "sz": 788004864,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/summer-life-vita-v-0.9.0/SummerLife-Vita-v0.9.0.vpk",
-        "sz": 788004864,
-        "rec": true
-      }
-    ],
-    "ic": "https://archive.org/download/icon0_20261228/icon0.png",
-    "ss": [
-      "https://archive.org/download/sc980e/sc980e.jpg",
-      "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-23f-311e-6744e-78de-50223bb-03524c-268/632044360eda6de0a00b74e6_23f311e6744e78de50223bb03524c268.png",
-      "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-4885e-6589b-91c-9e-274f-78b-37247efd-0b/632044360eda6de0a00b74e6_4885e6589b91c9e274f78b37247efd0b.png",
-      "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-243f-0019e-7c-92d-573b-975e-9181ecda-59/632044360eda6de0a00b74e6_243f0019e7c92d573b975e9181ecda59.png"
-    ],
-    "sn": ".vpk",
-    "su": "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-4885e-6589b-91c-9e-274f-78b-37247efd-0b/632044360eda6de0a00b74e6_4885e6589b91c9e274f78b37247efd0b.png",
-    "rp": "https://archive.org/download/sc980e/sc980e.jpg",
-    "du": "https://archive.org/download/632044360eda-6de-0a-00b-74e-6-23f-311e-6744e-78de-50223bb-03524c-268/632044360eda6de0a00b74e6_23f311e6744e78de50223bb03524c268.png",
-    "dl": 751.5
-  },
-  {
     "id": "tales-of-guybrush-vita",
     "tid": "TOMI00001",
     "n": "Tales of Monkey Island",
@@ -3530,11 +3529,66 @@
     ]
   },
   {
+    "id": "vistazo",
+    "tid": "VSTZ00001",
+    "n": "Vistazo",
+    "d": "Unofficial YouTube client: up to 720p60, no ads, optional Google sign-in.",
+    "ld": "Vistazo is an unofficial YouTube client for PS Vita, written in C with VitaSDK. It plays videos at 720p (up to 60 fps), 480p and 360p with the console's hardware decoder, without ads and without any companion server.\n\nBrowse a home screen by topics, search videos and channels, follow channels, and keep saved videos and history on the console. It works with buttons or touch.\n\nSigning in is optional and uses a code, like on a TV (no password typed on the console). It adds your YouTube subscriptions, playlists, liked videos and like / dislike buttons. To sign in, each user must first create their own free Google API key on a PC: the step-by-step guide (in Spanish) is in the repository, CUENTA.md.\n\nInterface in Spanish. No live streams, subtitles or comments yet. Not affiliated with YouTube or Google.",
+    "aids": [
+      "dexlei"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player",
+      "streaming"
+    ],
+    "v": "1.17",
+    "vd": "2026-12-26",
+    "req": "- Wi-Fi connection\n- Correct date and time on the console\n- Optional sign-in: your own free Google API key (see CUENTA.md in the repository)",
+    "sz": 2869361,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Dexlei/Vistazo/releases/download/v1.17/Vistazo-1.17.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/Dexlei/Vistazo"
+      },
+      {
+        "t": "Documentation",
+        "n": "Google account guide (Spanish)",
+        "u": "https://github.com/Dexlei/Vistazo/blob/main/CUENTA.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/Dexlei/Vistazo/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Dexlei/Vistazo/main/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/buscar.png",
+      "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/video.png",
+      "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/canal.png",
+      "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/mas-videos.png",
+      "https://raw.githubusercontent.com/Dexlei/Vistazo/main/docs/listas.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Dexlei/Vistazo",
+    "rp": "https://github.com/Dexlei/Vistazo/releases",
+    "cl": "- 1.17: first public release"
+  },
+  {
     "id": "vitatwitch",
     "tid": "VTWI00001",
     "n": "VitaTwitch",
-    "d": "Twitch client for PS Vita: live streams, login, chat with 7TV emotes.",
-    "ld": "Native Twitch client for PS Vita made with VitaSDK. Watch live streams with the hardware H.264/AAC decoders (480p, 720p and 720p60) with Twitch ads skipped, and log in with your Twitch account using a code on twitch.tv/activate (no password typed on the console).\n\nBrowse your followed channels, the most watched streams and search, with thumbnails. While watching, press Square to show the live chat with Twitch and 7TV emotes and badges (moderator, VIP, subscriber...).\n\nInterface in Spanish. A diagnostic log is written to ux0:data/VitaTwitch/log.txt.",
+    "d": "Twitch client for PS Vita: touch interface, language and category filters, login, chat with 7TV emotes.",
+    "ld": "Native Twitch client for PS Vita made with VitaSDK. Version 1.41 has a completely new design and works with the touch screen or the buttons.\n\nBROWSE\n- Explore: live channels filtered by language (Spanish by default, 11 languages or all of them) and by category. More channels load as you scroll\n- Following: your followed channels that are live\n- Categories: the most watched games, each with its live channels in your language\n- Search: language filter, live only, open an exact name and recent searches\n\nWATCH\n- Hardware H.264/AAC decoders: 480p, 720p and 720p60, with Twitch ads skipped\n- Tap the video to show or hide the controls\n- Live chat (read only) with Twitch and 7TV emotes and badges: tap the chat button or press Square\n\nACCOUNT\n- Optional login with a code on twitch.tv/activate: no password typed on the console\n\nInterface in Spanish. Unofficial app, not affiliated with Twitch. A diagnostic log is written to ux0:data/VitaTwitch/log.txt.",
     "aids": [
       "dexlei"
     ],
@@ -3560,13 +3614,17 @@
         "u": "https://github.com/Dexlei/VitaTwitch"
       }
     ],
-    "ic": "https://archive.org/download/psvitaalive-vitatwitch/icon0.png",
+    "ic": "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/sce_sys/icon0.png",
     "sn": "GitHub",
     "su": "https://github.com/Dexlei/VitaTwitch",
     "rp": "https://github.com/Dexlei/VitaTwitch/releases",
-    "cl": "- 1.32: fixed channels streaming in fMP4/CMAF format (stuck on loading)\n- 1.31: first public release",
+    "cl": "- 1.41: completely new design, touch screen support, language and category filters, new Categories section, live only and recent searches, more channels load as you scroll, new icon and LiveArea\n- 1.32: fixed channels streaming in fMP4/CMAF format (stuck on loading)\n- 1.31: first public release",
     "ss": [
-      "https://archive.org/download/psvitaalive-vitatwitch/icon0.png"
+      "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/1-explorar.png",
+      "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/2-categorias.png",
+      "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/3-categoria.png",
+      "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/4-idioma.png",
+      "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/5-reproductor.png"
     ]
   },
   {
@@ -23627,7 +23685,7 @@
       {
         "t": "Data Files",
         "n": "Game Files",
-        "u": "https://www.mediafire.com/file/lnpp136esn37yqj/SplatterBeach.zip/file",
+        "u": "https://www.mediafire.com/file/5msxlef41zs4l2e/SplatterBeach.zip/file",
         "sz": 178887066,
         "xp": "ux0:data/"
       }
