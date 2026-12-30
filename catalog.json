@@ -12,10 +12,10 @@
     "sids": [
       "launcher"
     ],
-    "v": "0.6.7",
+    "v": "0.6.8",
     "vd": "2026-12-30",
     "req": "Not specified",
-    "sz": 14787268,
+    "sz": 14799327,
     "st": "Verified",
     "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
     "ss": [
@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.7.vpk",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.8/modernflow_v0.6.8.vpk",
         "rec": true
       },
       {
@@ -45,6 +45,112 @@
     ],
     "rp": "https://github.com/Eurycake/Modernflow/releases",
     "ua": "2026-12-29T02:19:31+00:00"
+  },
+  {
+    "id": "minecraft-story-mode",
+    "tid": "MCSM00001",
+    "n": "Minecraft: Story Mode",
+    "d": "Minecraft: Story Mode Season 1 port.",
+    "ld": "Port of Minecraft: Story Mode Season 1 for PSVITA, based on the Android release. The game data has to be supplied by the user and converted with the MCSM Vita Data Builder available on the release page.\n\n- PsVitaAlive -",
+    "aids": [
+      "lezergan"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure"
+    ],
+    "v": "2.0",
+    "vd": "2026-12-30",
+    "req": "Game Data Files: Android",
+    "sz": 9739113,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-minecraft-story-mode/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_01.png",
+      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_02.png",
+      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_03.png",
+      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_04.png",
+      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_05.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/LeZergan/mcsm-vita/releases/download/v2.0/MCSM-2.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/LeZergan/mcsm-vita/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/LeZergan/mcsm-vita/releases/tag/v1.10"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/LeZergan/mcsm-vita"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "1450",
+    "su": "https://github.com/LeZergan/mcsm-vita",
+    "rp": "https://github.com/LeZergan/mcsm-vita/releases",
+    "ua": "2026-08-13T15:34:48.324263+00:00"
+  },
+  {
+    "id": "coverflow-vita",
+    "tid": "CFVITA001",
+    "n": "CoverFlow Vita",
+    "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
+    "ld": "CoverFlow Vita 1.29 is here: a new homepage called Flow Deck, a lock screen of your own, your favorites one tap away.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Two homepages: Cover Flow in twelve styles, or Flow Deck\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 25 languages, 60 frames a second\n- Your own covers and wallpapers, and rename any game\n- Apps and Stats: everything on your Vita in one list. Hide it, uninstall it, change its emulator, and see how long you've played each game\n- Backup: settings and artwork, on your memory card and with your account\n- An optional account that keeps your things\n\nNEW IN 1.29\n- Flow Deck, a new homepage: your game's art fills the screen, its case floats over your covers. Settings > Look > Homepage UI\n- Flow Deck in the skins: built of blocks in Overworld, a desktop full of windows in Desktop 98\n- A game for you: in Flow Deck, Circle shuffles your covers like a deck of cards and deals you one\n- Lock screen: its own picture, and the clock where you want it. Settings > Look > Lock Screen\n- Favorites: a star in the corner of the screen. Tap it, or push the left stick down\n- Emulator Store: search it with Square, through every section\n- Make a case your own: a picture for the game card and the back, or the game's description from Steam or Wikipedia\n- Bubbles: choose which round buttons are there. Settings > Look\n- Tidier Settings: fewer rows, and Apps and Stats are one page\n- Fixed for big libraries: covers you already have show at once and don't stay grey, and Flow Park opens while covers are still downloading\n\nNot using Launcher Mode yet? Your Vita starts straight into CoverFlow Vita, and closing a game brings you back to it. Turn it on in Settings > System.\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, whether Launcher Mode is on, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
+    "aids": [
+      "swaggheavyy"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher",
+      "file-manager"
+    ],
+    "v": "1.29",
+    "vd": "2026-12-30",
+    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
+    "sz": 101318355,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk",
+        "sz": 101318355,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
+      },
+      {
+        "t": "Issues",
+        "n": "Bug Reports",
+        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-1-library.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-5-flow-deck.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-2-skins.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
+    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
+    "cl": "1.29: Flow Deck (a new homepage), a lock screen of your own, favorites one tap away, search in the Emulator Store.\n- Flow Deck, a new homepage: your game's art fills the screen, its case floats over your covers. Settings > Look > Homepage UI\n- Flow Deck in the skins: built of blocks in Overworld, a desktop full of windows in Desktop 98\n- A game for you: in Flow Deck, Circle shuffles your covers like a deck of cards and deals you one\n- Lock screen: its own picture, and the clock where you want it. Settings > Look > Lock Screen\n- Favorites: a star in the corner of the screen. Tap it, or push the left stick down\n- Emulator Store: search it with Square, through every section\n- Make a case your own: a picture for the game card and the back, or the game's description from Steam or Wikipedia\n- Bubbles: choose which round buttons are there. Settings > Look\n- Tidier Settings: fewer rows, and Apps and Stats are one page\n- Fixed for big libraries: covers you already have show at once and don't stay grey, and Flow Park opens while covers are still downloading"
   },
   {
     "id": "crunchvita",
@@ -93,6 +199,265 @@
     ]
   },
   {
+    "id": "dinosaurplanetrecomp-vita",
+    "tid": "DPRC00001",
+    "n": "Dinosaur Planet",
+    "d": "Unofficial PS Vita port of Dinosaur Planet: Recompiled, made with AI assistance; not affiliated with the upstream project",
+    "ld": "An unofficial PS Vita port of Dinosaur Planet: Recompiled, the static recompilation of Rare's unreleased Dinosaur Planet (the December 2000 Nintendo 64 prototype). It runs the game natively on the Vita at 960x544, with 60 fps output, PS Vita button prompts and controls made for the Vita.",
+    "aids": [
+      "vitaslop"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- included: you need your own ROM.\n- Install: install the VPK with VitaShell (unsafe homebrew on), have ur0:data/libshacccg.suprx (run ShaRKF00D once),\n- copy your ROM (the December 2000 prototype, unmodified) to ux0:data/DinosaurPlanetRecomp/baserom.z64, and start the\n- No game data is included. You need your own copy of the game's ROM.\n- A PS Vita that runs homebrew (HENkaku, h-encore or Enso), with VitaShell or another way to install VPKs. (PS TV and\n- Unsafe homebrew allowed: Settings > HENkaku Settings > Enable Unsafe Homebrew. The game loads the system's\n- extracts its own. Install and run ShaRKF00D once and it puts the file at ur0:data/libshacccg.suprx.\n- (ur0:data/external/libshacccg.suprx works too.) Many homebrew ports need it, so you may have it already.\n- Free space on ux0:: about 65 MB besides your ROM (the game keeps its own 64 MB copy of it; settings, saves and\n- Copy your ROM to ux0:data/DinosaurPlanetRecomp/baserom.z64. The name must be exactly baserom.z64, whatever\n- byte order the dump is in. If the ROM came zipped, extract it first. (The folder is made the first time the game\n- Couldn't store the ROM: the game couldn't write its copy of the ROM, or couldn't read it back intact (usually",
+    "st": "Archive",
+    "v": "0.8.1",
+    "vd": "2026-12-30",
+    "sz": 12017355,
+    "ic": "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1467040855",
+    "su": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita",
+    "rp": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/tag/v0.8.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/download/v0.8.1/DinosaurPlanetVita-v0.8.1.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "dqiv-vita",
+    "tid": "DQIVN0001",
+    "n": "Dragon Quest IV",
+    "d": "Dragon Quest IV (Android) native Unity-free port for PS Vita",
+    "ld": "A port of *Dragon Quest IV: Chapters of the Chosen (Android)* for the **PlayStation Vita**, based on the original ARMv7 game. Like FF3 Vita and FF6 Vita, it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.",
+    "aids": [
+      "frangarcj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "req": "- A port of Dragon Quest IV: Chapters of the Chosen (Android) for the PlayStation Vita, based on the original ARMv7 game. Like FF3 Vita (https://github.com/frangarcj/ff3_vita) and FF6 Vita (https://github.com/frangarcj/ff6_vita), it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.\n- Install kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder. Add them under KERNEL in config.txt, adjusting the paths if necessary:\n- Note: If you already use rePatch, don't install FdFix.\n- Copy the contents of the converted folder to ux0:data/dqiv/ on your Vita. It's about 380 MB in total.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-30",
+    "sz": 1586683,
+    "ic": "https://archive.org/download/psvitaalive-dqiv-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-dqiv-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-dqiv-vita/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1441049745",
+    "su": "https://github.com/frangarcj/dqiv_vita",
+    "rp": "https://github.com/frangarcj/dqiv_vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/frangarcj/dqiv_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.1/dqivn.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "dqv-vita",
+    "tid": "DQVN00001",
+    "n": "Dragon Quest V",
+    "d": "Dragon Quest V (Android) native Unity-free port for PS Vita",
+    "ld": "A native PS Vita port of the Android version of *Dragon Quest V: Hand of the Heavenly Bride* (Square Enix, v1.0.3).",
+    "aids": [
+      "frangarcj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install dqvn.vpk, kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (skip FdFix if you already use rePatch).\n- Convert your own Google Play v1.0.3 APK and OBB main.105 with the web converter (https://frangarcj.github.io/dqv_vita/) or tools/make_data.py, then copy the result to ux0:data/dqv/. See the README (https://github.com/frangarcj/dqv_vita#setup-end-users) for the full steps.\n- No Unity runtime is involved and no game data is included: you convert your own copy of the game once, on a PC.\n- A hacked PS Vita with taiHEN (https://github.com/yifanlu/taiHEN). Install kubridge: copy kubridge.skprx (releases (https://github.com/bythos14/kubridge/releases/)) to ux0:tai/ and add it under KERNEL in ux0:tai/config.txt:\n- Install FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (not needed if you use rePatch) so the game files stay open across a console suspend; the port also reopens them itself when a read fails.\n- Copy the contents of dqv_data/ (or of the folder you chose in the web page; or the dqv folder of dqv.zip) to ux0:data/dqv/ on the Vita (FTP via VitaShell, or USB). Total size ~400 MB.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-30",
+    "sz": 1621314,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/d78ead768a119bdd2358aef0c056176de458dfa9c9e7d0f39a266c0f6bb2fade.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/8c6060c915d0bf833d9c21695e85e6465cec09e17a2c620cc304367d11fdf83e.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/713c68a65b7e19e7c7516b8735d27da93a0bbc5badcc7fbbd2c55861571a1723.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/c08b1d01cdca76d95b25331158f353c95b429922ce9fbb6999cf9e61355ec01d.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/48d5eb2262f849d0a36391ad4ef753fb0b0b17638e2cf574d9a67c79309b049c.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1436275648",
+    "su": "https://github.com/frangarcj/dqv_vita",
+    "rp": "https://github.com/frangarcj/dqv_vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/frangarcj/dqv_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/frangarcj/dqv_vita/releases/download/v1.0.1/dqvn.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "dqvi-vita",
+    "tid": "DQVIN0001",
+    "n": "Dragon Quest VI",
+    "d": "Dragon Quest VI (Android) native Unity-free port for PS Vita",
+    "ld": "A native PS Vita port of the Android version of *Dragon Quest VI: Realms of Revelation* (Square Enix, v1.0.4).",
+    "aids": [
+      "frangarcj"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install dqvin.vpk, kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (skip FdFix if you already use rePatch).\n- Convert your own Google Play v1.0.4 APK and OBB main.112 with the web converter (https://frangarcj.github.io/dqvi_vita/) or tools/make_data.py, then copy the result to ux0:data/dqvi/. See the README (https://github.com/frangarcj/dqvi_vita#readme) for the full steps.\n- No Unity runtime is involved and no game data is included: you convert your own copy of the game once, on a PC.\n- A hacked PS Vita with taiHEN (https://github.com/yifanlu/taiHEN). Install kubridge: copy kubridge.skprx (releases (https://github.com/bythos14/kubridge/releases/)) to ux0:tai/ and add it under KERNEL in ux0:tai/config.txt:\n- Install FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (not needed if you use rePatch) so the game files stay open across a console suspend; the port also reopens them itself when a read fails.\n- Copy the contents of dqvi_data/ (or of the folder you chose in the web page; or the dqvi folder of dqvi.zip) to ux0:data/dqvi/ on the Vita (FTP via VitaShell, or USB). Total size ~430 MB.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-30",
+    "sz": 1673976,
+    "ic": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_04.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1441049860",
+    "su": "https://github.com/frangarcj/dqvi_vita",
+    "rp": "https://github.com/frangarcj/dqvi_vita/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/frangarcj/dqvi_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.1/dqvin.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "fifa-street-vita",
+    "tid": "FIFS00001",
+    "n": "FIFA Street (2005)",
+    "d": "Native PS Vita port of the first FIFA Street, statically recompiled from the original Xbox version. Targets 60 fps.",
+    "ld": "A native PS Vita port of the first FIFA Street (2005). It is not an emulator: the original Xbox executable is statically recompiled to ARM with xboxrecomp. It targets 60 fps at native 960x544 with 2x MSAA, with music, commentary, movies and saves working and all ten venues; the README has a table with the speed measured in each one, with the processor at 500 MHz. Texts in English, French, German and Spanish (the Spanish ones are the port's own; the commentary is the disc's: English, French or German). No game data is included: you need your own European Xbox copy. The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
+    "aids": [
+      "vitarchy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "sports"
+    ],
+    "v": "1.1.1",
+    "vd": "2026-12-30",
+    "req": "- The files of your own FIFA Street for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- For the best speed: 500 MHz and CapUnlocker",
+    "sz": 7839699,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.1.1/fifa-street-vita-1.1.1.vpk",
+        "sz": 7839699,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarchy/fifa-street-vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation and requirements",
+        "u": "https://github.com/vitarchy/fifa-street-vita#installation"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/vitarchy/fifa-street-vita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_04.jpg"
+    ],
+    "rp": "https://github.com/vitarchy/fifa-street-vita/releases"
+  },
+  {
+    "id": "minerdigdeep-vita",
+    "tid": "MINE00001",
+    "n": "Miner Dig Deep",
+    "d": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file.",
+    "ld": "Unofficial, fan-made port of *Miner Dig Deep* (an Xbox Live Indie Game) to the PS Vita. It is hand-rewritten C++ on vitaGL, not an emulator and not the original code. **No game data is included**: you supply your own copy of the game, and the app converts it on the Vita on first boot. This project is not affiliated with or endorsed by the game's original developers.",
+    "aids": [
+      "vitaslop"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Install MinerDigDeepVita.vpk with VitaShell on a HENkaku/taiHEN Vita (firmware 3.65 tested), copy your game file as above,\n- not an emulator and not the original code. No game data is included: you supply your own copy of the game, and the app\n- PS Vita with HENkaku and taiHEN (firmware 3.65 is the only one tested) and free space on ux0: for the converted data\n- Put the game file(s) in ux0:data/MinerDigDeepVita/ as above.",
+    "st": "Archive",
+    "v": "00.90",
+    "vd": "2026-12-30",
+    "sz": 3068704,
+    "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1475947844",
+    "su": "https://github.com/vitaslop/MinerDigDeep-Vita",
+    "rp": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/tag/v00.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitaslop/MinerDigDeep-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/download/v00.90/MinerDigDeepVita-00.90.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "project-zero",
     "tid": "PZEROEU01",
     "n": "Project Zero (Fatal Frame)",
@@ -108,18 +473,18 @@
       "horror",
       "survival"
     ],
-    "v": "2.2.0",
+    "v": "2.3.0",
     "vd": "2026-12-30",
     "dr": 1,
     "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP + JP Text servers (ATM.rip or Linx — both include JapaneseText.bin for optional Japanese game text). Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract psv-project-zero-data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game; for Japanese text, enable Japanese Text in Settings > Game > Interface. Existing compatible EU installations can update the VPK alone (or use the built-in updater from v1.1.0+). Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
-    "sz": 11609738,
+    "sz": 12177468,
     "st": "Verified",
     "l": [
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v2.2.0.vpk",
-        "sz": 11609738,
+        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.3.0/Project-Zero-EU-25th.vpk",
+        "sz": 12177468,
         "rec": true
       },
       {
@@ -177,6 +542,46 @@
     "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
   },
   {
+    "id": "pukey-vita",
+    "tid": "PKGV00001",
+    "n": "PUKEY GODDESS SHOT TRICK",
+    "d": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).",
+    "ld": "An unofficial PS Vita port of **PUKEY GODDESS SHOT TRICK** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
+    "aids": [
+      "samicocm12"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
+    "st": "Archive",
+    "v": "1.06",
+    "vd": "2026-12-30",
+    "sz": 2680163,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1511183772",
+    "su": "https://github.com/samicocm12/pukey-vita",
+    "rp": "https://github.com/samicocm12/pukey-vita/releases/tag/v1.02",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/samicocm12/pukey-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.06/PukeyVita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "ridge-racer-slipstream",
     "tid": "RRSS00001",
     "n": "Ridge Racer Slipstream",
@@ -227,6 +632,104 @@
       "https://archive.org/download/ridge-racer-slipstream-vita/shot1.jpg",
       "https://archive.org/download/ridge-racer-slipstream-vita/shot2.jpg",
       "https://archive.org/download/ridge-racer-slipstream-vita/shot3.jpg"
+    ]
+  },
+  {
+    "id": "shin-megami-tensei-iv",
+    "tid": "SMTV00004",
+    "n": "Shin Megami Tensei IV",
+    "d": "Native PS Vita port of Shin Megami Tensei IV (3DS, USA), built from the game's decompiled code. Bring your own copy. Test build with both 3DS screens on one, HD textures and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei IV (3DS, USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nWhat it does\n- Both 3DS screens on the Vita's one screen: the menus of the bottom screen are laid out anew.\n- PlayStation button signs, or the Nintendo layout (settings menu, tab Controls).\n- Upscaling at 1.5x or 2x, a Glow switch and an FPS counter.\n- Can use the Citra/Azahar HD texture pack (optional, not included).\n- The right stick turns the camera.\n\nHold L + R and press Select for the settings menu.\n\nThis is a test build. Bugs are expected; known problems are listed with each release. Upscaling 2x can still be slow in some places.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own copy of Shin Megami Tensei IV (USA) with its v1.2.0 update, as decrypted dumps. The included script makes the port's four files from them on a PC (Python 3.8 or newer).\n- For the movies: ffmpeg on the PC. Without them the game skips its animated movies.\n\nThe first start builds the graphics once and takes about 7 minutes. A bar shows how far it is.\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the scripts are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (00.34), and send ux0:data/smt4/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Shin Megami Tensei IV decompilation, Masakado and Dagda for the one-screen interface, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "00.35",
+    "vd": "2026-12-30",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Shin Megami Tensei IV (USA) and its v1.2.0 update, both as decrypted dumps.\n- Four files made from them with the included script (needs Python 3.8+ on a PC): romfs.bin, romfs_update.bin, icon.bin and ngword.bin. Put them in ux0:data/smt4.\n- Optional: the movies folder (needs ffmpeg on the PC) and the textures folder (HD pack), in ux0:data/smt4 too.\n- Free space on ux0: about 2 GB, and about 1 GB more with the HD textures.\n- No game files are included in the VPK.",
+    "sz": 6505457,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.35/smt4_iv_00.35.vpk",
+        "sz": 6505457,
+        "rec": true
+      },
+      {
+        "t": "Data Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/megatenfourzip/smt4.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "smt4"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/SMT4-port-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/smt4_vita_port/smt4_icon.png",
+    "ss": [
+      "https://archive.org/download/smt4_vita_port/smt4_kagome_tower.png"
+    ],
+    "rp": "https://github.com/zilla416/SMT4-port-releases/releases"
+  },
+  {
+    "id": "silent-hill-2",
+    "tid": "SHIL00002",
+    "n": "Silent Hill 2",
+    "d": "A native PS Vita port of the PC Director's Cut, with menus that follow the original.",
+    "ld": "A native PS Vita port of the PC Director's Cut, with menus that follow the original.",
+    "aids": [
+      "angelogalav"
+    ],
+    "cid": "ports",
+    "sids": [
+      "horror",
+      "action",
+      "strategy",
+      "source-port"
+    ],
+    "v": "0.8.1",
+    "vd": "2026-12-30",
+    "req": "- libshacccg.suprx\n- the PC release of Silent Hill 2: Director's Cut, with the Enhanced Edition installed: it is required, and the executable has to be the Director's Cut, whose tables the converters read",
+    "sz": 1684808,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
+        "sz": 1684808,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/sh2-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 2684354560,
+        "xp": "ux0:data/",
+        "ips": [
+          "sh2-vita"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/AngeloGalav/sh2-vita"
+      }
+    ],
+    "ic": "https://archive.org/download/sh2-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/sh2-vita/icon0.png"
     ]
   },
   {
@@ -283,6 +786,47 @@
     "su": "https://github.com/Dexlei/Vistazo",
     "rp": "https://github.com/Dexlei/Vistazo/releases",
     "cl": "- 1.17: first public release"
+  },
+  {
+    "id": "vita-flash-emulator",
+    "tid": "RUFFLEVIT",
+    "n": "RuffleVita",
+    "d": "A Flash player for PS Vita, built on Ruffle. One VPK: launch it, pick a game from your library, play — with touch, button mapping and a pause menu.",
+    "ld": "A native Flash player for the PS Vita built on Ruffle — one VPK with a game library, an Explore tab to find and download games over Wi-Fi, touch controls, per-game button mapping and a pause menu.",
+    "aids": [
+      "ibrahim-dogan"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-runtimes"
+    ],
+    "req": "- Put your .swf files in ux0:data/FlashGames/ (subfolders work), or find some in Explore (R in the library).\n- Requires a Vita with HENkaku / Ensō; Explore also needs Wi-Fi. Saves, settings and log.txt live in ux0:data/rufflevita/. Please attach log.txt to bug reports.\n- You need a PS Vita (or PS TV) running HENkaku / Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- Create the folder ux0:data/FlashGames/ and put your .swf files in it.\n- Press R in the library to open Explore: about 6,500 Flash games from the Internet Archive (https://archive.org/details/softwarelibrary_flash_games)'s Flash games collection. It needs Wi-Fi.\n- ✕ downloads the game into ux0:data/FlashGames/, where it shows up in the library. ✕ again cancels the download, and on a game you already have it starts playing.",
+    "st": "Archive",
+    "v": "1.5.0",
+    "vd": "2026-12-30",
+    "sz": 10389623,
+    "ic": "https://archive.org/download/psvitaalive-vita-flash-emulator/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_01.png",
+      "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_02.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1393744955",
+    "su": "https://github.com/ibrahim-dogan/vita-flash-emulator",
+    "rp": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/tag/v1.4.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/ibrahim-dogan/vita-flash-emulator"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.5.0/rufflevita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "vitatube",
@@ -502,57 +1046,6 @@
       }
     ],
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.1.6"
-  },
-  {
-    "id": "coverflow-vita",
-    "tid": "CFVITA001",
-    "n": "CoverFlow Vita",
-    "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
-    "ld": "CoverFlow Vita 1.29 is here: a new homepage called Flow Deck, a lock screen of your own, your favorites one tap away.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Two homepages: Cover Flow in twelve styles, or Flow Deck\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 25 languages, 60 frames a second\n- Your own covers and wallpapers, and rename any game\n- Apps and Stats: everything on your Vita in one list. Hide it, uninstall it, change its emulator, and see how long you've played each game\n- Backup: settings and artwork, on your memory card and with your account\n- An optional account that keeps your things\n\nNEW IN 1.29\n- Flow Deck, a new homepage: your game's art fills the screen, its case floats over your covers. Settings > Look > Homepage UI\n- Flow Deck in the skins: built of blocks in Overworld, a desktop full of windows in Desktop 98\n- A game for you: in Flow Deck, Circle shuffles your covers like a deck of cards and deals you one\n- Lock screen: its own picture, and the clock where you want it. Settings > Look > Lock Screen\n- Favorites: a star in the corner of the screen. Tap it, or push the left stick down\n- Emulator Store: search it with Square, through every section\n- Make a case your own: a picture for the game card and the back, or the game's description from Steam or Wikipedia\n- Bubbles: choose which round buttons are there. Settings > Look\n- Tidier Settings: fewer rows, and Apps and Stats are one page\n- Fixed for big libraries: covers you already have show at once and don't stay grey, and Flow Park opens while covers are still downloading\n\nNot using Launcher Mode yet? Your Vita starts straight into CoverFlow Vita, and closing a game brings you back to it. Turn it on in Settings > System.\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, whether Launcher Mode is on, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
-    "aids": [
-      "swaggheavyy"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher",
-      "file-manager"
-    ],
-    "v": "1.28",
-    "vd": "2026-12-29",
-    "req": "A homebrew-enabled PS Vita or PS TV (HENkaku / Enso). Nothing else. Wi-Fi to download covers.",
-    "sz": 101127594,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.28.vpk",
-        "sz": 101127594,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita"
-      },
-      {
-        "t": "Issues",
-        "n": "Bug Reports",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/issues"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-1-library.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-5-flow-deck.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-2-skins.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Swaggheavyy/CoverFlowVita",
-    "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-    "cl": "1.29: Flow Deck (a new homepage), a lock screen of your own, favorites one tap away, search in the Emulator Store.\n- Flow Deck, a new homepage: your game's art fills the screen, its case floats over your covers. Settings > Look > Homepage UI\n- Flow Deck in the skins: built of blocks in Overworld, a desktop full of windows in Desktop 98\n- A game for you: in Flow Deck, Circle shuffles your covers like a deck of cards and deals you one\n- Lock screen: its own picture, and the clock where you want it. Settings > Look > Lock Screen\n- Favorites: a star in the corner of the screen. Tap it, or push the left stick down\n- Emulator Store: search it with Square, through every section\n- Make a case your own: a picture for the game card and the back, or the game's description from Steam or Wikipedia\n- Bubbles: choose which round buttons are there. Settings > Look\n- Tidier Settings: fewer rows, and Apps and Stats are one page\n- Fixed for big libraries: covers you already have show at once and don't stay grey, and Flow Park opens while covers are still downloading"
   },
   {
     "id": "hemaris",
@@ -786,46 +1279,6 @@
     "ic": "https://archive.org/download/NFSCVita/icon0.png",
     "ss": [
       "https://archive.org/download/NFSCVita/shot0.png"
-    ]
-  },
-  {
-    "id": "pukey-vita",
-    "tid": "PKGV00001",
-    "n": "PUKEY GODDESS SHOT TRICK",
-    "d": "PUKEY GODDESS SHOT TRICK port for PS Vita (port only, game files not included).",
-    "ld": "An unofficial PS Vita port of **PUKEY GODDESS SHOT TRICK** by **Alliance Arts** and **WHO YOU** (*Drunken Goddess Reflux* on the English Steam page). The program is new, written for the console: it runs the game's own scripts and draws the game with vitaGL.",
-    "aids": [
-      "samicocm12"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- You need a modified Vita (HENkaku / Ensō, see vita.hacks.guide (https://vita.hacks.guide)), with about 1.5 GB free on the memory card.\n- Search data folder on reddit, you can find many links, and put at ux0:data\n- Save files: GameData.sav and ChallengeData.sav, in ux0:data/PukeyVita/. Copy them before an update.",
-    "st": "Archive",
-    "v": "1.05",
-    "vd": "2026-12-29",
-    "sz": 2678158,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/a9ff663a57b62de1c8634d2fe1d6ac4c703873d831740f23b072a0cb35e1a8c9.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pukey-vita/bc658e5aa400124fb9fabf49303bb2cd5905aaf5948615513e17ff1590641715.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1511183772",
-    "su": "https://github.com/samicocm12/pukey-vita",
-    "rp": "https://github.com/samicocm12/pukey-vita/releases/tag/v1.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/samicocm12/pukey-vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/samicocm12/pukey-vita/releases/download/v1.05/PukeyVita.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -1470,57 +1923,6 @@
       "https://archive.org/download/psvitaalive-fifa-street-2-xbox-vita-fifs00002/shot_04.jpg"
     ],
     "rp": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases"
-  },
-  {
-    "id": "fifa-street-vita",
-    "tid": "FIFS00001",
-    "n": "FIFA Street (2005)",
-    "d": "Native PS Vita port of the first FIFA Street, statically recompiled from the original Xbox version. Targets 60 fps.",
-    "ld": "A native PS Vita port of the first FIFA Street (2005). It is not an emulator: the original Xbox executable is statically recompiled to ARM with xboxrecomp. It targets 60 fps at native 960x544 with 2x MSAA, with music, commentary, movies and saves working and all ten venues; the README has a table with the speed measured in each one, with the processor at 500 MHz. Texts in English, French, German and Spanish (the Spanish ones are the port's own; the commentary is the disc's: English, French or German). No game data is included: you need your own European Xbox copy. The port was written with the help of an AI assistant (Claude Code) and tested on a real PS Vita 1000.",
-    "aids": [
-      "vitarchy"
-    ],
-    "cid": "ports",
-    "sids": [
-      "sports"
-    ],
-    "v": "1.1",
-    "vd": "2026-12-28",
-    "req": "- The files of your own FIFA Street for the original Xbox, Europe (default.xbe and the data folder), in ux0:data/fifastreet/\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- For the best speed: 500 MHz and CapUnlocker",
-    "sz": 7839968,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/fifa-street-vita%20v1.1.vpk",
-        "sz": 7839968,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitarchy/fifa-street-vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation and requirements",
-        "u": "https://github.com/vitarchy/fifa-street-vita#installation"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/vitarchy/fifa-street-vita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-fifa-street-vita-fifs00001/shot_04.jpg"
-    ],
-    "rp": "https://github.com/vitarchy/fifa-street-vita/releases"
   },
   {
     "id": "kingdom-hearts-vita-remix",
@@ -3794,54 +4196,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "shin-megami-tensei-iv",
-    "tid": "SMTV00004",
-    "n": "Shin Megami Tensei IV",
-    "d": "Native PS Vita port of Shin Megami Tensei IV (3DS, USA), built from the game's decompiled code. Bring your own copy. Test build with both 3DS screens on one, HD textures and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei IV (3DS, USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nWhat it does\n- Both 3DS screens on the Vita's one screen: the menus of the bottom screen are laid out anew.\n- PlayStation button signs, or the Nintendo layout (settings menu, tab Controls).\n- Upscaling at 1.5x or 2x, a Glow switch and an FPS counter.\n- Can use the Citra/Azahar HD texture pack (optional, not included).\n- The right stick turns the camera.\n\nHold L + R and press Select for the settings menu.\n\nThis is a test build. Bugs are expected; known problems are listed with each release. Upscaling 2x can still be slow in some places.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own copy of Shin Megami Tensei IV (USA) with its v1.2.0 update, as decrypted dumps. The included script makes the port's four files from them on a PC (Python 3.8 or newer).\n- For the movies: ffmpeg on the PC. Without them the game skips its animated movies.\n\nThe first start builds the graphics once and takes about 7 minutes. A bar shows how far it is.\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the scripts are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (00.34), and send ux0:data/smt4/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Shin Megami Tensei IV decompilation, Masakado and Dagda for the one-screen interface, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "00.34",
-    "vd": "2026-12-26",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Shin Megami Tensei IV (USA) and its v1.2.0 update, both as decrypted dumps.\n- Four files made from them with the included script (needs Python 3.8+ on a PC): romfs.bin, romfs_update.bin, icon.bin and ngword.bin. Put them in ux0:data/smt4.\n- Optional: the movies folder (needs ffmpeg on the PC) and the textures folder (HD pack), in ux0:data/smt4 too.\n- Free space on ux0: about 2 GB, and about 1 GB more with the HD textures.\n- No game files are included in the VPK.",
-    "sz": 6143099,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.34/smt4_iv_00.34.vpk",
-        "sz": 6143099,
-        "rec": true
-      },
-      {
-        "t": "Data Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/megatenfourzip/smt4.zip",
-        "sz": 1503238554,
-        "xp": "ux0:data/",
-        "ips": [
-          "smt4"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Releases and setup",
-        "u": "https://github.com/zilla416/SMT4-port-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/smt4_vita_port/smt4_icon.png",
-    "ss": [
-      "https://archive.org/download/smt4_vita_port/smt4_kagome_tower.png"
-    ],
-    "rp": "https://github.com/zilla416/SMT4-port-releases/releases"
   },
   {
     "id": "silent-hill-3",
@@ -11211,46 +11565,6 @@
     ]
   },
   {
-    "id": "minerdigdeep-vita",
-    "tid": "MINE00001",
-    "n": "Miner Dig Deep",
-    "d": "Unofficial PS Vita port of Miner Dig Deep (XBLIG). Bring your own game file.",
-    "ld": "Unofficial, fan-made port of *Miner Dig Deep* (an Xbox Live Indie Game) to the PS Vita. It is hand-rewritten C++ on vitaGL, not an emulator and not the original code. **No game data is included**: you supply your own copy of the game, and the app converts it on the Vita on first boot. This project is not affiliated with or endorsed by the game's original developers.",
-    "aids": [
-      "vitaslop"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Install MinerDigDeepVita.vpk with VitaShell on a HENkaku/taiHEN Vita (firmware 3.65 tested), copy your game file as above,\n- not an emulator and not the original code. No game data is included: you supply your own copy of the game, and the app\n- PS Vita with HENkaku and taiHEN (firmware 3.65 is the only one tested) and free space on ux0: for the converted data\n- Put the game file(s) in ux0:data/MinerDigDeepVita/ as above.",
-    "st": "Archive",
-    "v": "00.04",
-    "vd": "2026-12-11",
-    "sz": 2684113,
-    "ic": "https://archive.org/download/psvitaalive-minerdigdeep-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-minerdigdeep-vita/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1475947844",
-    "su": "https://github.com/vitaslop/MinerDigDeep-Vita",
-    "rp": "https://github.com/vitaslop/MinerDigDeep-Vita/releases/tag/v00.02",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitaslop/MinerDigDeep-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-minerdigdeep-vita/minerdigdeep-vita%20v00.04.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "oz",
     "tid": "OZ0000001",
     "n": "Castle of Illusion",
@@ -12046,92 +12360,6 @@
     ]
   },
   {
-    "id": "dqv-vita",
-    "tid": "DQVN00001",
-    "n": "Dragon Quest V",
-    "d": "Dragon Quest V (Android) native Unity-free port for PS Vita",
-    "ld": "A native PS Vita port of the Android version of *Dragon Quest V: Hand of the Heavenly Bride* (Square Enix, v1.0.3).",
-    "aids": [
-      "frangarcj"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Install dqvn.vpk, kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (skip FdFix if you already use rePatch).\n- Convert your own Google Play v1.0.3 APK and OBB main.105 with the web converter (https://frangarcj.github.io/dqv_vita/) or tools/make_data.py, then copy the result to ux0:data/dqv/. See the README (https://github.com/frangarcj/dqv_vita#setup-end-users) for the full steps.\n- No Unity runtime is involved and no game data is included: you convert your own copy of the game once, on a PC.\n- A hacked PS Vita with taiHEN (https://github.com/yifanlu/taiHEN). Install kubridge: copy kubridge.skprx (releases (https://github.com/bythos14/kubridge/releases/)) to ux0:tai/ and add it under KERNEL in ux0:tai/config.txt:\n- Install FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (not needed if you use rePatch) so the game files stay open across a console suspend; the port also reopens them itself when a read fails.\n- Copy the contents of dqv_data/ (or of the folder you chose in the web page; or the dqv folder of dqv.zip) to ux0:data/dqv/ on the Vita (FTP via VitaShell, or USB). Total size ~400 MB.",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-12-09",
-    "sz": 1621263,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/d78ead768a119bdd2358aef0c056176de458dfa9c9e7d0f39a266c0f6bb2fade.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/8c6060c915d0bf833d9c21695e85e6465cec09e17a2c620cc304367d11fdf83e.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/713c68a65b7e19e7c7516b8735d27da93a0bbc5badcc7fbbd2c55861571a1723.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/c08b1d01cdca76d95b25331158f353c95b429922ce9fbb6999cf9e61355ec01d.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/dqv-vita/48d5eb2262f849d0a36391ad4ef753fb0b0b17638e2cf574d9a67c79309b049c.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1436275648",
-    "su": "https://github.com/frangarcj/dqv_vita",
-    "rp": "https://github.com/frangarcj/dqv_vita/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/frangarcj/dqv_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/frangarcj/dqv_vita/releases/download/v1.0.0/dqvn.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "dqvi-vita",
-    "tid": "DQVIN0001",
-    "n": "Dragon Quest VI",
-    "d": "Dragon Quest VI (Android) native Unity-free port for PS Vita",
-    "ld": "A native PS Vita port of the Android version of *Dragon Quest VI: Realms of Revelation* (Square Enix, v1.0.4).",
-    "aids": [
-      "frangarcj"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- Install dqvin.vpk, kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (skip FdFix if you already use rePatch).\n- Convert your own Google Play v1.0.4 APK and OBB main.112 with the web converter (https://frangarcj.github.io/dqvi_vita/) or tools/make_data.py, then copy the result to ux0:data/dqvi/. See the README (https://github.com/frangarcj/dqvi_vita#readme) for the full steps.\n- No Unity runtime is involved and no game data is included: you convert your own copy of the game once, on a PC.\n- A hacked PS Vita with taiHEN (https://github.com/yifanlu/taiHEN). Install kubridge: copy kubridge.skprx (releases (https://github.com/bythos14/kubridge/releases/)) to ux0:tai/ and add it under KERNEL in ux0:tai/config.txt:\n- Install FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) (not needed if you use rePatch) so the game files stay open across a console suspend; the port also reopens them itself when a read fails.\n- Copy the contents of dqvi_data/ (or of the folder you chose in the web page; or the dqvi folder of dqvi.zip) to ux0:data/dqvi/ on the Vita (FTP via VitaShell, or USB). Total size ~430 MB.",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-12-09",
-    "sz": 1673887,
-    "ic": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_02.jpg",
-      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/shot_04.jpg"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1441049860",
-    "su": "https://github.com/frangarcj/dqvi_vita",
-    "rp": "https://github.com/frangarcj/dqvi_vita/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/frangarcj/dqvi_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/dqvi-vita%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "mixtape",
     "tid": "HUMM00001",
     "n": "Mixtape",
@@ -12532,56 +12760,6 @@
         "u": "https://archive.org/download/psvitaalive-kagetsu-tohya-vita-kaget0001/kagetsu-tohya-vita%20v1.02.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "silent-hill-2",
-    "tid": "SHIL00002",
-    "n": "Silent Hill 2",
-    "d": "A native PS Vita port of the PC Director's Cut, with menus that follow the original.",
-    "ld": "A native PS Vita port of the PC Director's Cut, with menus that follow the original.",
-    "aids": [
-      "angelogalav"
-    ],
-    "cid": "ports",
-    "sids": [
-      "horror",
-      "action",
-      "strategy",
-      "source-port"
-    ],
-    "v": "0.4.1",
-    "vd": "2026-12-08",
-    "req": "- libshacccg.suprx\n- the PC release of Silent Hill 2: Director's Cut, with the Enhanced Edition installed: it is required, and the executable has to be the Director's Cut, whose tables the converters read",
-    "sz": 1333979,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/sh2-vita/silent-hill-2%20v0.4.1.vpk",
-        "sz": 1333979,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/sh2-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 2684354560,
-        "xp": "ux0:data/",
-        "ips": [
-          "sh2-vita"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/AngeloGalav/sh2-vita"
-      }
-    ],
-    "ic": "https://archive.org/download/sh2-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/sh2-vita/icon0.png"
     ]
   },
   {
@@ -16340,47 +16518,6 @@
     ]
   },
   {
-    "id": "dqiv-vita",
-    "tid": "DQIVN0001",
-    "n": "Dragon Quest IV",
-    "d": "Dragon Quest IV (Android) native Unity-free port for PS Vita",
-    "ld": "A port of *Dragon Quest IV: Chapters of the Chosen (Android)* for the **PlayStation Vita**, based on the original ARMv7 game. Like FF3 Vita and FF6 Vita, it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.",
-    "aids": [
-      "frangarcj"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "req": "- A port of Dragon Quest IV: Chapters of the Chosen (Android) for the PlayStation Vita, based on the original ARMv7 game. Like FF3 Vita (https://github.com/frangarcj/ff3_vita) and FF6 Vita (https://github.com/frangarcj/ff6_vita), it loads the Android game files instead of including them in the download. Everything the Unity engine did is reimplemented natively. You'll need your own copy of the game.\n- Install kubridge (https://github.com/bythos14/kubridge/releases/) and FdFix (https://github.com/TheOfficialFloW/FdFix/releases/) in your Vita's active taiHEN plugins folder. Add them under KERNEL in config.txt, adjusting the paths if necessary:\n- Note: If you already use rePatch, don't install FdFix.\n- Copy the contents of the converted folder to ux0:data/dqiv/ on your Vita. It's about 380 MB in total.",
-    "st": "Archive",
-    "v": "1.0.0",
-    "vd": "2026-11-29",
-    "sz": 1554246,
-    "ic": "https://archive.org/download/psvitaalive-dqiv-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-dqiv-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-dqiv-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1441049745",
-    "su": "https://github.com/frangarcj/dqiv_vita",
-    "rp": "https://github.com/frangarcj/dqiv_vita/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/frangarcj/dqiv_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dqiv-vita/dqiv-vita%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "fluxvita",
     "tid": "FLUX00001",
     "n": "FluxVita",
@@ -16767,47 +16904,6 @@
     ],
     "ss": [
       "https://archive.org/download/psvitaalive-vita-auto/media_716d49073a95ffb4ab446cfb2e98e18b4dce28fc60d0bba153e8ca965ecb24ce.png"
-    ]
-  },
-  {
-    "id": "vita-flash-emulator",
-    "tid": "RUFFLEVIT",
-    "n": "RuffleVita",
-    "d": "A Flash player for PS Vita, built on Ruffle. One VPK: launch it, pick a game from your library, play — with touch, button mapping and a pause menu.",
-    "ld": "A native Flash player for the PS Vita built on Ruffle — one VPK with a game library, an Explore tab to find and download games over Wi-Fi, touch controls, per-game button mapping and a pause menu.",
-    "aids": [
-      "ibrahim-dogan"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "game-runtimes"
-    ],
-    "req": "- Put your .swf files in ux0:data/FlashGames/ (subfolders work), or find some in Explore (R in the library).\n- Requires a Vita with HENkaku / Ensō; Explore also needs Wi-Fi. Saves, settings and log.txt live in ux0:data/rufflevita/. Please attach log.txt to bug reports.\n- You need a PS Vita (or PS TV) running HENkaku / Ensō and VitaShell (https://github.com/TheOfficialFloW/VitaShell).\n- Create the folder ux0:data/FlashGames/ and put your .swf files in it.\n- Press R in the library to open Explore: about 6,500 Flash games from the Internet Archive (https://archive.org/details/softwarelibrary_flash_games)'s Flash games collection. It needs Wi-Fi.\n- ✕ downloads the game into ux0:data/FlashGames/, where it shows up in the library. ✕ again cancels the download, and on a game you already have it starts playing.",
-    "st": "Archive",
-    "v": "1.4.0",
-    "vd": "2026-11-29",
-    "sz": 9722231,
-    "ic": "https://archive.org/download/psvitaalive-vita-flash-emulator/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_01.png",
-      "https://archive.org/download/psvitaalive-vita-flash-emulator/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1393744955",
-    "su": "https://github.com/ibrahim-dogan/vita-flash-emulator",
-    "rp": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/tag/v1.4.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/ibrahim-dogan/vita-flash-emulator"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vita-flash-emulator/vita-flash-emulator%20v1.4.0.vpk",
-        "rec": true
-      }
     ]
   },
   {
@@ -18452,47 +18548,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-anirread-vita/anirread-vita%20v0.1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "dinosaurplanetrecomp-vita",
-    "tid": "DPRC00001",
-    "n": "Dinosaur Planet",
-    "d": "Unofficial PS Vita port of Dinosaur Planet: Recompiled, made with AI assistance; not affiliated with the upstream project",
-    "ld": "An unofficial PS Vita port of Dinosaur Planet: Recompiled, the static recompilation of Rare's unreleased Dinosaur Planet (the December 2000 Nintendo 64 prototype). It runs the game natively on the Vita at 960x544, with 60 fps output, PS Vita button prompts and controls made for the Vita.",
-    "aids": [
-      "vitaslop"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- included: you need your own ROM.\n- Install: install the VPK with VitaShell (unsafe homebrew on), have ur0:data/libshacccg.suprx (run ShaRKF00D once),\n- copy your ROM (the December 2000 prototype, unmodified) to ux0:data/DinosaurPlanetRecomp/baserom.z64, and start the\n- No game data is included. You need your own copy of the game's ROM.\n- A PS Vita that runs homebrew (HENkaku, h-encore or Enso), with VitaShell or another way to install VPKs. (PS TV and\n- Unsafe homebrew allowed: Settings > HENkaku Settings > Enable Unsafe Homebrew. The game loads the system's\n- extracts its own. Install and run ShaRKF00D once and it puts the file at ur0:data/libshacccg.suprx.\n- (ur0:data/external/libshacccg.suprx works too.) Many homebrew ports need it, so you may have it already.\n- Free space on ux0:: about 65 MB besides your ROM (the game keeps its own 64 MB copy of it; settings, saves and\n- Copy your ROM to ux0:data/DinosaurPlanetRecomp/baserom.z64. The name must be exactly baserom.z64, whatever\n- byte order the dump is in. If the ROM came zipped, extract it first. (The folder is made the first time the game\n- Couldn't store the ROM: the game couldn't write its copy of the ROM, or couldn't read it back intact (usually",
-    "st": "Archive",
-    "v": "0.8.0",
-    "vd": "2026-11-21",
-    "sz": 9648512,
-    "ic": "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/shot_02.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1467040855",
-    "su": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita",
-    "rp": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita/releases/tag/v0.8.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/vitaslop/DinosaurPlanetRecomp-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-dinosaurplanetrecomp-vita/dinosaurplanetrecomp-vita%20v0.8.0.vpk",
         "rec": true
       }
     ]
@@ -34977,61 +35032,6 @@
     "su": "https://github.com/theheroGAC/Digital-Clock-Vita",
     "rp": "https://github.com/theheroGAC/Digital-Clock-Vita/releases/tag/1.00",
     "ua": "2026-08-13T15:34:48.719516+00:00"
-  },
-  {
-    "id": "minecraft-story-mode",
-    "tid": "MCSM00001",
-    "n": "Minecraft: Story Mode",
-    "d": "Minecraft: Story Mode Season 1 port.",
-    "ld": "Port of Minecraft: Story Mode Season 1 for PSVITA, based on the Android release. The game data has to be supplied by the user and converted with the MCSM Vita Data Builder available on the release page.\n\n- PsVitaAlive -",
-    "aids": [
-      "lezergan"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure"
-    ],
-    "v": "v.1.11",
-    "vd": "2026-08-12",
-    "req": "Game Data Files: Android",
-    "sz": 3441189,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-minecraft-story-mode/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_01.png",
-      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_02.png",
-      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_03.png",
-      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_04.png",
-      "https://archive.org/download/psvitaalive-minecraft-story-mode/shot_05.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-minecraft-story-mode/minecraft-story-mode.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/LeZergan/mcsm-vita/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/LeZergan/mcsm-vita/releases/tag/v1.10"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/LeZergan/mcsm-vita"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "1450",
-    "su": "https://github.com/LeZergan/mcsm-vita",
-    "rp": "https://github.com/LeZergan/mcsm-vita/releases",
-    "ua": "2026-08-13T15:34:48.324263+00:00"
   },
   {
     "id": "supertux-classic",
