@@ -1,5 +1,229 @@
 [
   {
+    "id": "modernflow",
+    "tid": "MODFLWC01",
+    "n": "ModernFlow",
+    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
+    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, Hidden Games category with 4-digit PIN lock, direct Vita/emulator/Adrenaline launching, Visual Artwork Picker (Libretro, local RetroArch thumbnails, RetroFlow, HexFlow, LaunchBox, and SteamGridDB with QR phone key setup), Easy RetroFlow Migration, Crop & Adjust, and built-in plugin management.",
+    "aids": [
+      "eurycake"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "v": "0.6.7",
+    "vd": "2026-12-30",
+    "req": "Not specified",
+    "sz": 14787268,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
+      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.7/modernflow_v0.6.7.vpk",
+        "rec": true
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.6"
+      },
+      {
+        "t": "Repository",
+        "n": "Repository",
+        "u": "https://github.com/Eurycake/Modernflow"
+      }
+    ],
+    "rp": "https://github.com/Eurycake/Modernflow/releases",
+    "ua": "2026-12-29T02:19:31+00:00"
+  },
+  {
+    "id": "project-zero",
+    "tid": "PZEROEU01",
+    "n": "Project Zero (Fatal Frame)",
+    "d": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this native 960 × 544 PS Vita port of the European PS2 game.",
+    "ld": "Miku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\n\nThis native PS Vita port runs at 960 × 544 via a custom SCE GXM renderer (71 precompiled shaders) with full MikuPan v1.0.0+ parity, locked 30 FPS across all Story chapters and Battle Mode stages, runtime 3D resolution scaling, GPU-accelerated FMVs, optional gyro aiming, an experimental 60 FPS mode, and an in-game auto-updater.\n\nChoose English, French, German, Italian or Spanish at startup. With the full EU + JP data pack, you can also enable Japanese voices, Japanese cutscenes, and original PS2 Japanese game text while keeping menus or subtitles in your chosen language.\n\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
+    "aids": [
+      "anezium"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "source-port",
+      "horror",
+      "survival"
+    ],
+    "v": "2.2.0",
+    "vd": "2026-12-30",
+    "dr": 1,
+    "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP + JP Text servers (ATM.rip or Linx — both include JapaneseText.bin for optional Japanese game text). Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract psv-project-zero-data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game; for Japanese text, enable Japanese Text in Settings > Game > Interface. Existing compatible EU installations can update the VPK alone (or use the built-in updater from v1.1.0+). Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
+    "sz": 11609738,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.2.0/Project-Zero-EU-25th.vpk",
+        "sz": 11609738,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "EU + JP + JP Text (ATM.rip)",
+        "u": "https://atm.rip/99495dd3ad09d583c449619eb9c9306e.zip",
+        "sz": 4554159503,
+        "xp": "ux0:data/MikuPan/",
+        "ips": [
+          "MikuPan"
+        ]
+      },
+      {
+        "t": "Game Files",
+        "n": "EU + JP + JP Text (Linx)",
+        "u": "https://linx.sny.sh/selif/psv-project-zero-data.zip",
+        "sz": 4554159503,
+        "xp": "ux0:data/MikuPan/",
+        "ips": [
+          "MikuPan"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Anezium/MikuPan-PSVita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/blob/v2.0.0/README.md#installation--updating"
+      },
+      {
+        "t": "Other",
+        "n": "VitaDataKit for PC and Mac",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.0.0/VitaDataKit-EU-v2.0.0.zip"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/Anezium/MikuPan-PSVita/issues"
+      }
+    ],
+    "ic": "https://archive.org/download/psvitaalive-project-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-project-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_03.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_04.png",
+      "https://archive.org/download/psvitaalive-project-zero/shot_05.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Anezium/MikuPan-PSVita",
+    "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v2.0.0",
+    "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
+  },
+  {
+    "id": "ridge-racer-slipstream",
+    "tid": "RRSS00001",
+    "n": "Ridge Racer Slipstream",
+    "d": "PS Vita port of the Android game Ridge Racer Slipstream (based on soloader-boilerplate)",
+    "ld": "The port works by loading the official Android ARMv7 executables in memory, resolving its imports with native functions and patching it in order to properly run. By doing so, it's basically as if we emulate a minimalist Android environment in which we run natively the executable as is.",
+    "aids": [
+      "gmejia11"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "simulation",
+      "strategy",
+      "game-engine"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-30",
+    "req": "- ux0:tai/kubridge.skprx\n- libshacccg.suprx",
+    "sz": 2318834,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/gmejia11/ridgeracer_slipstream_vita/releases/download/v.1.1/ridgeracer_slipstream.vpk",
+        "sz": 2318834,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/ridge-racer-slipstream-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 801112064,
+        "xp": "ux0:data/",
+        "ips": [
+          "ridgeracer"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Github",
+        "u": "https://github.com/gmejia11/ridgeracer_slipstream_vita"
+      }
+    ],
+    "ic": "https://archive.org/download/ridge-racer-slipstream-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/ridge-racer-slipstream-vita/shot0.jpg",
+      "https://archive.org/download/ridge-racer-slipstream-vita/shot1.jpg",
+      "https://archive.org/download/ridge-racer-slipstream-vita/shot2.jpg",
+      "https://archive.org/download/ridge-racer-slipstream-vita/shot3.jpg"
+    ]
+  },
+  {
+    "id": "vitatube",
+    "tid": "VTTB00001",
+    "n": "VitaTube",
+    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
+    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
+    "aids": [
+      "digp1"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "2.5.1",
+    "vd": "2026-12-30",
+    "sz": 8156653,
+    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1454638217",
+    "su": "https://github.com/DIGP1/VitaTube",
+    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/DIGP1/VitaTube"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/DIGP1/VitaTube/releases/download/v2.5.1/VitaTube.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "summer-life-in-the-countryside",
     "tid": "SUMM3RLCS",
     "n": "Summer: Life in the Countryside",
@@ -39,53 +263,6 @@
     "cl": "Update 0.9.5 (Latest - Stable)\n- 4 NEW Languages! (Spanish, Portuguese [BR], Italian and German)\n- Fixed all crashes and game closing by itself on boot.",
     "ua": "2026-12-29T11:06",
     "dl": 751.5
-  },
-  {
-    "id": "modernflow",
-    "tid": "MODFLWC01",
-    "n": "ModernFlow",
-    "d": "Native C PS Vita game launcher with PSish, DECKish, Flixish, Cartridge, Xish, and NSWish views.",
-    "ld": "ModernFlow is a native C game launcher for PlayStation Vita with six customizable view styles (PSish, DECKish, Flixish, Cartridge, Xish, and NSWish), custom-made 3D cartridges and discs, Hidden Games category with 4-digit PIN lock, direct Vita/emulator/Adrenaline launching, Visual Artwork Picker (Libretro, local RetroArch thumbnails, RetroFlow, HexFlow, LaunchBox, and SteamGridDB with QR phone key setup), Easy RetroFlow Migration, Crop & Adjust, and built-in plugin management.",
-    "aids": [
-      "eurycake"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "v": "0.6.6",
-    "vd": "2026-12-29",
-    "req": "Not specified",
-    "sz": 14762966,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-modernflow/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-modernflow/media_ba2084faf150e6806ef04cda60ffcacdf1892a2c5255cd8476cbd8f3e154ecf7.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_03.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_01.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/media_304e5dec8958cbd6f132c7d0fcbf8891bc6139c1a45e6afaf622dc53c0f824f3.jpg",
-      "https://archive.org/download/psvitaalive-modernflow/shot_04.jpg"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.6.vpk",
-        "rec": true
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Eurycake/Modernflow/releases/tag/v0.6.6"
-      },
-      {
-        "t": "Repository",
-        "n": "Repository",
-        "u": "https://github.com/Eurycake/Modernflow"
-      }
-    ],
-    "rp": "https://github.com/Eurycake/Modernflow/releases",
-    "ua": "2026-12-29T02:19:31+00:00"
   },
   {
     "id": "amiganexus",
@@ -4493,46 +4670,6 @@
     ]
   },
   {
-    "id": "vitatube",
-    "tid": "VTTB00001",
-    "n": "VitaTube",
-    "d": "Unofficial YouTube homebrew client for PS Vita written in C, featuring video & live stream playback via libmpv/FFmpeg, search, and touch controls.",
-    "ld": "Un cliente homebrew de YouTube para PlayStation Vita escrito en C. Permite explorar tendencias, realizar búsquedas con sugerencias en vivo y reproducir tanto videos bajo demanda como transmisiones en directo directamente en la consola mediante `libmpv` y `FFmpeg` acelerados por GXM sobre `vita2d`.",
-    "aids": [
-      "digp1"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "2.5.0",
-    "vd": "2026-12-25",
-    "sz": 7761458,
-    "ic": "https://archive.org/download/psvitaalive-vitatube/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-vitatube/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1454638217",
-    "su": "https://github.com/DIGP1/VitaTube",
-    "rp": "https://github.com/DIGP1/VitaTube/releases/tag/v1.0.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/DIGP1/VitaTube"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-vitatube/vitatube%20v2.5.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "z-vita",
     "tid": "ZVIT00002",
     "n": "Z-Vita Setup",
@@ -5560,90 +5697,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "project-zero",
-    "tid": "PZEROEU01",
-    "n": "Project Zero (Fatal Frame)",
-    "d": "Explore Himuro Mansion and use the Camera Obscura to fight ghosts in this native 960 × 544 PS Vita port of the European PS2 game.",
-    "ld": "Miku Hinasaki enters Himuro Mansion to find her missing brother. Your only defense is the Camera Obscura. Let a spirit get close, line up the shot and release the shutter.\n\nThis native PS Vita port runs at 960 × 544 via a custom SCE GXM renderer (71 precompiled shaders) with full MikuPan v1.0.0+ parity, locked 30 FPS across all Story chapters and Battle Mode stages, runtime 3D resolution scaling, GPU-accelerated FMVs, optional gyro aiming, an experimental 60 FPS mode, and an in-game auto-updater.\n\nChoose English, French, German, Italian or Spanish at startup. With the full EU + JP data pack, you can also enable Japanese voices, Japanese cutscenes, and original PS2 Japanese game text while keeping menus or subtitles in your chosen language.\n\nUnofficial PS Vita port by Anezium, based on MikuPan and Himuro by Mikompilation.",
-    "aids": [
-      "anezium"
-    ],
-    "cid": "ports",
-    "sids": [
-      "adventure",
-      "source-port",
-      "horror",
-      "survival"
-    ],
-    "v": "2.1.0",
-    "vd": "2026-12-23",
-    "dr": 1,
-    "req": "Requires Project Zero (Europe, SLES-50821) and Zero (Japan, SLPS-25074) for the Japanese pack. Install the VPK and choose ONE of the two identical EU + JP + JP Text servers (ATM.rip or Linx — both include JapaneseText.bin for optional Japanese game text). Allow 11 GB free if downloading and extracting on the Vita. For manual installation, extract psv-project-zero-data.zip directly into ux0:data/MikuPan/ and check for IMG_HD.BIN there. For Japanese audio, go to Settings > Special > Japanese Disc > Search and restart the game; for Japanese text, enable Japanese Text in Settings > Game > Interface. Existing compatible EU installations can update the VPK alone (or use the built-in updater from v1.1.0+). Back up ux0:data/MikuPan/ before removing game data, including saves and albums.",
-    "sz": 11596322,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v2.1.0.vpk",
-        "sz": 11596322,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "EU + JP + JP Text (ATM.rip)",
-        "u": "https://atm.rip/99495dd3ad09d583c449619eb9c9306e.zip",
-        "sz": 4554159503,
-        "xp": "ux0:data/MikuPan/",
-        "ips": [
-          "MikuPan"
-        ]
-      },
-      {
-        "t": "Game Files",
-        "n": "EU + JP + JP Text (Linx)",
-        "u": "https://linx.sny.sh/selif/psv-project-zero-data.zip",
-        "sz": 4554159503,
-        "xp": "ux0:data/MikuPan/",
-        "ips": [
-          "MikuPan"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Anezium/MikuPan-PSVita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation guide",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/blob/v2.0.0/README.md#installation--updating"
-      },
-      {
-        "t": "Other",
-        "n": "VitaDataKit for PC and Mac",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.0.0/VitaDataKit-EU-v2.0.0.zip"
-      },
-      {
-        "t": "Issues",
-        "n": "Report a bug",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/issues"
-      }
-    ],
-    "ic": "https://archive.org/download/psvitaalive-project-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-project-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_03.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_04.png",
-      "https://archive.org/download/psvitaalive-project-zero/shot_05.png"
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/Anezium/MikuPan-PSVita",
-    "rp": "https://github.com/Anezium/MikuPan-PSVita/releases/tag/v2.0.0",
-    "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
   },
   {
     "id": "soccer-physics",
@@ -19908,59 +19961,6 @@
     "ss": [
       "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/shot0.png",
       "https://archive.org/download/monster-hunter-4-ultimate-ps-vita/shot1.png"
-    ]
-  },
-  {
-    "id": "ridge-racer-slipstream",
-    "tid": "RRSS00001",
-    "n": "Ridge Racer Slipstream",
-    "d": "PS Vita port of the Android game Ridge Racer Slipstream (based on soloader-boilerplate)",
-    "ld": "The port works by loading the official Android ARMv7 executables in memory, resolving its imports with native functions and patching it in order to properly run. By doing so, it's basically as if we emulate a minimalist Android environment in which we run natively the executable as is.",
-    "aids": [
-      "gmejia11"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing",
-      "simulation",
-      "strategy",
-      "game-engine"
-    ],
-    "v": "1.0",
-    "vd": "2026-11-18",
-    "req": "- ux0:tai/kubridge.skprx\n- libshacccg.suprx",
-    "sz": 2306867,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/ridge-racer-slipstream-vita/ridgeracer_slipstream%20v1.0.vpk",
-        "sz": 2306867,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/ridge-racer-slipstream-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 801112064,
-        "xp": "ux0:data/",
-        "ips": [
-          "ridgeracer"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/gmejia11/ridgeracer_slipstream_vita"
-      }
-    ],
-    "ic": "https://archive.org/download/ridge-racer-slipstream-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/ridge-racer-slipstream-vita/shot0.jpg",
-      "https://archive.org/download/ridge-racer-slipstream-vita/shot1.jpg",
-      "https://archive.org/download/ridge-racer-slipstream-vita/shot2.jpg",
-      "https://archive.org/download/ridge-racer-slipstream-vita/shot3.jpg"
     ]
   },
   {
