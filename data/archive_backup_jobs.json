@@ -122,20 +122,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T19:45:26+00:00"
-    },
-    "spotivita": {
-      "version": "0.2.0",
-      "source_url": "https://github.com/klNuno/spotivita/releases/download/v0.2.0/spotivita.vpk",
-      "archive_identifier": "psvitaalive-spotivita-spotivita",
-      "filename": "spotivita v0.2.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-30T23:46:27+00:00",
-      "size_bytes": 3205045,
-      "title_id": "SPOTIVITA",
-      "sha256": "a6b366597ebe64e514f0026db2a6b8b255deaec5e7da364730cf7668b1e8b9e8",
-      "md5": "87800034856e7395c70ff92e70b27c2f",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
