@@ -4312,7 +4312,7 @@
       "version": "v.1.3"
     },
     "SUMM3RLCS": {
-      "version": "0.9.0"
+      "version": "0.9.5"
     },
     "SUMRECOMP": {
       "version": "1.0"
@@ -5006,6 +5006,9 @@
     },
     "VSTR00001": {
       "version": "1.3"
+    },
+    "VSTZ00001": {
+      "version": "1.17"
     },
     "VSUB00001": {
       "version": "00.40"
