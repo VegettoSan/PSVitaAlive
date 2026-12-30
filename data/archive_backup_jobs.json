@@ -494,20 +494,20 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-30T04:05:26+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "vitatube",
       "version": "2.5.1",
       "source_url": "https://github.com/DIGP1/VitaTube/releases/download/v2.5.1/VitaTube.vpk",
       "queued_at": "2026-12-30T06:23:51+00:00",
       "last_deferred_at": "2026-12-30T06:23:51+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-30T06:29:55+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
