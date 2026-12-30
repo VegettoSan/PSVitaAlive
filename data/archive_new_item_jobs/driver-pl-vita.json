@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/6c3540fac25bf42a02265c0eaf7f899eb80e289f833d99fde70f9a84ab53c58e.jpg": "shot_05.jpg"
   },
   "attempted": [
-    "driver-pl-vita v0.9.1.vpk"
+    "driver-pl-vita v0.9.1.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-30T11:56:43+00:00",
