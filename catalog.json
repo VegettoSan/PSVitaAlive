@@ -3001,10 +3001,10 @@
     "v": "1.0",
     "vd": "2026-12-26",
     "sz": 27276181,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/b0c514a2c9a0213b7c48a7117d4fb59893e64bfe273c7e9150dfd2a37f684090.png",
+    "ic": "https://archive.org/download/psvitaalive-daioujou-vita-ddpd00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/871717fe841168481dcc845ff55007e1f4657d981fcb29331726365dfb5f13c7.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/daioujou-vita/2932f54d2619961969119ea7e4368dc998a9275f413ffb1a088c6d41ae366874.png"
+      "https://archive.org/download/psvitaalive-daioujou-vita-ddpd00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-daioujou-vita-ddpd00001/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1512105867",
@@ -3019,7 +3019,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nahucirujano/daioujou-vita/releases/download/v1.0/DoDonPachiBlissfulDeath_1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-daioujou-vita-ddpd00001/daioujou-vita%20v1.0.vpk",
         "rec": true
       }
     ]
