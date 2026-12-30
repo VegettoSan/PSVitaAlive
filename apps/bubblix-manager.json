@@ -13,9 +13,9 @@
   ],
   "req": "- Note: vitashark is statically linked into eboot.bin — no external libshark or kubridge plugin is required.",
   "st": "Archive",
-  "v": "1.02",
-  "vd": "2026-12-25",
-  "sz": 3887367,
+  "v": "1.03",
+  "vd": "2026-12-30",
+  "sz": 3900800,
   "ic": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/bubblix-manager%20v1.02.vpk",
+      "u": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.03/BubblixManager.vpk",
       "rec": true
     }
   ]

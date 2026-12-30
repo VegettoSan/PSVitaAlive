@@ -15,17 +15,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.0.0",
-  "vd": "2026-11-14",
+  "v": "1.1",
+  "vd": "2026-12-30",
   "req": "- libshacccg.suprx\n- kubridge is not needed\n- The game's data, from your .ipa",
-  "sz": 2831155,
+  "sz": 2863871,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/ultimate-mortal-kombat-3-ps-vita-port/UMK3-Vita%20v1.0.0.vpk",
-      "sz": 2831155,
+      "u": "https://github.com/gmejia11/UMK3-Vita/releases/download/v1.1/UMK3-Vita.vpk",
+      "sz": 2863871,
       "rec": true
     },
     {
