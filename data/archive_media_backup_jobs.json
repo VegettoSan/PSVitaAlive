@@ -61,18 +61,6 @@
       },
       "created_at": "2026-12-28T22:50:06+00:00"
     },
-    "cf544b8a7c8c8ba2ef3dfb241f22cb8bf4ca7675ceaf8f6b551d0ec0aadea937": {
-      "app_id": "coverflow-vita",
-      "identifier": "psvitaalive-coverflow-vita-cfvita001",
-      "filename": "media_3baf5015ed035a3d483e88f6c537ca992c69926916d99f98c81781daa712c255.png",
-      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
-      "info": {
-        "size": 326566,
-        "md5": "6a657237b4935205b422c8a933914932",
-        "sha256": "3baf5015ed035a3d483e88f6c537ca992c69926916d99f98c81781daa712c255"
-      },
-      "created_at": "2026-12-30T03:58:12+00:00"
-    },
     "a80c5a9473179fcd12197b487e6b76ed091c146e7ef6f81e954b116dd5d13e41": {
       "app_id": "coverflow-vita",
       "identifier": "psvitaalive-coverflow-vita-cfvita001",
@@ -538,6 +526,14 @@
       "source_url": "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/3-categoria.png",
       "sha256": "11772eed89ed775f3db575ac6e916ac17ca342fda83fd14f37999752036fca41",
       "completed_at": "2026-12-30T06:33:06+00:00"
+    },
+    "cf544b8a7c8c8ba2ef3dfb241f22cb8bf4ca7675ceaf8f6b551d0ec0aadea937": {
+      "app_id": "coverflow-vita",
+      "identifier": "psvitaalive-coverflow-vita-cfvita001",
+      "filename": "media_3baf5015ed035a3d483e88f6c537ca992c69926916d99f98c81781daa712c255.png",
+      "source_url": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
+      "sha256": "3baf5015ed035a3d483e88f6c537ca992c69926916d99f98c81781daa712c255",
+      "completed_at": "2026-12-30T17:08:03+00:00"
     }
   }
 }
