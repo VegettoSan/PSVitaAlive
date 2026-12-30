@@ -3057,9 +3057,9 @@
     "v": "1.1.1",
     "vd": "2026-12-27",
     "sz": 2082581,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/7f2a6520119be9ccb3d2d0d7d3ed1ca606fbfd0e9cafdc7bc6db1d35955e30f4.png",
+    "ic": "https://archive.org/download/psvitaalive-reigns-vita-rgns00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reigns-vita/01e24788dfc3f8e8810025d50257deee820e03ee797a490159ca403e75bad28f.png"
+      "https://archive.org/download/psvitaalive-reigns-vita-rgns00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1512252463",
@@ -3074,7 +3074,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/codingt0m/reigns-vita/releases/download/v1.1.1/Reigns-Vita-v1.1.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-reigns-vita-rgns00001/reigns-vita%20v1.1.1.vpk",
         "rec": true
       }
     ]
