@@ -1,0 +1,51 @@
+{
+  "id": "pro-evolution-soccer-5",
+  "tid": "PESV00005",
+  "n": "Pro Evolution Soccer 5",
+  "d": "Unofficial PS Vita port of the 2005 PC game, in 16:9 at about 60 fps. No game files or VPK included: build the VPK yourself from your own copy.",
+  "ld": "Unofficial PS Vita port of the PC version of Pro Evolution Soccer 5 (2005). It is a static recompilation, not an emulator: the program from your own copy of the game is translated into code that runs directly on the Vita.\n\n- There is no VPK to download. You build it on a Windows PC from your own PES5.exe, with a single command. The listed size is about the size of the VPK you build; the game data needs about 1.5 GB more.\n- Full 16:9 screen at 960x544. Matches show more of the pitch on both sides, with nothing stretched.\n- Matches run at about 60 fps most of the time, at the game's normal speed. Short pauses, usually under a second, remain in some scenes.\n- Music, commentary and sound effects, in the five languages of the PC release (each one needs its own data files).\n- Buttons, sticks, touch screen and rear touch pad. The buttons can be changed in the game's own key settings.\n- The opening film is skipped, and online play is not supported.\n\nThe first launch compiles shaders, with pauses of a few seconds.\n\nThe same project can also build Pro Evolution Soccer 3 and 4 (PC). Both are experimental, need more manual steps, and their guides are in French.\n\nThis is a free fan project. It is not affiliated with or endorsed by Konami or Sony.",
+  "aids": [
+    "saamz09"
+  ],
+  "cid": "ports",
+  "sids": [
+    "sports"
+  ],
+  "v": "1.2",
+  "vd": "2026-12-26",
+  "req": "- Your own copy of Pro Evolution Soccer 5 for PC, version 1.0.0.1, with an unmodified PES5.exe\n- A 64-bit Windows PC to build the VPK, with Git for Windows, Python 3.11 or newer and about 6 GB free\n- Homebrew-enabled PS Vita (HENkaku / Ensō) with VitaShell\n- libshacccg.suprx in ur0:data/ (extract it with ShaRKBR33D)\n- About 1.5 GB free on ux0: for two languages\n- Game data, saves and logs are stored in ux0:data/pes5/",
+  "sz": 17108918,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Saamz09/PES5Vita"
+    },
+    {
+      "t": "Official Website",
+      "n": "Release page",
+      "u": "https://github.com/Saamz09/PES5Vita/releases/tag/v1.2"
+    },
+    {
+      "t": "Documentation",
+      "n": "Build guide",
+      "u": "https://github.com/Saamz09/PES5Vita#building-the-package"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a problem",
+      "u": "https://github.com/Saamz09/PES5Vita/issues"
+    }
+  ],
+  "ss": [
+    "https://raw.githubusercontent.com/Saamz09/PES5Vita/main/docs/captures/titre.jpg",
+    "https://raw.githubusercontent.com/Saamz09/PES5Vita/main/docs/captures/menu.jpg",
+    "https://raw.githubusercontent.com/Saamz09/PES5Vita/main/docs/captures/equipes.jpg",
+    "https://raw.githubusercontent.com/Saamz09/PES5Vita/main/docs/captures/match.jpg"
+  ],
+  "cl": "1.2: buttons can be changed on the Vita, less work for the graphics chip, cleaner 16:9 menus.\n1.1: full 16:9 screen, faster game code, Master League fixed.\n1.0: first public version.",
+  "sn": "GitHub",
+  "su": "https://github.com/Saamz09/PES5Vita",
+  "rp": "https://github.com/Saamz09/PES5Vita/releases/tag/v1.2"
+}
