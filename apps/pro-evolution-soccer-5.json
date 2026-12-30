@@ -47,5 +47,6 @@
   "cl": "1.2: buttons can be changed on the Vita, less work for the graphics chip, cleaner 16:9 menus.\n1.1: full 16:9 screen, faster game code, Master League fixed.\n1.0: first public version.",
   "sn": "GitHub",
   "su": "https://github.com/Saamz09/PES5Vita",
-  "rp": "https://github.com/Saamz09/PES5Vita/releases/tag/v1.2"
+  "rp": "https://github.com/Saamz09/PES5Vita/releases/tag/v1.2",
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/ports.png"
 }
