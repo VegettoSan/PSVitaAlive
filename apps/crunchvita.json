@@ -1,0 +1,46 @@
+{
+  "id": "crunchvita",
+  "tid": "CRVT00001",
+  "n": "CrunchVita",
+  "d": "Unofficial native Crunchyroll client: your account, subtitles, buttons or touch",
+  "ld": "CrunchVita is an unofficial, native Crunchyroll client for the PS Vita. It works with buttons only or touch only.\nIt plays episodes at 480p with subtitles, using the user's own Crunchyroll account. It has Home, search with its own keyboard, series pages, My List, profiles with or without PIN, audio and subtitle selection, and it can skip openings and endings and continue with the next episode. Progress and lists are kept in the account, and sign-in uses a QR code. In English, Spanish and Portuguese.\nGoogle's Widevine module is not included: the app downloads it from Google's servers and uses it unmodified. There are no downloads for offline viewing, and it does not unlock content that the account's plan does not include.\nBeta. Tested on a PS Vita 2000 with firmware 3.60; firmware 3.65 and PS TV are untested. Its engine is based on VivoTube (MIT).",
+  "aids": [
+    "vitaenterprise"
+  ],
+  "cid": "media",
+  "sids": [
+    "video-player",
+    "streaming"
+  ],
+  "st": "Verified",
+  "req": "kubridge.skprx. Enable Unsafe Homebrew in HENkaku Settings. Crunchyroll account with access to the content. Internet connection.",
+  "v": "0.9.0",
+  "vd": "2026-12-30",
+  "sz": 3533160,
+  "ic": "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/details.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/keyboard.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/setup.jpg",
+    "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/settings.jpg"
+  ],
+  "rp": "https://github.com/vitaenterprise/crunchvita/releases/tag/v0.9.0",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/vitaenterprise/crunchvita/releases/download/v0.9.0/crunchvita-0.9.0.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/vitaenterprise/crunchvita"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/vitaenterprise/crunchvita/issues"
+    }
+  ]
+}
