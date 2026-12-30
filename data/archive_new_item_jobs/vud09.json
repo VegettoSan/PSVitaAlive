@@ -1,0 +1,62 @@
+{
+  "app_id": "vud09",
+  "identifier": "psvitaalive-vud09-psdnp0001",
+  "source_url": "https://github.com/Psdroid09/VUD09/releases/download/v1.0/VUD09-1.0.vpk",
+  "files": {
+    "vud09 v1.0.vpk": {
+      "size": 3068051,
+      "md5": "a44ef7e907da10b2a74a30c6b8c5e016",
+      "sha256": "7b995e6afbd99dba1b9a122c3550fd34d9dc7eb513b501ef93ec7fe017402889"
+    },
+    "icon0.png": {
+      "size": 6093,
+      "md5": "5797e8e667f077463a41ea026e901b30",
+      "sha256": "bc9b05d8e372de27e69ac243d5611b917d0fdc5bfa2434af67fadc93727b7dec"
+    },
+    "shot_01.jpg": {
+      "size": 99453,
+      "md5": "ef2e4170ec6396f6359af63952fddc71",
+      "sha256": "4f1627716bc608bba862b09ec0eee06a4cbd41ec1f4f3ff30413c305be3a519c"
+    },
+    "shot_02.jpg": {
+      "size": 73453,
+      "md5": "a629302279131886b00805fbb9c1cb50",
+      "sha256": "1afee32e8358fe52878df12d4f379a5e2e252e30e49b695adfc9acc332c8dcbd"
+    },
+    "shot_03.jpg": {
+      "size": 84256,
+      "md5": "d58dc91317efbf08038cadcb25588ce4",
+      "sha256": "f376e46daa41da34fbbfb9bb71a08ee4feaba7ae803bab82be241f4c1deaa00c"
+    },
+    "SOURCES.txt": {
+      "size": 747,
+      "md5": "a85a49df7c3cd4c49610482b0f34decd",
+      "sha256": "f910e849a1dcd101f03c82e4f535ce029bf3e7d839fda6c89ab5441ac35965df"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/downloads.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/github.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/livearea.jpg": "shot_03.jpg"
+  },
+  "attempted": [
+    "vud09 v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T12:13:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PSDNP0001",
+    "name": "VUD09",
+    "search_title": "VUD09",
+    "version": "1.0",
+    "repo": "Psdroid09/VUD09",
+    "tag": "v1.0",
+    "asset": "VUD09-1.0.vpk",
+    "url": "https://github.com/Psdroid09/VUD09/releases/download/v1.0/VUD09-1.0.vpk",
+    "size": 3068051,
+    "sha256": "7b995e6afbd99dba1b9a122c3550fd34d9dc7eb513b501ef93ec7fe017402889",
+    "creator": "Psdroid09"
+  }
+}
