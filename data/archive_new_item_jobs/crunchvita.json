@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/settings.jpg": "shot_04.jpg"
   },
   "attempted": [
-    "crunchvita v0.9.0.vpk"
+    "crunchvita v0.9.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-30T12:15:17+00:00",
