@@ -88,6 +88,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T17:18:49+00:00"
+    },
+    "vita-flash-emulator": {
+      "version": "1.5.0",
+      "source_url": "https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.5.0/rufflevita.vpk",
+      "archive_identifier": "psvitaalive-vita-flash-emulator",
+      "filename": "vita-flash-emulator v1.5.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-30T19:36:00+00:00",
+      "size_bytes": 10389623,
+      "title_id": "RUFFLEVIT",
+      "sha256": "7a2a78e8da4e73af5ba9ef2fe083b040d7f16cae0b93acd414b4f9d383d4b6dd",
+      "md5": "90daedf71ff53bfbeb165f086639e9e9",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -514,14 +528,6 @@
       "source_url": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.1/dqvin.vpk",
       "queued_at": "2026-12-30T17:04:35+00:00",
       "last_deferred_at": "2026-12-30T17:18:49+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "minecraft-story-mode",
-      "version": "2.0",
-      "source_url": "https://github.com/LeZergan/mcsm-vita/releases/download/v2.0/MCSM-2.0.vpk",
-      "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T17:04:35+00:00",
       "last_status": "BATCH_INTERRUPTED"
     },
     {
