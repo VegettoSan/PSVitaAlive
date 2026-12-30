@@ -1,0 +1,35 @@
+{
+  "id": "slayer-vita",
+  "tid": "SLAYV0033",
+  "n": "slayer vita",
+  "d": "Port nativo de Slayer's Testaments para PlayStation Vita, adaptado a partir de la versión de PSP del mod de Quake.",
+  "ld": "SlayerVita es un port nativo para PlayStation Vita del mod Slayer's Testaments de Quake, adaptado a partir de su versión para PSP.\n\nEl mod incorpora elementos, enemigos y contenido inspirados en DOOM dentro del universo de Quake.\n\nEsta adaptación permite ejecutar el juego directamente en el hardware de PS Vita, con controles adaptados a la consola y un rendimiento aproximado de 30 FPS.\n\n**Características:**\n- Port nativo para PlayStation Vita.\n- Basado en la versión PSP de Slayer's Testaments.\n- Controles adaptados a PS Vita.\n- Compatible con consolas PS Vita modificadas.\n- Incluye instrucciones de instalación.\n\n**Nota:** Esta versión conserva las limitaciones de contenido de la versión PSP original del mod.",
+  "aids": [
+    "televimulatorsc"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "fps"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-30",
+  "req": "PlayStation Vita con HENkaku o compatible con homebrew.",
+  "sz": 3334472,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "slayervita",
+      "u": "https://release-assets.githubusercontent.com/github-production-release-asset/1518243925/8834a515-b685-4206-a7e2-3337ca67625d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-30T16%3A39%3A49Z&rscd=attachment%3B+filename%3DSlayer-Vita-33.vpk&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-30T15%3A39%3A29Z&ske=2026-12-30T16%3A39%3A49Z&sks=b&skv=2018-11-09&sig=yi%2FvURgeBxZfWlWcGoRPgcBFX85tkGRC1a4DT5HhiCY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODY0NTQ3MCwibmJmIjoxNzk4NjQ1MTcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.t7_jNhXbgv81YV_YMtGKlz3OkKlde0iK15HDSmqYWss&response-content-disposition=attachment%3B%20filename%3DSlayer-Vita-33.vpk&response-content-type=application%2Foctet-stream",
+      "sz": 3177185
+    },
+    {
+      "t": "Data Files",
+      "n": "data",
+      "u": "https://release-assets.githubusercontent.com/github-production-release-asset/1518243925/016f8a33-052b-4f29-b6c3-52c171d1523f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-30T16%3A37%3A41Z&rscd=attachment%3B+filename%3Ddata.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-30T15%3A37%3A21Z&ske=2026-12-30T16%3A37%3A41Z&sks=b&skv=2018-11-09&sig=nRrzS9W4XuqlyeKXwKfogKbUZjsOGHkC3e2okNC2VT8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODY0ODcyMCwibmJmIjoxNzk4NjQ1MTIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bTm3OLc6eWQZ7RVv-sIocBWhWoo8hYv2VHLNoKWvvaw&response-content-disposition=attachment%3B%20filename%3Ddata.zip&response-content-type=application%2Foctet-stream",
+      "xp": "ux0:/"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/televimulatorsc/slayer-vita/main/image_cf1d31be.jpg"
+}
