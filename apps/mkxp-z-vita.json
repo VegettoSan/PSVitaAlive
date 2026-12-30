@@ -2,8 +2,8 @@
   "id": "mkxp-z-vita",
   "tid": "HARDRPG01",
   "n": "HardRPG",
-  "d": "HardRPG: play RPG Maker XP, VX, VX Ace, 2000 and 2003 games on PS Vita.",
-  "ld": "Copy your games to the Vita and play them from a game library with covers. XP, VX and VX Ace games run natively on mkxp-z-vita, this repository's Vita port of mkxp-z. RPG Maker 2000 and 2003 games run on the EasyRPG Player that comes built in. RPG Maker Dante 98 and Dante 98 II games (the PC-98 RPG Makers) run natively on a built-in port of OpenDT. It is free, open source homebrew for any Vita with HENkaku or Ensō.",
+  "d": "Play RPG Maker XP, VX, VX Ace, MV, MZ, 2000 and 2003 games on PS Vita, including Pokemon Essentials fan games.",
+  "ld": "HardRPG plays your own RPG Maker games from a library with covers. It runs XP, VX, VX Ace, MV and MZ games, 2000 and 2003 games through the built-in EasyRPG Player, and Dante 98 games. It has an in-game menu (L+R+Start), fast forward, crash rescue, touch controls and per-game settings, plus save anywhere in MV and MZ games.",
   "aids": [
     "asukate"
   ],
@@ -11,7 +11,7 @@
   "sids": [
     "rpg"
   ],
-  "req": "- Copy each game's folder into ux0:/data/hardrpg/games/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/Standard/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVX/.\n- Copy everything inside app/ to ux0:/data/hardrpg/rtp/RPGVXAce/.\n- Copy everything inside RTP2000/ to ux0:/data/hardrpg/rtp/2000/.\n- Copy everything inside RTP2003/ to ux0:/data/hardrpg/rtp/2003/.\n- start. The copy is kept in ux0:/data/hardrpg/rescue/ and never replaces your\n- [Original game fonts](#original-game-fonts) to use your own copy.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
+  "req": "- Copy each game's whole folder into ux0:/data/hardrpg/games/.\n- Only if a game asks for it: copy its RTP into ux0:/data/hardrpg/rtp/ (Standard for XP, RPGVX, RPGVXAce, 2000 or 2003). MV and MZ games never need one.\n- Optional EasyRPG TestGame 2000: playable RPG Maker test rooms, not a full campaign. The sample appears in HardRPG after installing the Game Files. Use your own copies for other games.",
   "st": "Archive",
   "v": "0.7.5-alpha",
   "vd": "2026-12-16",
