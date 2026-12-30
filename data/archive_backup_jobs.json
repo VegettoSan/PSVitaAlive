@@ -88,20 +88,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T17:18:49+00:00"
-    },
-    "fifa-street-vita": {
-      "version": "1.1.1",
-      "source_url": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.1.1/fifa-street-vita-1.1.1.vpk",
-      "archive_identifier": "psvitaalive-fifa-street-vita-fifs00001",
-      "filename": "fifa-street-vita v1.1.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-30T19:32:53+00:00",
-      "size_bytes": 7839699,
-      "title_id": "FIFS00001",
-      "sha256": "5a165682e84e0f00d31841f62ef04b0de760b92f93639f7c890067a1abddce94",
-      "md5": "ebf7850c32f89e11587b2dd38a6bf1ff",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
