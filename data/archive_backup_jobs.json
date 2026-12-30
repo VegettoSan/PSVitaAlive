@@ -122,6 +122,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T19:45:26+00:00"
+    },
+    "vitarps5": {
+      "version": "4.2.3-beta.2",
+      "source_url": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
+      "archive_identifier": "psvitaalive-vitarps5",
+      "filename": "vitarps5 v4.2.3-beta.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-30T23:48:14+00:00",
+      "size_bytes": 3558950,
+      "title_id": "VRPS50001",
+      "sha256": "44727d86c4e8cf8078f675be173c1fa820095518c633218389ea63eb2e51e357",
+      "md5": "a744725b09470dde8b6820f8914fc342",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
