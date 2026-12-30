@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.7/modernflow_v0.6.7.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.7.vpk",
         "rec": true
       },
       {
@@ -72,7 +72,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.2.0/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v2.2.0.vpk",
         "sz": 11609738,
         "rec": true
       },
@@ -155,7 +155,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/gmejia11/ridgeracer_slipstream_vita/releases/download/v.1.1/ridgeracer_slipstream.vpk",
+        "u": "https://archive.org/download/ridge-racer-slipstream-vita/ridge-racer-slipstream%20v1.1.vpk",
         "sz": 2318834,
         "rec": true
       },
@@ -3799,7 +3799,7 @@
     "ss": [
       "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/1-explorar.png",
       "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/2-categorias.png",
-      "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/3-categoria.png",
+      "https://archive.org/download/psvitaalive-vitatwitch/media_11772eed89ed775f3db575ac6e916ac17ca342fda83fd14f37999752036fca41.png",
       "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/4-idioma.png",
       "https://raw.githubusercontent.com/Dexlei/VitaTwitch/main/docs/capturas/5-reproductor.png"
     ]
