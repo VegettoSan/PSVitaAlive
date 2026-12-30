@@ -47,6 +47,52 @@
     "ua": "2026-12-29T02:19:31+00:00"
   },
   {
+    "id": "crunchvita",
+    "tid": "CRVT00001",
+    "n": "CrunchVita",
+    "d": "Unofficial native Crunchyroll client: your account, subtitles, buttons or touch",
+    "ld": "CrunchVita is an unofficial, native Crunchyroll client for the PS Vita. It works with buttons only or touch only.\nIt plays episodes at 480p with subtitles, using the user's own Crunchyroll account. It has Home, search with its own keyboard, series pages, My List, profiles with or without PIN, audio and subtitle selection, and it can skip openings and endings and continue with the next episode. Progress and lists are kept in the account, and sign-in uses a QR code. In English, Spanish and Portuguese.\nGoogle's Widevine module is not included: the app downloads it from Google's servers and uses it unmodified. There are no downloads for offline viewing, and it does not unlock content that the account's plan does not include.\nBeta. Tested on a PS Vita 2000 with firmware 3.60; firmware 3.65 and PS TV are untested. Its engine is based on VivoTube (MIT).",
+    "aids": [
+      "vitaenterprise"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player",
+      "streaming"
+    ],
+    "st": "Verified",
+    "req": "kubridge.skprx. Enable Unsafe Homebrew in HENkaku Settings. Crunchyroll account with access to the content. Internet connection.",
+    "v": "0.9.0",
+    "vd": "2026-12-30",
+    "sz": 3533160,
+    "ic": "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/details.jpg",
+      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/keyboard.jpg",
+      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/setup.jpg",
+      "https://raw.githubusercontent.com/vitaenterprise/crunchvita/main/docs/media/settings.jpg"
+    ],
+    "rp": "https://github.com/vitaenterprise/crunchvita/releases/tag/v0.9.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitaenterprise/crunchvita/releases/download/v0.9.0/crunchvita-0.9.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitaenterprise/crunchvita"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/vitaenterprise/crunchvita/issues"
+      }
+    ]
+  },
+  {
     "id": "project-zero",
     "tid": "PZEROEU01",
     "n": "Project Zero (Fatal Frame)",
@@ -462,7 +508,7 @@
     "tid": "CFVITA001",
     "n": "CoverFlow Vita",
     "d": "Your whole PS Vita library as real 3D cases. With RetroArch support, a plugin downloader, an Emulator Store, a file manager, battery and storage tools.",
-    "ld": "CoverFlow Vita 1.28 is here: your game flies out of its case, and the app looks after everything on your Vita.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 25 languages, twelve flow styles, 60 frames a second\n- Your own covers and wallpapers, and rename any game\n- Apps and Games: everything on your Vita in one list. Hide it, uninstall it, change its emulator\n- Flow Stats: your favorite game, and how long you've played each one\n- Backup: settings and artwork, on your memory card and with your account\n- An optional account that keeps your things\n\nNEW IN 1.28\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
+    "ld": "CoverFlow Vita 1.29 is here: a new homepage called Flow Deck, a lock screen of your own, your favorites one tap away.\n\nALL IN ONE APP\n- Your games as real 3D cases: PS Vita, PSP, PS1, DS, 3DS, Game Boy, N64, SNES, around 100 consoles and computers\n- RetroArch support: pick a game and it starts with the right core. Adrenaline, DSVita, DaedalusX64, Flycast and more work too\n- Two homepages: Cover Flow in twelve styles, or Flow Deck\n- Plugin downloader: Vita plugins, installed for you\n- Emulator Store: emulators and free homebrew games, installed for you\n- File manager: copy, move, rename, delete, unpack archives, install VPKs, FTP\n- Web browser, music, and a quick menu on the PS button\n- Launcher Mode: replaces the LiveArea, games start straight from the app\n- Cleanup, System Optimizer, Battery Health: frees space, finds the right plugins, checks the battery\n- Flow Park: a game inside the app: a story, five bosses, a Wilderness, weapons, armour and mini games\n- Skins: Liquid Glass and Crossbar are free, Overworld and Desktop 98 are optional extras\n- 25 languages, 60 frames a second\n- Your own covers and wallpapers, and rename any game\n- Apps and Stats: everything on your Vita in one list. Hide it, uninstall it, change its emulator, and see how long you've played each game\n- Backup: settings and artwork, on your memory card and with your account\n- An optional account that keeps your things\n\nNEW IN 1.29\n- Flow Deck, a new homepage: your game's art fills the screen, its case floats over your covers. Settings > Look > Homepage UI\n- Flow Deck in the skins: built of blocks in Overworld, a desktop full of windows in Desktop 98\n- A game for you: in Flow Deck, Circle shuffles your covers like a deck of cards and deals you one\n- Lock screen: its own picture, and the clock where you want it. Settings > Look > Lock Screen\n- Favorites: a star in the corner of the screen. Tap it, or push the left stick down\n- Emulator Store: search it with Square, through every section\n- Make a case your own: a picture for the game card and the back, or the game's description from Steam or Wikipedia\n- Bubbles: choose which round buttons are there. Settings > Look\n- Tidier Settings: fewer rows, and Apps and Stats are one page\n- Fixed for big libraries: covers you already have show at once and don't stay grey, and Flow Park opens while covers are still downloading\n\nNot using Launcher Mode yet? Your Vita starts straight into CoverFlow Vita, and closing a game brings you back to it. Turn it on in Settings > System.\n\nOnce a week the app sends a few anonymous counts (country, console, language, card size, games per console, skins, emulators and features used, whether Launcher Mode is on, Flow Park level). No names, no accounts, not which games.\n\nFree forever. Made by SwaggHeavyy.",
     "aids": [
       "swaggheavyy"
     ],
@@ -498,6 +544,7 @@
     "ic": "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/icon-round.png",
     "ss": [
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-1-library.png",
+      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-5-flow-deck.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-2-skins.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-3-open-case.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png"
@@ -505,7 +552,7 @@
     "sn": "GitHub",
     "su": "https://github.com/Swaggheavyy/CoverFlowVita",
     "rp": "https://github.com/Swaggheavyy/CoverFlowVita/releases/tag/v1.0",
-    "cl": "1.28: the game flies out of its case, updates that install by themselves, Apps and Games, Flow Stats, Backup, four new languages.\n- Start animation: the game flies out of its case at you. You can turn it off\n- Updates install by themselves: Settings > Updates\n- Apps and Games: everything on your Vita in one list. Change its emulator or artwork, hide it, uninstall it\n- Hide or uninstall a game right in the flow: hold it, then the button on its corner\n- Flow Stats: your favorite game, and how long you've played each one. Only you see it\n- Backup: settings, lists and artwork, on your memory card and with your account\n- Your emulator, your core: for a console or for one game. ReBOX works too\n- Get Wallpapers: from the web, or a picture of your own\n- The clock: set it from here, with 12 or 24 hours\n- Japanese, Korean and Chinese (simplified and traditional)\n- Fixed: Game Art shows behind your cases again"
+    "cl": "1.29: Flow Deck (a new homepage), a lock screen of your own, favorites one tap away, search in the Emulator Store.\n- Flow Deck, a new homepage: your game's art fills the screen, its case floats over your covers. Settings > Look > Homepage UI\n- Flow Deck in the skins: built of blocks in Overworld, a desktop full of windows in Desktop 98\n- A game for you: in Flow Deck, Circle shuffles your covers like a deck of cards and deals you one\n- Lock screen: its own picture, and the clock where you want it. Settings > Look > Lock Screen\n- Favorites: a star in the corner of the screen. Tap it, or push the left stick down\n- Emulator Store: search it with Square, through every section\n- Make a case your own: a picture for the game card and the back, or the game's description from Steam or Wikipedia\n- Bubbles: choose which round buttons are there. Settings > Look\n- Tidier Settings: fewer rows, and Apps and Stats are one page\n- Fixed for big libraries: covers you already have show at once and don't stay grey, and Flow Park opens while covers are still downloading"
   },
   {
     "id": "hemaris",
@@ -878,6 +925,51 @@
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.2.vpk",
         "rec": true
+      }
+    ]
+  },
+  {
+    "id": "vud09",
+    "tid": "PSDNP0001",
+    "n": "VUD09",
+    "d": "Descarga archivos y carpetas en tu PS Vita con un enlace o código QR. Compatible con Google Drive, MediaFire, GitHub, Gofile y enlaces directos HTTP/HTTPS.",
+    "ld": "Con Vita Universal Downloader puedes explorar perfiles y repositorios de GitHub, abrir carpetas públicas de Google Drive y MediaFire y descargar archivos por HTTP o HTTPS. Guarda enlaces en favoritos, organiza tus descargas en una cola, pausa y reanuda las transferencias y extrae archivos comprimidos desde la consola.\n\nEn la versión 1.0, Gofile permite descargar un solo archivo por enlace. Para compartir varios archivos, comprímelos en un ZIP antes de subirlos. La opción de Internet Archive aparece en la aplicación, pero todavía no funciona en esta versión.",
+    "aids": [
+      "psdroid09"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "downloader",
+      "archive",
+      "qr-scanner"
+    ],
+    "v": "1.0",
+    "vd": "2026-12-29",
+    "req": "Necesitas conexión a internet para descargar archivos. No hace falta instalar plugins de red adicionales.",
+    "sz": 3068051,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/downloads.jpg",
+      "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/github.jpg",
+      "https://raw.githubusercontent.com/Psdroid09/VUD09/9dffbe6a6206a068c5900866703272ed0815de57/livearea.jpg"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Psdroid09/VUD09/releases/download/v1.0/VUD09-1.0.vpk",
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Psdroid09/VUD09"
+      },
+      {
+        "t": "Documentation",
+        "n": "Notas de la versión",
+        "u": "https://github.com/Psdroid09/VUD09/releases/tag/v1.0"
       }
     ]
   },
