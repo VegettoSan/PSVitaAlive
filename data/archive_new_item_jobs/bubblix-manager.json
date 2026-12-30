@@ -1,0 +1,50 @@
+{
+  "app_id": "bubblix-manager",
+  "identifier": "psvitaalive-bubblix-manager-bblx00000",
+  "source_url": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.02/BubblixManager.vpk",
+  "files": {
+    "bubblix-manager v1.02.vpk": {
+      "size": 3887367,
+      "md5": "8fea018be7d5f160c06295accde2b869",
+      "sha256": "3087ffb62aef35afbba42211e81f4a8d9f42a49c69c6ab7509336e824c364b1d"
+    },
+    "icon0.png": {
+      "size": 7863,
+      "md5": "f9b38c3d97fdbed49301d6766097ff9c",
+      "sha256": "386d9335f5dab87687595ceeb1c31cc0dce33ab47c20f9008c0bf573d468ba43"
+    },
+    "shot_01.png": {
+      "size": 43424,
+      "md5": "469916f32bf366d6f9d72cf26164fbfb",
+      "sha256": "9b17aeae4b1f9e95cbdd572176c39c0b1731f4ea6c503e6b3c0c0146d2487932"
+    },
+    "SOURCES.txt": {
+      "size": 674,
+      "md5": "7be5edf9bbcea16cf334855a1a403828",
+      "sha256": "c260d18113a71bac65d8769d309add135d67094bf2f8a125ebeaeb7a0edf0b17"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bubblix-manager/386d9335f5dab87687595ceeb1c31cc0dce33ab47c20f9008c0bf573d468ba43.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bubblix-manager/9b17aeae4b1f9e95cbdd572176c39c0b1731f4ea6c503e6b3c0c0146d2487932.png": "shot_01.png"
+  },
+  "attempted": [
+    "bubblix-manager v1.02.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-30T03:35:57+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BBLX00000",
+    "name": "Bubblix Manager",
+    "search_title": "Bubblix Manager",
+    "version": "1.02",
+    "repo": "theheroGAC/Bubblix-Manager",
+    "tag": "1.02",
+    "asset": "BubblixManager.vpk",
+    "url": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.02/BubblixManager.vpk",
+    "size": 3887367,
+    "sha256": "3087ffb62aef35afbba42211e81f4a8d9f42a49c69c6ab7509336e824c364b1d",
+    "creator": "theheroGAC"
+  }
+}
