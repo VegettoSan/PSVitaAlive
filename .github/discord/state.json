@@ -799,7 +799,7 @@
       "version": "v.1.35"
     },
     "CFVITA001": {
-      "version": "1.28"
+      "version": "1.29"
     },
     "CGEN00001": {
       "version": "v.3.0.9-vita.2"
@@ -1183,16 +1183,16 @@
       "version": "0.9.1"
     },
     "DPRC00001": {
-      "version": "0.8.0"
+      "version": "0.8.1"
     },
     "DQIVN0001": {
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     "DQVIN0001": {
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     "DQVN00001": {
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     "DRFINKLAB": {
       "version": "v.1.0"
@@ -1450,7 +1450,7 @@
       "version": "1.1.19"
     },
     "FIFS00001": {
-      "version": "1.1"
+      "version": "1.1.1"
     },
     "FIFS00002": {
       "version": "1.1"
@@ -2479,7 +2479,7 @@
       "version": "v.1.1.1"
     },
     "MCSM00001": {
-      "version": "v.1.11"
+      "version": "2.0"
     },
     "MCSS00001": {
       "version": "1.1"
@@ -2554,7 +2554,7 @@
       "version": "v.0.91"
     },
     "MINE00001": {
-      "version": "00.04"
+      "version": "00.90"
     },
     "MINESWEEP": {
       "version": "v.1.1"
@@ -2614,7 +2614,7 @@
       "version": "1.1"
     },
     "MODFLWC01": {
-      "version": "0.6.7"
+      "version": "0.6.8"
     },
     "MODORU000": {
       "version": "v2.3"
@@ -3118,7 +3118,7 @@
       "version": "0.61-test0"
     },
     "PKGV00001": {
-      "version": "1.05"
+      "version": "1.06"
     },
     "PKMNHG001": {
       "version": "1.0.0"
@@ -3472,7 +3472,7 @@
       "version": "v.0.01"
     },
     "PZEROEU01": {
-      "version": "2.2.0"
+      "version": "2.3.0"
     },
     "QKSPMSPKD": {
       "version": "v.1.6"
@@ -3814,7 +3814,7 @@
       "version": "1.0"
     },
     "RUFFLEVIT": {
-      "version": "1.4.0"
+      "version": "1.5.0"
     },
     "RVGL00001": {
       "version": "v.1.1"
@@ -3934,7 +3934,7 @@
       "version": "v.1.2"
     },
     "SHIL00002": {
-      "version": "0.4.1"
+      "version": "0.8.1"
     },
     "SHIPOFHAR": {
       "version": "v.1.2"
@@ -4081,7 +4081,7 @@
       "version": "v.1.0"
     },
     "SMTV00004": {
-      "version": "00.34"
+      "version": "00.35"
     },
     "SMUM30622": {
       "version": "v.1.2.3.4"
