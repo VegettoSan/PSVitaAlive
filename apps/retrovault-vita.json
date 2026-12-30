@@ -1,9 +1,9 @@
 {
   "id": "retrovault-vita",
   "tid": "RETROVLT1",
-  "n": "RetroVault Vita",
-  "d": "Native PS Vita game library with integrated emulation for nine classic systems, offline game information, optional cover search, save states, and local profiles. Bring your own games.",
-  "ld": "Browse a personal game library, customize covers, and launch supported games from RetroVault. It includes offline metadata, optional online lookup, screenshots, save states, and local profiles that do not require an account. Nintendo DS remains a preview backend. Version 1.23 includes the corrected native updater and profile-save handling.",
+  "n": "RetroVault",
+  "d": "Open-source retro gaming frontend for PS Vita supporting 15 systems, with Retro Arena, Special Challenges, global leaderboards and customizable profiles.",
+  "ld": "Project Eclipse 2.24 adds ten ranked SNES Arena challenges, corrected NES score tracking, enhanced Eclipse-style run notifications and background score submission. Profiles now feature 44 regular achievements and separate Arena podium statistics. World Chat adds full-color emojis, on-demand private-to-your-screen translations and faster participant refresh. Menu and library performance, Quick Menu return behavior, PlayStation disc-size reporting, icons and multilingual tutorials are improved. No ROMs or BIOS files are included.",
   "aids": [
     "humpelfunftel"
   ],
@@ -11,19 +11,11 @@
   "sids": [
     "multi-system"
   ],
-  "req": "- Homebrew-enabled PS Vita and your own legally obtained ROMs. No ROMs or dumped BIOS are included.\n- Before updating, fully close RetroVault and back up ux0:data/RetroVault/. Install the corrected VPK over the existing bubble with VitaShell; do not uninstall or erase your user data. The in-app updater does not offer a reinstall of the same version.\n- Nintendo DS is experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx, installed separately.",
+  "v": "2.24",
+  "vd": "2026-12-31",
+  "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
+  "sz": 110495605,
   "st": "Verified",
-  "v": "1.25",
-  "vd": "2026-12-11",
-  "sz": 71130824,
-  "ic": "https://archive.org/download/psvitaalive-retrovault-vita/icon0.png",
-  "ss": [
-    "https://archive.org/download/psvitaalive-retrovault-vita/shot_01.png"
-  ],
-  "sn": "Orbit",
-  "si": "gh:1480403266",
-  "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-  "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v1.23",
   "l": [
     {
       "t": "Repository",
@@ -33,9 +25,22 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v1.25.vpk",
-      "rec": true,
-      "sz": 71130824
+      "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.24/RetroVault.vpk",
+      "sz": 110495605,
+      "rec": true
     }
-  ]
+  ],
+  "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
+  "ss": [
+    "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
+    "https://archive.org/download/psvitaalive-retrovault-vita/media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
+    "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
+    "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
+    "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1480403266",
+  "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+  "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.24",
+  "cl": "RetroVault 2.24 — Project Eclipse\n\nRETRO ARENA\n10 verified SNES challenges are now ranked: Axelay, Contra III, Super Ghouls 'n Ghosts, Gradius III, Parodius, Super R-Type, Super Turrican, Super Turrican 2, Wild Guns and Zombies Ate My Neighbors.\nContra III: single player, default settings, no Continue; finish Stage 1 and wait until Stage 2 is playable.\nCorrected NES score detection and validation, including Gradius, Yoshi's Cookie, Space Invaders and Dr. Mario.\nGold trophies identify active Arena games. Regions and rules are displayed in Arena. Press X for rankings and Square for rules.\nLarger Eclipse-style start, capture and rejection notifications stay visible for eight seconds. Wait for score capture before returning via Quick Menu.\nScore submission runs in the background with a persistent retry queue. Captured scores are not confirmed until the server accepts them.\nFuture compatible SNES definitions can be added through the Update Center after verification.\n\nCOMMUNITY\nFull-color emojis; SELECT or tap a message to translate it into your interface language. The original remains visible; translations are local to the requesting player's screen.\nSTART opens the participant list with automatic refresh. Anonymous Now Playing totals show shared game titles. Privacy controls remain available.\nImproved chat entry, sending, roster refresh and cached translations.\n\nPROFILES\n12 new regular achievements (44 total), existing XP and progress preserved, plus separate gold/silver/bronze Arena podium statistics.\n\nINTERFACE AND PERFORMANCE\nImproved menu and library responsiveness, score-submission and Quick Menu return behavior. Consistent Help Center and community icons, calendar icon for release year, corrected PlayStation disc-size reporting, updated EN/DE/ES help and tutorials.\nMega Drive Columns and Puyo Puyo remain planned rather than publicly ranked.\n\nInstall this update over RetroVault 2.23. Keep your existing user data. No ROMs or BIOS files are included."
 }
