@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/bubblix-manager/9b17aeae4b1f9e95cbdd572176c39c0b1731f4ea6c503e6b3c0c0146d2487932.png": "shot_01.png"
   },
   "attempted": [
-    "bubblix-manager v1.02.vpk"
+    "bubblix-manager v1.02.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-30T03:35:57+00:00",
