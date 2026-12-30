@@ -31,7 +31,8 @@
   "attempted": [
     "fnafsl-ps-vita v1.0.0.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2026-12-30T19:48:41+00:00",
