@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "nba-street-v2-xbox-vita",
+  "candidate_key": "gh:1515888519",
+  "repo": "vitarchy/nba-street-v2-xbox-vita",
+  "tag": "v1.0",
+  "sha256": "ea7837bea0a4c018ed1db45e6303c906fa407e7f5d733a22816bc0a853917ba8"
+}

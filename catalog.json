@@ -1946,6 +1946,49 @@
     ]
   },
   {
+    "id": "nba-street-v2-xbox-vita",
+    "tid": "NBAV00002",
+    "n": "NBA Street Vol. 2",
+    "d": "Native PS Vita port of NBA Street Vol. 2 (Xbox version), made by static recompilation. Bring your own copy.",
+    "ld": "A native PS Vita port of **NBA Street Vol. 2** (2003), made by statically recompiling the original **Xbox** version to ARM with xboxrecomp. It is not an emulator: the game's code runs natively on the Vita, with its graphics, sound, movies and saves rebuilt for the console.",
+    "aids": [
+      "vitarchy"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- This is a different port from nba-street-showdown-vita (https://github.com/vitarchy/nba-street-showdown-vita), which is the PSP game. The two need different game files and can be installed side by side.\n- Take the files out of your own copy (Xbox, Europe) with extract-xiso, and copy all of them, default.xbe included, to ux0:data/nbastreetv2/.\n- You need libshacccg.suprx in ur0:data/ (ShaRKBR33D extracts it).\n- You need about 2.4 GB on ux0:. No file of the game is included: you need your own copy.\n- Copy the nbastreetv2 folder inside it to ux0:data/ (it merges with yours).\n- game. They need different game files, and both can be installed at the same time.\n- ur0:data/external/). Every vitaGL port needs it, so if you have played other\n- Copy the game's files to ux0:data/nbastreetv2/ (create the folder if it is\n- Copy the nbastreetv2 folder inside it, go to ux0:data/ and paste. It merges\n- When everything is in place, ux0:data/nbastreetv2/ looks like this:",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-29",
+    "sz": 5781866,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/489d9b2273bef92306694069460295e2320b81e2097aa119c1d5d82828ebf63b.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/bb7a8c41077b4e7db7785764030d0d212d00367f948f2665da5274906d515d50.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/0358a4834ddc11bc49de4c977c74a8a1c849123be56a3586cac2a7352309d739.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/dc3cc0a95d307e1b8bd341afe8b859b7f62ec2645a7338a6f24c36b687b45b76.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/d24fd487769e694ec5b823a598dda24181889c14cb32afbdb9238b8b84beef07.jpg"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1515888519",
+    "su": "https://github.com/vitarchy/nba-street-v2-xbox-vita",
+    "rp": "https://github.com/vitarchy/nba-street-v2-xbox-vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarchy/nba-street-v2-xbox-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/vitarchy/nba-street-v2-xbox-vita/releases/download/v1.0/nba-street-v2-xbox-vita-1.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfs-carbon",
     "tid": "NFSCVITA0",
     "n": "NFS Carbon",
