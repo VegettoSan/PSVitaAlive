@@ -526,14 +526,6 @@
   },
   "deferred": [
     {
-      "app_id": "retrovault-vita",
-      "version": "2.24",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.24/RetroVault.vpk",
-      "queued_at": "2026-12-31T00:42:38+00:00",
-      "last_deferred_at": "2026-12-31T00:42:38+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "soundshaper",
       "version": "2.1",
       "source_url": "https://github.com/nyirsh/soundshaper/releases/download/2.1/soundshaper.vpk",
