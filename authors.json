@@ -9952,32 +9952,17 @@
   {
     "id": "papileno",
     "n": "papileno",
-    "av": "https://avatars.githubusercontent.com/u/346637778?v=4",
+    "av": "https://avatars.githubusercontent.com/u/370493683?v=4",
     "b": "Dev",
     "l": [
       {
         "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/papileno",
-        "rec": false
-      }
-    ],
-    "ic": "https://avatars.githubusercontent.com/u/346637778?v=4"
-  },
-  {
-    "id": "papilenote",
-    "n": "papilenote",
-    "b": "PS Vita port developer.",
-    "av": "https://github.com/papilenote.png",
-    "ic": "https://github.com/papilenote.png",
-    "l": [
-      {
-        "t": "Repository",
         "n": "GitHub",
-        "u": "https://github.com/papilenote",
+        "u": "https://github.com/vitarender",
         "rec": true
       }
-    ]
+    ],
+    "ic": "https://avatars.githubusercontent.com/u/370493683?v=4"
   },
   {
     "id": "parallel-productions",
@@ -12935,6 +12920,21 @@
       }
     ],
     "ic": "https://avatars.githubusercontent.com/u/349544785?v=4"
+  },
+  {
+    "id": "tolstovku",
+    "n": "Tolstovku",
+    "av": "https://github.com/Tolstovku.png",
+    "b": "Developer of the native PS Vita port of Recettear: An Item Shop's Tale.",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/Tolstovku",
+        "rec": true
+      }
+    ],
+    "ic": "https://github.com/Tolstovku.png"
   },
   {
     "id": "codingt0m",

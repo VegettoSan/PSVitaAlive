@@ -853,6 +853,66 @@
     ]
   },
   {
+    "id": "recettear",
+    "tid": "VSBT00001",
+    "n": "Recettear: An Item Shop's Tale",
+    "d": "Native PS Vita port of Recettear: An Item Shop's Tale, with real widescreen and about 60 FPS. Needs your own PC copy.",
+    "ld": "Run an item shop with Recette and the fairy Tear: haggle with customers, hire adventurers and explore dungeons for goods to sell, until her father's debt is paid.\n\nThis is a native port. No game data is included: you need your own English PC copy (GOG or Steam) and a computer to make the data from it.\n\nWHAT YOU GET\n- The whole game: story, shop, guilds, all dungeons, all eight adventurers, New Game+, Endless Mode, Survival and Boss Rush\n- About 60 frames per second at the normal clock speed\n- Music, sound effects, voices and the opening movie from your copy\n- The original save format\n- No extra plugins and no overclocking needed\n\nIMPROVEMENTS OVER THE ORIGINAL\n- Real widescreen in the dungeons and in the shop: you see more to the left and right\n- Customer Hearts: see how much a customer likes you, from 0 to 10, while you trade. The original keeps this hidden. Turn it on under Options > Customer Hearts\n- Vita buttons in the game's texts\n- Adventurer skills on L, R and the right stick\n\nPLEASE KNOW\n- The game has not been played through from start to finish yet. If you find a bug, please report it on GitHub\n- Some screens are 4:3 with black bars, because their pictures were drawn that way\n\nUnofficial fan project, not connected with EasyGameStation, Carpe Fulgur or Sony.",
+    "aids": [
+      "tolstovku"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg",
+      "simulation",
+      "source-port"
+    ],
+    "v": "1.1",
+    "vd": "2026-12-30",
+    "req": "- Your own English PC copy of Recettear (GOG or Steam). The Japanese version does not work. The Steam version has not been fully tested.\n- A computer with Windows 10/11, macOS or Linux, and Python 3.9 or newer.\n- About 850 MB free on ux0:\n- No extra plugins, no libshacccg.suprx and no overclocking. Tested on firmware 3.65; PlayStation TV is not tested.\n\nInstallation:\n1. Install the VPK.\n2. On the computer, download \"prepare (PC tool)\" and run it on your game folder.\n3. Copy out/data/VSBT00001 to ux0:data/VSBT00001 and start the Recettear bubble.",
+    "sz": 2456650,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita.vpk",
+        "sz": 2456650,
+        "rec": true
+      },
+      {
+        "t": "Other",
+        "n": "prepare (PC tool)",
+        "u": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita-1.1.zip"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/Tolstovku/recettear-vita/blob/main/docs/INSTALL.md"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Tolstovku/recettear-vita"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/Tolstovku/recettear-vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/shop.png",
+      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/dungeon.png",
+      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/order.png",
+      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/town.png"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/Tolstovku/recettear-vita",
+    "rp": "https://github.com/Tolstovku/recettear-vita/releases/tag/v1.1"
+  },
+  {
     "id": "ridge-racer-slipstream",
     "tid": "RRSS00001",
     "n": "Ridge Racer Slipstream",
@@ -1169,6 +1229,49 @@
         "u": "https://archive.org/download/psvitaalive-spotivita-spotivita/spotivita%20v0.2.0.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "the-king-of-fighters-2002-um",
+    "tid": "KOF020001",
+    "n": "The King of Fighters 2002 UM",
+    "d": "Unofficial PlayStation Vita port of The King of Fighters 2002 Unlimited Match (PC).",
+    "ld": "Unofficial PlayStation Vita port of The King of Fighters 2002 Unlimited Match (PC / Steam), powered by VitaRender (an independent PlayStation Vita SceGxm graphics runtime & OpenGL ES 2.0 layer) and pcrecomp (win32hle) with seekable LZ4-HC data archive support and an in-game overlay menu (L + R + SELECT). No commercial game files are included.",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "arcade",
+      "source-port"
+    ],
+    "v": "01.00",
+    "vd": "2026-12-30",
+    "req": "- PS Vita or PS TV with HENkaku / Enso (3.60 / 3.65) and Enable unsafe homebrew enabled.\n- libshacccg.suprx in ur0:data/.\n- Your own PC copy of The King of Fighters 2002 Unlimited Match (Steam Build 8463197), packed with tools/prepare_data.py (~523 MB on ux0:data/kof02um/).",
+    "sz": 20066998,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/The%20King%20of%20Fighters%202002%20UM/kof02um.vpk",
+        "sz": 20066998,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarender/vita-ports/tree/main/The%20King%20of%20Fighters%202002%20UM"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/vitarender/vita-ports/main/The%20King%20of%20Fighters%202002%20UM/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot1.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot2.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot3.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot4.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/the-king-of-fighters-2002-um/shot5.jpg"
     ]
   },
   {
@@ -2412,6 +2515,48 @@
     "rp": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases"
   },
   {
+    "id": "guilty-gear-x2-reload",
+    "tid": "GGX200001",
+    "n": "Guilty Gear X2 #Reload",
+    "d": "Unofficial PlayStation Vita port of Guilty Gear X2 #Reload (PC).",
+    "ld": "Unofficial PlayStation Vita port of Guilty Gear X2 #Reload (PC), powered by VitaRender (an independent PlayStation Vita SceGxm graphics runtime & OpenGL ES 2.0 layer) and pcrecomp (win32hle) with hardware H.264/AAC movie playback, LZ4-HC packed game data, and an in-game overlay menu (L + R + SELECT). No commercial game files are included.",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "arcade",
+      "source-port"
+    ],
+    "v": "01.00",
+    "vd": "2026-12-28",
+    "req": "- PS Vita or PS TV with HENkaku / Enso (3.60 / 3.65) and Enable unsafe homebrew enabled.\n- libshacccg.suprx in ur0:data/.\n- Your own PC copy of Guilty Gear X2 #Reload (Steam Build 373753), packed with tools/prepare_data.py (~456 MB on ux0:data/ggx2/).",
+    "sz": 5870456,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Guilty%20Gear%20X2%20%23Reload/ggx2.vpk",
+        "sz": 5870456,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarender/vita-ports/tree/main/Guilty%20Gear%20X2%20%23Reload"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Guilty%20Gear%20X2%20%23Reload/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot1.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot2.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot3.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot4.jpg"
+    ]
+  },
+  {
     "id": "kingdom-hearts-vita-remix",
     "tid": "KHDC00001",
     "n": "Kingdom Hearts - VITA REMIX",
@@ -2926,6 +3071,49 @@
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/taizeppelin-v2.0.1"
   },
   {
+    "id": "unpacking",
+    "tid": "UNPK00001",
+    "n": "Unpacking",
+    "d": "Unofficial PlayStation Vita port of Unpacking (PC).",
+    "ld": "Unofficial PlayStation Vita port of Unpacking (PC), built on the open-source Unity-compatible runtime xob0t/radical + dn2cpp with the VitaRender (VitaRenderGxmOverlay) overlay — an independent PlayStation Vita SceGxm graphics runtime & OpenGL ES 2.0 layer. Features full physical and front-touch controls, native keyboard input, and an in-game overlay menu (L + R + SELECT). No commercial game files are included.",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "puzzle",
+      "casual",
+      "simulation",
+      "source-port"
+    ],
+    "v": "01.00",
+    "vd": "2026-12-28",
+    "req": "- PS Vita or PS TV with HENkaku / Enso (3.60 / 3.65) and Enable unsafe homebrew enabled.\n- libshacccg.suprx in ur0:data/.\n- Your own PC copy of Unpacking (Steam Build 20252641), prepared with tools/prepare_data.py (~420 MB free on ux0:data/unpacking/).",
+    "sz": 18738776,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Unpacking/unpacking.vpk",
+        "sz": 18738776,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarender/vita-ports/tree/main/Unpacking"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Unpacking/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot1.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot2.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot3.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/unpacking/shot4.jpg"
+    ]
+  },
+  {
     "id": "vita-return-to-launcher",
     "tid": "RTLCONFIG",
     "n": "Return to Launcher",
@@ -3433,6 +3621,55 @@
     "st": "Legacy"
   },
   {
+    "id": "djmax-ray",
+    "tid": "DJMR00001",
+    "n": "DJMAX Ray",
+    "d": "Unofficial PS Vita port of the iOS version of DJMAX Ray (Neowiz / Pentavision).",
+    "ld": "The port is a loader. It runs the game's own iOS ARM code natively on the Vita, with the iOS system parts (Objective-C runtime, Foundation, UIKit, CoreGraphics, OpenGL ES, OpenAL, AudioToolbox) replaced by Vita code. No game files are included. You need your own copy of the iOS app (.ipa).",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rhythm",
+      "simulation",
+      "source-port"
+    ],
+    "v": "01.10",
+    "vd": "2026-12-27",
+    "req": "- kubridge v0.3.1 or later by bythos14\n- libshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.",
+    "sz": 1482080,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/DJMAX%20Ray/djmaxray.vpk",
+        "sz": 1482080,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/djmax-ray-for-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 990694605,
+        "xp": "ux0:data/",
+        "ips": [
+          "djmaxray"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarender/vita-ports/tree/main/DJMAX%20Ray"
+      }
+    ],
+    "ic": "https://archive.org/download/djmax-ray-for-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/djmax-ray-for-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "driver-pl-vita",
     "tid": "DPLR00001",
     "n": "Driver PL Vita",
@@ -3450,13 +3687,13 @@
     "v": "0.9.1",
     "vd": "2026-12-27",
     "sz": 22276285,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/1df75e4f6cf56f73604055bb7b4e89c2dd34cc1c275b44e2dc90da91168ecc55.png",
+    "ic": "https://archive.org/download/psvitaalive-driver-pl-vita-dplr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/4ee9bb19c6787b013af7686c7cc585e114748f7018ad2401598f8abf4e926e9f.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/f8e385ed4023db7da8ff8ee977cde4a955384224f59c55de89e1127bd5dab021.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/674ea2e1d37e4800eab62fe2b33fce05f8557d5fec60fb17eeec3d49ed838522.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/7fd9cc6de2424932b2ee1d7188ed1745ccc2edcc6c905b04c40dc58e357bc8af.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/driver-pl-vita/6c3540fac25bf42a02265c0eaf7f899eb80e289f833d99fde70f9a84ab53c58e.jpg"
+      "https://archive.org/download/psvitaalive-driver-pl-vita-dplr00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-driver-pl-vita-dplr00001/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-driver-pl-vita-dplr00001/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-driver-pl-vita-dplr00001/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-driver-pl-vita-dplr00001/shot_05.jpg"
     ],
     "sn": "Orbit",
     "si": "gh:1510961848",
@@ -3471,7 +3708,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/chazzarchibald-ops/driver-pl-vita/releases/download/v0.9.1/driver-pl-vita-0.9.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-driver-pl-vita-dplr00001/driver-pl-vita%20v0.9.1.vpk",
         "rec": true
       }
     ]
@@ -5250,6 +5487,56 @@
     ]
   },
   {
+    "id": "marvel-vs-capcom-2",
+    "tid": "MVSC00001",
+    "n": "Marvel vs Capcom 2",
+    "d": "Unofficial PS Vita port of the iOS version of Marvel vs. Capcom 2: New Age of Heroes (Capcom, 2012).",
+    "ld": "The port is a loader. It runs the game's own iOS ARM code natively on the Vita, with the iOS system parts (Objective-C runtime, Foundation, UIKit, OpenGL ES, OpenAL, threads) replaced by Vita code. No game files are included. You need your own copy of the iOS app (.ipa).",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fighting",
+      "arcade",
+      "strategy",
+      "source-port"
+    ],
+    "v": "01.40",
+    "vd": "2026-12-25",
+    "req": "- A PS Vita with HENkaku (Ensō or h-encore). A PS TV was not tested.\n- kubridge v0.3.1 or later by bythos14.\n- ibshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.\n- our own iOS .ipa of the game, version 1.00.00 (decrypted).\nAbout 330 MB free on ux0: for the first start (the .ipa and the unpacked game). After the first start the .ipa can be deleted; the unpacked game takes 167 MB.",
+    "sz": 1784017,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Marvel%20VS%20Capcom%202/mvc2.vpk",
+        "sz": 1784017,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 176265626,
+        "xp": "ux0:data/",
+        "ips": [
+          "mvc2"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarender/vita-ports/tree/main/Marvel%20VS%20Capcom%202"
+      }
+    ],
+    "ic": "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "mediocrelaunchervita",
     "tid": "MEDL00001",
     "n": "Mediocre Launcher",
@@ -5646,6 +5933,54 @@
     "ss": [
       "https://archive.org/download/skate-3-ps-vita-ports/shot0.png",
       "https://archive.org/download/skate-3-ps-vita-ports/shot1.png"
+    ]
+  },
+  {
+    "id": "sonic-riders",
+    "tid": "SNRD00001",
+    "n": "Sonic Riders",
+    "d": "Unofficial PS Vita port of Sonic Riders (PC 2006).",
+    "ld": "Unofficial PS Vita port of Sonic Riders (PC 2006).",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "source-port"
+    ],
+    "v": "01.10",
+    "vd": "2026-12-25",
+    "req": "- libshacccg.suprx\n- About 1.4 GB free on ux0: (when packed with tools/prepare_data.py, down from ~3.07 GB).",
+    "sz": 10399080,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Sonic%20Riders/sonicriders.vpk",
+        "sz": 10399080,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/sonic-riders-ps-vita-port/Game%20Files%20for%20PSVA%20Sonic%20Riders.zip",
+        "sz": 1395864371,
+        "xp": "ux0:data/",
+        "ips": [
+          "sonicriders"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarender/vita-ports/tree/main/Sonic%20Riders"
+      }
+    ],
+    "ic": "https://archive.org/download/sonic-riders-ps-vita-port/icon0.png",
+    "ss": [
+      "https://archive.org/download/sonic-riders-ps-vita-port/shot0.png"
     ]
   },
   {
@@ -7417,6 +7752,55 @@
     ]
   },
   {
+    "id": "the-simpsons-arcade",
+    "tid": "SMPA00001",
+    "n": "The Simpsons Arcade",
+    "d": "Unofficial PS Vita port of the iOS version of The Simpsons Arcade (EA Mobile).",
+    "ld": "The port is a loader. It runs the game's own iOS ARM code natively on the Vita, with the iOS system parts (Objective-C runtime, Foundation, UIKit, CoreGraphics, OpenGL ES, OpenAL and AudioQueue) replaced by Vita code.",
+    "aids": [
+      "papileno"
+    ],
+    "cid": "ports",
+    "sids": [
+      "platformer",
+      "puzzle",
+      "source-port"
+    ],
+    "v": "01.20",
+    "vd": "2026-12-22",
+    "req": "- kubridge by bythos14\n- libshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.\n- About 130 MB free on ux0: (the .ipa is 51 MB, the game it unpacks 66 MB).",
+    "sz": 1241422,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/The%20Simpsons%20Arcade/simpsons.vpk",
+        "sz": 1241422,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/the-simpsons-arcade-for-ps-vita/Game%20Files%20for%20PSVA.zip",
+        "sz": 53372518,
+        "xp": "ux0:data/",
+        "ips": [
+          "thesimpsonsarcade"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/vitarender/vita-ports/tree/main/The%20Simpsons%20Arcade"
+      }
+    ],
+    "ic": "https://archive.org/download/the-simpsons-arcade-for-ps-vita/icon0.png",
+    "ss": [
+      "https://archive.org/download/the-simpsons-arcade-for-ps-vita/shot0.png"
+    ]
+  },
+  {
     "id": "vita-gb-3d",
     "tid": "VTGB00001",
     "n": "Vita-GB-3D",
@@ -8351,54 +8735,6 @@
         "u": "https://archive.org/download/psvitaalive-otakio/otakio%20v1.1.7.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "sonic-riders",
-    "tid": "SNRD00001",
-    "n": "Sonic Riders",
-    "d": "Unofficial PS Vita port of Sonic Riders (PC 2006).",
-    "ld": "Unofficial PS Vita port of Sonic Riders (PC 2006).",
-    "aids": [
-      "papilenote"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "source-port"
-    ],
-    "v": "1.10",
-    "vd": "2026-12-20",
-    "req": "- libshacccg.suprx\n- About 1.4 GB free on ux0: (when packed with tools/prepare_data.py, down from ~3.07 GB).",
-    "sz": 11010048,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/sonic-riders-ps-vita-port/sonicriders%20v01.10.vpk",
-        "sz": 11010048,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/sonic-riders-ps-vita-port/Game%20Files%20for%20PSVA%20Sonic%20Riders.zip",
-        "sz": 1395864371,
-        "xp": "ux0:data/",
-        "ips": [
-          "sonicriders"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/papilenote/vita-ports/tree/main/Sonic%20Riders"
-      }
-    ],
-    "ic": "https://archive.org/download/sonic-riders-ps-vita-port/icon0.png",
-    "ss": [
-      "https://archive.org/download/sonic-riders-ps-vita-port/shot0.png"
     ]
   },
   {
@@ -11620,10 +11956,10 @@
     "id": "devil-may-cry-3-special-edition-papilenote",
     "tid": "DMCS00003",
     "n": "Devil May Cry 3 Special Edition",
-    "d": "A PS Vita port of the 2006 PC Special Edition by papilenote.",
+    "d": "A PS Vita port of the 2006 PC Special Edition by papileno.",
     "ld": "This is a separate port and installation from Devil May Cry 3 SE (DMC300001). No original game data is included in the VPK.",
     "aids": [
-      "papilenote"
+      "papileno"
     ],
     "cid": "ports",
     "sids": [
@@ -11656,14 +11992,14 @@
       {
         "t": "Repository",
         "n": "GitHub",
-        "u": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
+        "u": "https://github.com/vitarender/Devil-May-Cry-3-PSVita"
       }
     ],
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png",
     "ss": [
       "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/catalog-pic0.jpg"
     ],
-    "su": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
+    "su": "https://github.com/vitarender/Devil-May-Cry-3-PSVita"
   },
   {
     "id": "engram-installer",
@@ -21407,55 +21743,6 @@
     ]
   },
   {
-    "id": "the-simpsons-arcade",
-    "tid": "SMPA00001",
-    "n": "The Simpsons Arcade",
-    "d": "Unofficial PS Vita port of the iOS version of The Simpsons Arcade (EA Mobile).",
-    "ld": "The port is a loader. It runs the game's own iOS ARM code natively on the Vita, with the iOS system parts (Objective-C runtime, Foundation, UIKit, CoreGraphics, OpenGL ES, OpenAL and AudioQueue) replaced by Vita code.",
-    "aids": [
-      "papileno"
-    ],
-    "cid": "ports",
-    "sids": [
-      "platformer",
-      "puzzle",
-      "source-port"
-    ],
-    "v": "1.1",
-    "vd": "2026-11-14",
-    "req": "- kubridge by bythos14\n- libshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.\n- About 130 MB free on ux0: (the .ipa is 51 MB, the game it unpacks 66 MB).",
-    "sz": 1363149,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/the-simpsons-arcade-for-ps-vita/simpsons%20v1.1.vpk",
-        "sz": 1363149,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/the-simpsons-arcade-for-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 53372518,
-        "xp": "ux0:data/",
-        "ips": [
-          "thesimpsonsarcade"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/papilenote/vita-ports/tree/main/The%20Simpsons%20Arcade"
-      }
-    ],
-    "ic": "https://archive.org/download/the-simpsons-arcade-for-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/the-simpsons-arcade-for-ps-vita/shot0.png"
-    ]
-  },
-  {
     "id": "vampire-survivors",
     "tid": "VSPH00001",
     "n": "Vampire Survivors",
@@ -24023,56 +24310,6 @@
     ]
   },
   {
-    "id": "marvel-vs-capcom-2",
-    "tid": "MVSC00001",
-    "n": "Marvel vs Capcom 2",
-    "d": "Unofficial PS Vita port of the iOS version of Marvel vs. Capcom 2: New Age of Heroes (Capcom, 2012).",
-    "ld": "The port is a loader. It runs the game's own iOS ARM code natively on the Vita, with the iOS system parts (Objective-C runtime, Foundation, UIKit, OpenGL ES, OpenAL, threads) replaced by Vita code. No game files are included. You need your own copy of the iOS app (.ipa).",
-    "aids": [
-      "papileno"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fighting",
-      "arcade",
-      "strategy",
-      "source-port"
-    ],
-    "v": "1.2",
-    "vd": "2026-11-05",
-    "req": "- A PS Vita with HENkaku (Ensō or h-encore). A PS TV was not tested.\n- kubridge v0.3.1 or later by bythos14.\n- ibshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.\n- our own iOS .ipa of the game, version 1.00.00 (decrypted).\nAbout 330 MB free on ux0: for the first start (the .ipa and the unpacked game). After the first start the .ipa can be deleted; the unpacked game takes 167 MB.",
-    "sz": 1782579,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/mvc2%20v1.2.vpk",
-        "sz": 1782579,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 176265626,
-        "xp": "ux0:data/",
-        "ips": [
-          "mvc2"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/papilenote/vita-ports/tree/main/Marvel%20VS%20Capcom%202"
-      }
-    ],
-    "ic": "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/shot0.png"
-    ]
-  },
-  {
     "id": "riptide-gp-vita",
     "tid": "PSVRGP001",
     "n": "Riptide GP",
@@ -25574,55 +25811,6 @@
     "ss": [
       "https://archive.org/download/stardew-valley-enhanced-ps-vita/shot0.png",
       "https://archive.org/download/stardew-valley-enhanced-ps-vita/shot1.png"
-    ]
-  },
-  {
-    "id": "djmax-ray",
-    "tid": "DJMR00001",
-    "n": "DJMAX Ray",
-    "d": "Unofficial PS Vita port of the iOS version of DJMAX Ray (Neowiz / Pentavision).",
-    "ld": "The port is a loader. It runs the game's own iOS ARM code natively on the Vita, with the iOS system parts (Objective-C runtime, Foundation, UIKit, CoreGraphics, OpenGL ES, OpenAL, AudioToolbox) replaced by Vita code. No game files are included. You need your own copy of the iOS app (.ipa).",
-    "aids": [
-      "papileno"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rhythm",
-      "simulation",
-      "source-port"
-    ],
-    "v": "1.0",
-    "vd": "2026-10-30",
-    "req": "- kubridge v0.3.1 or later by bythos14\n- libshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.",
-    "sz": 1468006,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/djmax-ray-for-ps-vita/djmaxray%20v1.0.vpk",
-        "sz": 1468006,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/djmax-ray-for-ps-vita/Game%20Files%20for%20PSVA.zip",
-        "sz": 990694605,
-        "xp": "ux0:data/",
-        "ips": [
-          "djmaxray"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Github",
-        "u": "https://github.com/papilenote/vita-ports/tree/main/DJMAX%20Ray"
-      }
-    ],
-    "ic": "https://archive.org/download/djmax-ray-for-ps-vita/icon0.png",
-    "ss": [
-      "https://archive.org/download/djmax-ray-for-ps-vita/shot0.png"
     ]
   },
   {
