@@ -22,7 +22,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-recettear-vsbt00001/recettear%20v1.1.vpk",
       "sz": 2456650,
       "rec": true
     },
@@ -47,12 +47,12 @@
       "u": "https://github.com/Tolstovku/recettear-vita/issues"
     }
   ],
-  "ic": "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/icon0.png",
+  "ic": "https://archive.org/download/psvitaalive-recettear-vsbt00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/shop.png",
-    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/dungeon.png",
-    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/order.png",
-    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/town.png"
+    "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_01.png",
+    "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_02.png",
+    "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_03.png",
+    "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_04.png"
   ],
   "sn": "GitHub",
   "su": "https://github.com/Tolstovku/recettear-vita",
