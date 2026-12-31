@@ -7647,13 +7647,13 @@
     "v": "0.1.2",
     "vd": "2026-12-23",
     "sz": 482692,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0eeeda648d63c9fa9fce93aac2946261694c17e7f8cb665079cf3970044adad2.png",
+    "ic": "https://archive.org/download/psvitaalive-sanitarium-sani00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/17f81dbcf90000ac5dc2f29e05d1a59f135d3651b2512c893182086520464cb4.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/dc89fc1b02ba3d71c1badd4b15c79d7b6116011e5595b5bcd42cb99e3f37bc39.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/fdae9e23eeeede56c0ed0769b70e220af8e2bb0bb161e493c7499dc95265e01a.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0873ebe439abb039840a20a0edfd90856d044e4bbc15780ac523d613f2394ea2.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/a14e4e4ae7f0e0cb8d4cd7af2b97f6ab47590b9f1d6837c3bd6dedca14e16b1b.png"
+      "https://archive.org/download/psvitaalive-sanitarium-sani00001/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-sanitarium-sani00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-sanitarium-sani00001/shot_03.png",
+      "https://archive.org/download/psvitaalive-sanitarium-sani00001/shot_04.png",
+      "https://archive.org/download/psvitaalive-sanitarium-sani00001/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1507251809",
@@ -7668,7 +7668,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/sanitarium/releases/download/v0.1.2/sanitarium-vita-0.1.2.vpk",
+        "u": "https://archive.org/download/psvitaalive-sanitarium-sani00001/sanitarium%20v0.1.2.vpk",
         "rec": true
       }
     ]
