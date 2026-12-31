@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/a14e4e4ae7f0e0cb8d4cd7af2b97f6ab47590b9f1d6837c3bd6dedca14e16b1b.png": "shot_05.png"
   },
   "attempted": [
-    "sanitarium v0.1.2.vpk"
+    "sanitarium v0.1.2.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-31T22:53:10+00:00",
