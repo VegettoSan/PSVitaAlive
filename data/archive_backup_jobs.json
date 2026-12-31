@@ -70,11 +70,11 @@
       "title_id": "VRPS50001",
       "sha256": "44727d86c4e8cf8078f675be173c1fa820095518c633218389ea63eb2e51e357",
       "md5": "a744725b09470dde8b6820f8914fc342",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-31T21:32:14+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-31T21:50:41+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     }
   },
   "superseded": {
