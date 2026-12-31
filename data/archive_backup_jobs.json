@@ -70,11 +70,11 @@
       "title_id": "DQVIN0001",
       "sha256": "1976b9159b3f23cd6f1692a1c2f7e394de206eb6f856826dd1c66c7fc6c8ef33",
       "md5": "999083a1b80ae81b4ebf7515956492b8",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-31T06:45:39+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2026-12-31T07:23:40+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "silent-hill-2": {
       "version": "0.8.1",
