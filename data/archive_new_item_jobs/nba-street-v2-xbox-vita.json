@@ -1,0 +1,68 @@
+{
+  "app_id": "nba-street-v2-xbox-vita",
+  "identifier": "psvitaalive-nba-street-v2-xbox-vita-nbav00002",
+  "source_url": "https://github.com/vitarchy/nba-street-v2-xbox-vita/releases/download/v1.0/nba-street-v2-xbox-vita-1.0.vpk",
+  "files": {
+    "nba-street-v2-xbox-vita v1.0.vpk": {
+      "size": 5781866,
+      "md5": "fc3a92d0ff5036ff3961aa04a910ac60",
+      "sha256": "ea7837bea0a4c018ed1db45e6303c906fa407e7f5d733a22816bc0a853917ba8"
+    },
+    "icon0.png": {
+      "size": 13356,
+      "md5": "0ff8fb4c0a37f1d2bed267561eb451c8",
+      "sha256": "489d9b2273bef92306694069460295e2320b81e2097aa119c1d5d82828ebf63b"
+    },
+    "shot_01.jpg": {
+      "size": 229706,
+      "md5": "a7666fec6e1c551de09378b295b961a7",
+      "sha256": "bb7a8c41077b4e7db7785764030d0d212d00367f948f2665da5274906d515d50"
+    },
+    "shot_02.jpg": {
+      "size": 124914,
+      "md5": "b1e542c0acbd9e1dc3796a33a53fd9c2",
+      "sha256": "0358a4834ddc11bc49de4c977c74a8a1c849123be56a3586cac2a7352309d739"
+    },
+    "shot_03.jpg": {
+      "size": 158096,
+      "md5": "64709a8ab47b3911c0d09eb95e5b3759",
+      "sha256": "dc3cc0a95d307e1b8bd341afe8b859b7f62ec2645a7338a6f24c36b687b45b76"
+    },
+    "shot_04.jpg": {
+      "size": 181365,
+      "md5": "d931f356cc074ac90d83fac05ddf7819",
+      "sha256": "d24fd487769e694ec5b823a598dda24181889c14cb32afbdb9238b8b84beef07"
+    },
+    "SOURCES.txt": {
+      "size": 1258,
+      "md5": "8c0be58180e1ed3612d3028bdb966c9c",
+      "sha256": "9d7d5b60c43312cce33578f0c33ae916b3432909450b486e3feeebdee7b7bc2f"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/489d9b2273bef92306694069460295e2320b81e2097aa119c1d5d82828ebf63b.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/bb7a8c41077b4e7db7785764030d0d212d00367f948f2665da5274906d515d50.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/0358a4834ddc11bc49de4c977c74a8a1c849123be56a3586cac2a7352309d739.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/dc3cc0a95d307e1b8bd341afe8b859b7f62ec2645a7338a6f24c36b687b45b76.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/d24fd487769e694ec5b823a598dda24181889c14cb32afbdb9238b8b84beef07.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "nba-street-v2-xbox-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-31T01:08:31+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "NBAV00002",
+    "name": "NBA Street Vol. 2",
+    "search_title": "NBA Street Vol. 2",
+    "version": "1.0",
+    "repo": "vitarchy/nba-street-v2-xbox-vita",
+    "tag": "v1.0",
+    "asset": "nba-street-v2-xbox-vita-1.0.vpk",
+    "url": "https://github.com/vitarchy/nba-street-v2-xbox-vita/releases/download/v1.0/nba-street-v2-xbox-vita-1.0.vpk",
+    "size": 5781866,
+    "sha256": "ea7837bea0a4c018ed1db45e6303c906fa407e7f5d733a22816bc0a853917ba8",
+    "creator": "vitarchy"
+  }
+}
