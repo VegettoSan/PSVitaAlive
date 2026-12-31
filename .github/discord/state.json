@@ -1102,7 +1102,7 @@
       "version": "v.1.0"
     },
     "DJMR00001": {
-      "version": "1.0"
+      "version": "01.10"
     },
     "DKAS00000": {
       "version": "v.1.01"
@@ -1701,6 +1701,9 @@
     "GFPGM00AC": {
       "version": "v.1"
     },
+    "GGX200001": {
+      "version": "01.00"
+    },
     "GHOS70000": {
       "version": "b27"
     },
@@ -2226,6 +2229,9 @@
     "KNIF00541": {
       "version": "0.16"
     },
+    "KOF020001": {
+      "version": "01.00"
+    },
     "KOFA00001": {
       "version": "1.0.1"
     },
@@ -2662,7 +2668,7 @@
       "version": "v.1.4"
     },
     "MVSC00001": {
-      "version": "1.2"
+      "version": "01.40"
     },
     "MXVA00001": {
       "version": "1.0"
@@ -4072,7 +4078,7 @@
       "version": "v.3.9.6"
     },
     "SMPA00001": {
-      "version": "1.1"
+      "version": "01.20"
     },
     "SMRR00001": {
       "version": "0.1.0-alpha"
@@ -4111,7 +4117,7 @@
       "version": "v.1.2.0"
     },
     "SNRD00001": {
-      "version": "1.10"
+      "version": "01.10"
     },
     "SNTA00001": {
       "version": "1.02"
@@ -4632,6 +4638,9 @@
     "UNCV00001": {
       "version": "0.1"
     },
+    "UNPK00001": {
+      "version": "01.00"
+    },
     "UNREALT99": {
       "version": "v.0.8"
     },
@@ -4997,6 +5006,9 @@
     },
     "VRST00001": {
       "version": "v.0.10"
+    },
+    "VSBT00001": {
+      "version": "1.1"
     },
     "VSCU00001": {
       "version": "2026.4.0"
