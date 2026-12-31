@@ -852,6 +852,9 @@
     "CLIVE1001": {
       "version": "v.1.0"
     },
+    "CLKW00002": {
+      "version": "beta-1"
+    },
     "CLON00001": {
       "version": "v.1.1"
     },
@@ -878,6 +881,9 @@
     },
     "CONNECT04": {
       "version": "v.1.0"
+    },
+    "CONR00001": {
+      "version": "30h"
     },
     "CONSOLEID": {
       "version": "1.01"
@@ -5057,6 +5063,9 @@
     },
     "VTBK00001": {
       "version": "1.05"
+    },
+    "VTBR00001": {
+      "version": "0.18"
     },
     "VTBX00001": {
       "version": "03.10"
