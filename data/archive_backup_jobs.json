@@ -150,6 +150,21 @@
       "sha256": "c7203c7d65f51c6839f210bc06748d7e2ec65c23cd437e2d5128aea1fc776baa",
       "md5": "8c3f82a01d6c8437611f5ff078767d8e",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-31T00:05:20+00:00"
+    },
+    "punisher-vita": {
+      "version": "0.8.1",
+      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.1/punisher.vpk",
+      "archive_identifier": "psvitaalive-punisher-vita-punr00001",
+      "filename": "punisher-vita v0.8.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T00:05:38+00:00",
+      "size_bytes": 11203596,
+      "title_id": "PUNR00001",
+      "sha256": "1cbf67bb9472546483c3adc104c7c1fc169afaa8d8da9526d5f0162394f10ee9",
+      "md5": "d6821cee18d2ca1044381a5da1b13d18",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -612,22 +627,6 @@
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
     },
     {
-      "app_id": "phantasy-star-zero",
-      "version": "0.10.0",
-      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-30T23:48:21+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-iv",
-      "version": "00.35",
-      "source_url": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.35/smt4_iv_00.35.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-30T23:48:21+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "punisher-vita",
       "version": "0.8.1",
       "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.1/punisher.vpk",
@@ -658,6 +657,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-31T00:02:23+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "phantasy-star-zero",
+      "version": "0.10.0",
+      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
+      "queued_at": "2026-12-30T23:48:21+00:00",
+      "last_deferred_at": "2026-12-31T00:05:20+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
