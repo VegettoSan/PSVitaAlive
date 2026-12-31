@@ -12,7 +12,7 @@
     "client",
     "social-networks"
   ],
-  "v": "0.4.1",
+  "v": "0.5.0",
   "vd": "2026-12-29",
   "req": "Enough space to install and cache media along with an internet connection.",
   "sz": 5242880,
@@ -21,8 +21,8 @@
     {
       "t": "Download",
       "n": "v0.4.1",
-      "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5sja6irhv27",
-      "sz": 5138022,
+      "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5xsssja3bmi",
+      "sz": 4508877,
       "rec": true
     }
   ],
@@ -35,5 +35,5 @@
   "sn": "Tangled",
   "su": "https://tangled.org/kandake.africa/Hemaris",
   "rp": "https://tangled.org/kandake.africa/Hemaris/tags",
-  "cl": "Performance:\n- Load the members of a large space with shorter stalls: the list updates after the first page and once at the end, not after every page\n- Keep network handling short: members are regrouped outside it, and answers are taken one at a time\n- Regroup members faster when someone comes online or goes offline, and spread the work over two frames\n\nChanged:\n- In spaces of more than 100 members, nicknames and role colours beyond the first 100 members show once the whole list has loaded"
+  "cl": "Performance:\n- Reduce binary size by ~26%\n- Cut idle CPU work across every frame\n- Speed up startup by loading saved preferences alongside session resume, caching settings reads in memory, and deferring emoji index and keyboard layout setup until needed\n- Virtualise the Servers, Channels, and Threads lists in large Spaces, and unmount the channel sidebar while folded\n- Improve scrolling and jump-to-message speed\n- Open threads directly without fetching the parent channel first, prioritise the active channel on reconnect, and batch live online/offline presence updates\n- Keep the two most recently visited Spaces in memory and prune stale offline presence entries\n- Prioritise interactive requests ahead of image/blob uploads, reuse cached thumbnails while full-screen images load, and move Vita log writes onto a background thread\n- Speed up typing and editing with windowed multi-line text fields, faster cursor positioning, and on-demand on-screen keyboard setup\n\nChat & navigation:\n- Show a \"No readable channels\" state when a Space has no accessible channels instead of an empty message area\n- Update mention counts immediately from live notifications\n\nBug fixes:\n- Respect Data Saver (\"Tap to load media\") when stepping through sibling images in the full-screen viewer\n- Preserve failed-image retry delays when scrolling past thumbnails, and avoid repeatedly retrying unsupported Space host endpoints\n- Recover cleanly when thread or unread fetches fail independently, and reset realtime and composer state cleanly on sign-out\n- Fix a potential Vita crash when handling large binary buffers under low memory\n- Coalesce keyboard and input preference writes alongside other settings"
 }
