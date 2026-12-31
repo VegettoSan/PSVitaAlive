@@ -137,6 +137,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T23:48:21+00:00"
+    },
+    "phantasy-star-zero": {
+      "version": "0.10.0",
+      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
+      "archive_identifier": "psvitaalive-phantasy-star-zero",
+      "filename": "phantasy-star-zero v0.10.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T00:03:57+00:00",
+      "size_bytes": 4628671,
+      "title_id": "PSZD00001",
+      "sha256": "c7203c7d65f51c6839f210bc06748d7e2ec65c23cd437e2d5128aea1fc776baa",
+      "md5": "8c3f82a01d6c8437611f5ff078767d8e",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -596,14 +610,6 @@
       "queued_at": "2026-12-30T23:48:21+00:00",
       "last_deferred_at": "2026-12-30T23:48:21+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "bubblix-manager",
-      "version": "1.03",
-      "source_url": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.03/BubblixManager.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-30T23:48:21+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "phantasy-star-zero",
