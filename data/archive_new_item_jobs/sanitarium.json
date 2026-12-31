@@ -1,0 +1,74 @@
+{
+  "app_id": "sanitarium",
+  "identifier": "psvitaalive-sanitarium-sani00001",
+  "source_url": "https://github.com/xesf/sanitarium/releases/download/v0.1.2/sanitarium-vita-0.1.2.vpk",
+  "files": {
+    "sanitarium v0.1.2.vpk": {
+      "size": 482692,
+      "md5": "f364395f50ad38efa24b80e3e8a347a5",
+      "sha256": "63a4599299731ddf836389f88decd657e7cbef8db8ae3645120a45333dcfabd6"
+    },
+    "icon0.png": {
+      "size": 8404,
+      "md5": "c58103541cb8187cf4dacc69ab9199b6",
+      "sha256": "0eeeda648d63c9fa9fce93aac2946261694c17e7f8cb665079cf3970044adad2"
+    },
+    "shot_01.jpg": {
+      "size": 203497,
+      "md5": "401d3c82983d0a8b7433978e0bce079c",
+      "sha256": "17f81dbcf90000ac5dc2f29e05d1a59f135d3651b2512c893182086520464cb4"
+    },
+    "shot_02.png": {
+      "size": 130215,
+      "md5": "93925781e5a6d7c13844ada518212284",
+      "sha256": "dc89fc1b02ba3d71c1badd4b15c79d7b6116011e5595b5bcd42cb99e3f37bc39"
+    },
+    "shot_03.png": {
+      "size": 216962,
+      "md5": "7b9042a8aa455a677a8bef047d7bf80e",
+      "sha256": "fdae9e23eeeede56c0ed0769b70e220af8e2bb0bb161e493c7499dc95265e01a"
+    },
+    "shot_04.png": {
+      "size": 92482,
+      "md5": "5cf043e65008c2ffd5d1c110e4265c0d",
+      "sha256": "0873ebe439abb039840a20a0edfd90856d044e4bbc15780ac523d613f2394ea2"
+    },
+    "shot_05.png": {
+      "size": 637293,
+      "md5": "024743a6485e1efb686b9df87a339336",
+      "sha256": "a14e4e4ae7f0e0cb8d4cd7af2b97f6ab47590b9f1d6837c3bd6dedca14e16b1b"
+    },
+    "SOURCES.txt": {
+      "size": 1297,
+      "md5": "a0784b5d271002efb3f16bffb05558c8",
+      "sha256": "4948e2e2df12b7a3fb01d0eac9eaf5a8d9717cd610579e0c35577dcd07b577fa"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0eeeda648d63c9fa9fce93aac2946261694c17e7f8cb665079cf3970044adad2.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/17f81dbcf90000ac5dc2f29e05d1a59f135d3651b2512c893182086520464cb4.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/dc89fc1b02ba3d71c1badd4b15c79d7b6116011e5595b5bcd42cb99e3f37bc39.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/fdae9e23eeeede56c0ed0769b70e220af8e2bb0bb161e493c7499dc95265e01a.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0873ebe439abb039840a20a0edfd90856d044e4bbc15780ac523d613f2394ea2.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/a14e4e4ae7f0e0cb8d4cd7af2b97f6ab47590b9f1d6837c3bd6dedca14e16b1b.png": "shot_05.png"
+  },
+  "attempted": [
+    "sanitarium v0.1.2.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-31T22:53:10+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SANI00001",
+    "name": "Sanitarium",
+    "search_title": "Sanitarium",
+    "version": "0.1.2",
+    "repo": "xesf/sanitarium",
+    "tag": "v0.1.2",
+    "asset": "sanitarium-vita-0.1.2.vpk",
+    "url": "https://github.com/xesf/sanitarium/releases/download/v0.1.2/sanitarium-vita-0.1.2.vpk",
+    "size": 482692,
+    "sha256": "63a4599299731ddf836389f88decd657e7cbef8db8ae3645120a45333dcfabd6",
+    "creator": "xesf"
+  }
+}
