@@ -104,24 +104,11 @@
       "title_id": "VRPS50001",
       "sha256": "44727d86c4e8cf8078f675be173c1fa820095518c633218389ea63eb2e51e357",
       "md5": "a744725b09470dde8b6820f8914fc342",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-30T23:48:21+00:00"
-    },
-    "phantasy-star-zero": {
-      "version": "0.10.0",
-      "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
-      "archive_identifier": "psvitaalive-phantasy-star-zero",
-      "filename": "phantasy-star-zero v0.10.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-31T00:03:57+00:00",
-      "size_bytes": 4628671,
-      "title_id": "PSZD00001",
-      "sha256": "c7203c7d65f51c6839f210bc06748d7e2ec65c23cd437e2d5128aea1fc776baa",
-      "md5": "8c3f82a01d6c8437611f5ff078767d8e",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-31T00:05:20+00:00"
+      "last_checked_at": "2026-12-31T06:43:32+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     },
     "retrovault-vita": {
       "version": "2.24",
@@ -588,14 +575,6 @@
   },
   "deferred": [
     {
-      "app_id": "vitarps5",
-      "version": "4.2.3-beta.2",
-      "source_url": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-31T00:16:28+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "phantasy-star-zero",
       "version": "0.10.0",
       "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
@@ -628,14 +607,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-31T01:04:27+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "soundshaper",
       "version": "2.1",
       "source_url": "https://github.com/nyirsh/soundshaper/releases/download/2.1/soundshaper.vpk",
@@ -649,6 +620,22 @@
       "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.3/NFSCVita.vpk",
       "queued_at": "2026-12-31T06:28:26+00:00",
       "last_deferred_at": "2026-12-31T06:28:26+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-31T06:41:43+00:00",
+      "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "vitarps5",
+      "version": "4.2.3-beta.2",
+      "source_url": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
+      "queued_at": "2026-12-30T23:48:21+00:00",
+      "last_deferred_at": "2026-12-31T06:43:32+00:00",
       "last_status": "VERIFYING"
     }
   ]
