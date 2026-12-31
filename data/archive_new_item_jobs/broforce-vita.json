@@ -1,0 +1,74 @@
+{
+  "app_id": "broforce-vita",
+  "identifier": "psvitaalive-broforce-vita-brof00001",
+  "source_url": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.1/broforce.vpk",
+  "files": {
+    "broforce-vita v1.0.1.vpk": {
+      "size": 4125635,
+      "md5": "ebf68c9a122ed3eaba22817433512bb7",
+      "sha256": "1391d8bd2ab9cf35d83441c81ecd20bc811bb4956018368d33292e919b74df15"
+    },
+    "icon0.png": {
+      "size": 12955,
+      "md5": "18b50a00bea7e701331a50a08d857a8e",
+      "sha256": "f411c9a01649da35a531b46ccd70cd52ccdcffd9c0380ceb00d7e3baa738bd7e"
+    },
+    "shot_01.png": {
+      "size": 45034,
+      "md5": "f62f916117c9480c6adefecf1416a83a",
+      "sha256": "12a241ef41f249b4ff48025cad89485abd836825ce6f2f0939070ad8dd93ad72"
+    },
+    "shot_02.png": {
+      "size": 86321,
+      "md5": "233a7a7bc1cb0e62d83e2c853908d16b",
+      "sha256": "2a19ea9022dd06a5beb488e30419c7cb3c2f979ee24477ed86aa4fab9325d161"
+    },
+    "shot_03.png": {
+      "size": 78313,
+      "md5": "b6f4a3a43810b72878991de2e6c59ba4",
+      "sha256": "1889016758f4832c82930c758cd4370e558065a649962451a38b0fff2556ac78"
+    },
+    "shot_04.png": {
+      "size": 75942,
+      "md5": "d5218bc0c2c78c6c2af7ae91562e44d3",
+      "sha256": "4d16dbbcbc615181b0244d2a8b65fa995529dddb7fb46d5de0e3a1239f465bda"
+    },
+    "shot_05.png": {
+      "size": 83243,
+      "md5": "164be290c60f03f4fd8624d34ab681ed",
+      "sha256": "9d9dd0acaf4fb53e418b3fbbc6b59d93958c7dfb062b1915f0839373e2542608"
+    },
+    "SOURCES.txt": {
+      "size": 1325,
+      "md5": "744354c1de045b7038e0247842483785",
+      "sha256": "3b4018bbb41d6a5a60dd297c09f1006ec0585cef384e9dd4db2037abc80f046e"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/f411c9a01649da35a531b46ccd70cd52ccdcffd9c0380ceb00d7e3baa738bd7e.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/12a241ef41f249b4ff48025cad89485abd836825ce6f2f0939070ad8dd93ad72.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/2a19ea9022dd06a5beb488e30419c7cb3c2f979ee24477ed86aa4fab9325d161.png": "shot_02.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/1889016758f4832c82930c758cd4370e558065a649962451a38b0fff2556ac78.png": "shot_03.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/4d16dbbcbc615181b0244d2a8b65fa995529dddb7fb46d5de0e3a1239f465bda.png": "shot_04.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/9d9dd0acaf4fb53e418b3fbbc6b59d93958c7dfb062b1915f0839373e2542608.png": "shot_05.png"
+  },
+  "attempted": [
+    "broforce-vita v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-31T22:57:45+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "BROF00001",
+    "name": "Broforce",
+    "search_title": "Broforce",
+    "version": "1.0.1",
+    "repo": "kygol304/broforce-vita",
+    "tag": "v1.0.1",
+    "asset": "broforce.vpk",
+    "url": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.1/broforce.vpk",
+    "size": 4125635,
+    "sha256": "1391d8bd2ab9cf35d83441c81ecd20bc811bb4956018368d33292e919b74df15",
+    "creator": "kygol304"
+  }
+}
