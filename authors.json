@@ -8076,6 +8076,26 @@
     "ic": "https://avatars.githubusercontent.com/u/60403424?v=4"
   },
   {
+    "id": "marcolaux",
+    "n": "marcolaux",
+    "av": "https://github.com/marcolaux.png",
+    "b": "",
+    "l": [
+      {
+        "t": "GitHub",
+        "n": "GitHub",
+        "u": "https://github.com/marcolaux",
+        "rec": true
+      },
+      {
+        "t": "Web",
+        "n": "OpenFUEL Website",
+        "u": "https://marcolaux.github.io/openfuel/"
+      }
+    ],
+    "ic": "https://github.com/marcolaux.png"
+  },
+  {
     "id": "mariana-domingos",
     "n": "Mariana Domingos",
     "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",

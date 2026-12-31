@@ -31,7 +31,8 @@
       "t": "Download",
       "n": "VPK (with procedural music)",
       "u": "https://github.com/marcolaux/openfuel/releases/download/1.0.1/openfuel-vita-1.0.1-with-music.vpk",
-      "sz": 350560510
+      "sz": 350560510,
+      "rec": false
     },
     {
       "t": "Game Files",

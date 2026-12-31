@@ -300,6 +300,85 @@
     ]
   },
   {
+    "id": "openfuel",
+    "tid": "FUELIG001",
+    "n": "OpenFUEL",
+    "d": "Open-source native PS Vita reimplementation of FUEL (2009), the open-world off-road racing game.",
+    "ld": "OpenFUEL is an open-source native reimplementation of FUEL (Asobo Studio / Codemasters, 2009) for the PlayStation Vita.\n\nWHAT WORKS\n- The whole open world streamed from the PC game files, with day and night, rain, snow, storms and lightning\n- Career races, challenges and free ride against computer drivers, with the game's vehicles, handling and visible damage (no online play)\n- The game's menus, Bink intro/zone films, localised texts and trophies\n- Music: original PC music (default), procedural music written for this port (included in the larger VPK), or your own audio files (MP3, AAC, M4A, OGG, OPUS, FLAC, WAV)\n- Targets 30 FPS (29.8 FPS average across all 72 career races measured on a real PS Vita), with Quality and Performance display modes\n- Precompiled shader programs are bundled in the VPK so libshacccg.suprx is not needed for the tested PC edition\n\nTWO VPK OPTIONS\n- VPK (10 MB): everything except the optional procedural music\n- VPK (with procedural music) (350 MB): the same program plus the CC0 procedural free-ride and race music packs\n\nPLEASE KNOW\n- PC saves cannot be used; you start a new save on the Vita\n\nUnofficial fan project, not affiliated with Asobo Studio, Codemasters or Sony.",
+    "aids": [
+      "marcolaux"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing",
+      "open-world",
+      "source-port"
+    ],
+    "v": "1.0.1",
+    "vd": "2026-12-31",
+    "cl": "1.0.1:\n- Fixed collision on the ramps and scenery of the first career race and similar objects in other career races.\n- Added L + START to change the camera view and updated the in-game controls diagram.",
+    "req": "- Game Files extracted to ux0:data/FUEL/ (or copy your own PC FUEL installation to ux0:data/fuel/).\n- About 4.5 GB free on ux0: (5.3 GB for the version with procedural music; extra space needed during ZIP extraction).\n- No extra plugins or libshacccg.suprx required for the tested PC edition (precompiled shaders are bundled in the VPK).",
+    "sz": 10069412,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/marcolaux/openfuel/releases/download/1.0.1/openfuel-vita-1.0.1.vpk",
+        "sz": 10069412,
+        "rec": true
+      },
+      {
+        "t": "Download",
+        "n": "VPK (with procedural music)",
+        "u": "https://github.com/marcolaux/openfuel/releases/download/1.0.1/openfuel-vita-1.0.1-with-music.vpk",
+        "sz": 350560510,
+        "rec": false
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/fuel_2009/FUEL.zip",
+        "sz": 3671804712,
+        "xp": "ux0:data/",
+        "ips": [
+          "FUEL"
+        ]
+      },
+      {
+        "t": "Official Website",
+        "n": "Website",
+        "u": "https://marcolaux.github.io/openfuel/"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/marcolaux/openfuel/blob/main/docs/INSTALL.md"
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/marcolaux/openfuel"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/marcolaux/openfuel/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/marcolaux/openfuel/main/data/livearea/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/race-desert.jpg",
+      "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/race-dusk.jpg",
+      "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/race-forest.jpg",
+      "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/night.jpg",
+      "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/map.jpg"
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/marcolaux/openfuel",
+    "rp": "https://github.com/marcolaux/openfuel/releases/tag/1.0.1"
+  },
+  {
     "id": "shin-megami-tensei-iv",
     "tid": "SMTV00004",
     "n": "Shin Megami Tensei IV",
@@ -386,6 +465,55 @@
         "u": "https://archive.org/download/psvitaalive-soundshaper/soundshaper%20v2.1.vpk",
         "rec": true
       }
+    ]
+  },
+  {
+    "id": "sw-racer-vita",
+    "tid": "BYTS00001",
+    "n": "Star Wars Episode I: Racer",
+    "d": "Unofficial PS Vita port of the GOG PC version with full widescreen at 960x544 and usually 48-58 fps in races. No game files or VPK included; build the VPK yourself from your own copy.",
+    "ld": "Unofficial PS Vita port of the Windows PC version of Star Wars Episode I: Racer (1999). It runs the original game executable from your own GOG copy.\n\n- Fully playable single player with full widescreen at 960x544 and the full draw distance of the PC version.\n- 48-58 fps on average on all 25 tracks on a Vita at maximum clocks with PSVshell (500 MHz CPU), for example about 58 fps on Boonta Training Course and 51 fps on Spice Mine Run.\n- Not a source port: most of the game code is statically recompiled from x86 to ARM ahead of time, the rest runs in an x86 emulator (Unicorn), and the most expensive paths (transforms, lighting, clipping, collision, drawing) are rewritten natively for the Vita.\n- DirectDraw, Direct3D and DirectSound reimplemented on top of vitaGL. Game logic, 3D scene, rendering and helper work run on separate CPU cores.\n\nBETA (0.9.0-beta.4): some screens outside races are still slow and a few graphics bugs are known, see Known issues in the README. Multiplayer is not supported.\n\nNO GAME FILES OR VPK ARE INCLUDED. The VPK contains code translated from the game's executable, so it is not distributed. Build your own VPK from your own copy of the game with one command, release/build_all.sh (Docker on macOS, Linux or Windows with WSL 2). On Windows, a double click on Build-on-Windows.cmd from the release page sets up everything. It finds the game, builds the VPK and prepares the SW_RACER folder for ux0:data/. The listed size is the size of the built VPK; the game data needs about 500 MB more.\n\nMade with AI coding assistants (OpenAI Codex, then Claude by Anthropic). The maintainer directed the work and tested it on real PS Vita hardware.",
+    "aids": [
+      "bytesilence"
+    ],
+    "cid": "ports",
+    "sids": [
+      "racing"
+    ],
+    "v": "0.9.0-beta.4",
+    "vd": "2026-12-31",
+    "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō) with VitaShell; tested on PS Vita 1000 and 2000, PS TV not tested yet\n- ur0:data/libshacccg.suprx (extract with ShaRKBR33D)\n- About 550 MB free on ux0:\n- Recommended: PSVshell at maximum clocks (500 MHz CPU, 222 MHz GPU and bus, 166 MHz XBAR; profile included) and CapUnlocker\n- Your own copy of STAR WARS Episode I Racer from GOG, build 51219387389185305 (offline installer 1.0 hotfix3 (20791))\n- A PC with Docker (at least 4 GB of memory for containers); tested on macOS and Windows 10 with WSL 2\n- Game data, saves and logs are stored in ux0:data/SW_RACER/",
+    "sz": 12349523,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/bytesilence/sw-racer-vita"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.4"
+      },
+      {
+        "t": "Documentation",
+        "n": "Build Guide",
+        "u": "https://github.com/bytesilence/sw-racer-vita#building-the-vpk"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/bytesilence/sw-racer-vita/issues"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png",
+    "cl": "0.9.0-beta.4: Much faster races (48-58 fps on average on all 25 tracks), less stutter, many graphics fixes, intro videos play while the game loads, building on Windows with a double click.\n0.9.0-beta.3: Fixes a rare crash at the start of a race, please update.\n0.9.0-beta.2: Much faster loading (main menu 16 s to 3 s, tracks 13 s to 4 s), faster menus and races, one-command build, smaller VPK.\n0.9.0-beta.1: First public beta. Full single player, widescreen 960x544, about 30-40 fps in races.",
+    "sn": "GitHub",
+    "su": "https://github.com/bytesilence/sw-racer-vita",
+    "rp": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.4",
+    "ss": [
+      "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png"
     ]
   },
   {
@@ -2272,7 +2400,7 @@
       "client",
       "social-networks"
     ],
-    "v": "0.4.1",
+    "v": "0.5.0",
     "vd": "2026-12-29",
     "req": "Enough space to install and cache media along with an internet connection.",
     "sz": 5242880,
@@ -2281,8 +2409,8 @@
       {
         "t": "Download",
         "n": "v0.4.1",
-        "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5sja6irhv27",
-        "sz": 5138022,
+        "u": "https://tangled.org/kandake.africa/Hemaris/artifacts/3n5xsssja3bmi",
+        "sz": 4508877,
         "rec": true
       }
     ],
@@ -2295,7 +2423,7 @@
     "sn": "Tangled",
     "su": "https://tangled.org/kandake.africa/Hemaris",
     "rp": "https://tangled.org/kandake.africa/Hemaris/tags",
-    "cl": "Performance:\n- Load the members of a large space with shorter stalls: the list updates after the first page and once at the end, not after every page\n- Keep network handling short: members are regrouped outside it, and answers are taken one at a time\n- Regroup members faster when someone comes online or goes offline, and spread the work over two frames\n\nChanged:\n- In spaces of more than 100 members, nicknames and role colours beyond the first 100 members show once the whole list has loaded"
+    "cl": "Performance:\n- Reduce binary size by ~26%\n- Cut idle CPU work across every frame\n- Speed up startup by loading saved preferences alongside session resume, caching settings reads in memory, and deferring emoji index and keyboard layout setup until needed\n- Virtualise the Servers, Channels, and Threads lists in large Spaces, and unmount the channel sidebar while folded\n- Improve scrolling and jump-to-message speed\n- Open threads directly without fetching the parent channel first, prioritise the active channel on reconnect, and batch live online/offline presence updates\n- Keep the two most recently visited Spaces in memory and prune stale offline presence entries\n- Prioritise interactive requests ahead of image/blob uploads, reuse cached thumbnails while full-screen images load, and move Vita log writes onto a background thread\n- Speed up typing and editing with windowed multi-line text fields, faster cursor positioning, and on-demand on-screen keyboard setup\n\nChat & navigation:\n- Show a \"No readable channels\" state when a Space has no accessible channels instead of an empty message area\n- Update mention counts immediately from live notifications\n\nBug fixes:\n- Respect Data Saver (\"Tap to load media\") when stepping through sibling images in the full-screen viewer\n- Preserve failed-image retry delays when scrolling past thumbnails, and avoid repeatedly retrying unsupported Space host endpoints\n- Recover cleanly when thread or unread fetches fail independently, and reset realtime and composer state cleanly on sign-out\n- Fix a potential Vita crash when handling large binary buffers under low memory\n- Coalesce keyboard and input preference writes alongside other settings"
   },
   {
     "id": "hl2-the-orange-box",
@@ -2967,7 +3095,7 @@
       {
         "t": "Game Files",
         "n": "Game Files",
-        "u": "https://archive.org/download/extreme-racers_202612/extreme_racers.exe",
+        "u": "https://archive.org/download/extreme_racers_202612/extreme_racers.zip",
         "sz": 41751216,
         "xp": "ux0:data/ExtremeRacers/",
         "ips": [
@@ -3399,55 +3527,6 @@
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/cop-chase.jpg",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/england.jpg",
       "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_b0ff60cb8eef35ac1d15e9c16c28b7e433feb8435e55842000d6f46f8eeec83a.jpg"
-    ]
-  },
-  {
-    "id": "sw-racer-vita",
-    "tid": "BYTS00001",
-    "n": "Star Wars Episode I: Racer",
-    "d": "Unofficial PS Vita port of the GOG PC version with full widescreen at 960x544 and about 30-40 fps in races. No game files or VPK included; build the VPK yourself from your own copy.",
-    "ld": "Unofficial PS Vita port of the Windows PC version of Star Wars Episode I: Racer (1999). It runs the original game executable from your own GOG copy.\n\n- Fully playable single player with full widescreen at 960x544 and the full draw distance of the PC version.\n- About 30-40 fps in races on a Vita at maximum clocks with PSVshell (500 MHz CPU), for example about 42 fps on Boonta Training Course and 35 fps on Spice Mine Run.\n- Not a source port: most of the game code is statically recompiled from x86 to ARM ahead of time, the rest runs in an x86 emulator (Unicorn), and the most expensive paths (transforms, lighting, clipping, collision, drawing) are rewritten natively for the Vita.\n- DirectDraw, Direct3D and DirectSound reimplemented on top of vitaGL. Game logic, 3D scene, rendering and helper work run on separate CPU cores.\n\nBETA (0.9.0-beta.3): some screens outside races are still slow and a few graphics bugs are known, see Known issues in the README. Multiplayer is not supported.\n\nNO GAME FILES OR VPK ARE INCLUDED. The VPK contains code translated from the game's executable, so it is not distributed. Build your own VPK from your own copy of the game with one command, release/build_all.sh (Docker on macOS, Linux or Windows with WSL 2). It finds the game, builds the VPK and prepares the SW_RACER folder for ux0:data/. The listed size is the size of the built VPK; the game data needs about 500 MB more.\n\nMade with AI coding assistants (OpenAI Codex, then Claude by Anthropic). The maintainer directed the work and tested it on real PS Vita hardware.",
-    "aids": [
-      "bytesilence"
-    ],
-    "cid": "ports",
-    "sids": [
-      "racing"
-    ],
-    "v": "0.9.0-beta.3",
-    "vd": "2026-12-28",
-    "req": "- Homebrew-enabled PS Vita (HENkaku / Ensō) with VitaShell; tested on PS Vita 1000 and 2000, PS TV not tested yet\n- ur0:data/libshacccg.suprx (extract with ShaRKBR33D)\n- About 550 MB free on ux0:\n- Recommended: PSVshell at maximum clocks (500 MHz CPU, 222 MHz GPU and bus, 166 MHz XBAR; profile included) and CapUnlocker\n- Your own copy of STAR WARS Episode I Racer from GOG, build 51219387389185305 (offline installer 1.0 hotfix3 (20791))\n- A PC with Docker (at least 4 GB of memory for containers); tested on macOS and Windows 10 with WSL 2\n- Game data, saves and logs are stored in ux0:data/SW_RACER/",
-    "sz": 12253173,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/bytesilence/sw-racer-vita"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.3"
-      },
-      {
-        "t": "Documentation",
-        "n": "Build Guide",
-        "u": "https://github.com/bytesilence/sw-racer-vita#building-the-vpk"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/bytesilence/sw-racer-vita/issues"
-      }
-    ],
-    "ic": "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png",
-    "cl": "0.9.0-beta.3: Fixes a rare crash at the start of a race, please update.\n0.9.0-beta.2: Much faster loading (main menu 16 s to 3 s, tracks 13 s to 4 s), faster menus and races, one-command build, smaller VPK.\n0.9.0-beta.1: First public beta. Full single player, widescreen 960x544, about 30-40 fps in races.",
-    "sn": "GitHub",
-    "su": "https://github.com/bytesilence/sw-racer-vita",
-    "rp": "https://github.com/bytesilence/sw-racer-vita/releases/tag/v0.9.0-beta.3",
-    "ss": [
-      "https://raw.githubusercontent.com/bytesilence/sw-racer-vita/main/release/artwork/icon-512.png"
     ]
   },
   {
