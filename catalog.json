@@ -1,5 +1,67 @@
 [
   {
+    "id": "pokemon-platinum-vita",
+    "tid": "PKMNPT001",
+    "n": "Pokemon Platinum",
+    "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon Platinum.",
+    "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon Platinum (PKMNPT001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores, LiveArea dynamic language switching (EN/DE/FR/ES/IT; CPUE USA Rev 1 for EN), Fulldex pause menu, RetroAchievements, Action Replay cheats, Display filters, and 60 FPS Companion HUD.",
+    "aids": [
+      "arfatnaik0"
+    ],
+    "cid": "ports",
+    "sids": [
+      "adventure",
+      "rpg"
+    ],
+    "v": "1.0.0",
+    "vd": "2027-01-01",
+    "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNPT/",
+    "sz": 107975375,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-Platinum-v1.0.0.vpk",
+        "sz": 107975375,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/pkm-plat/PKMNPT-data-v1.0.0.zip",
+        "sz": 254790998,
+        "xp": "ux0:data/",
+        "ips": [
+          "PKMNPT"
+        ]
+      },
+      {
+        "t": "Plugin",
+        "n": "CapUnlocker 1.4 (Recommended)",
+        "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
+        "sz": 5256,
+        "xp": "ur0:tai/",
+        "sec": "*KERNEL",
+        "ln": "ur0:tai/CapUnlocker.skprx",
+        "rq": false
+      },
+      {
+        "t": "Repository",
+        "n": "Source",
+        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+      }
+    ],
+    "ic": "https://archive.org/download/icon0_20261231_2149/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-LiveArea.png",
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-Twinleaf.png",
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-Menu.png",
+      "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-Languages.png"
+    ],
+    "dsz": 254790998
+  },
+  {
     "id": "devilutionx",
     "tid": "DVLX00001",
     "n": "devilutionX",
@@ -1383,13 +1445,13 @@
     "v": "beta-1",
     "vd": "2026-12-31",
     "sz": 1252197,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/a9bb444c2bd7e92bcaf20f4fbc6a93c438b9ab88fcd67dc4d3ef9464fc7590ee.png",
+    "ic": "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/21aedf649e864d08ea98cbeeff816adf1c73cec77ab2bc34183b50365e87f39d.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/8f1e5d8e54f24ca0d4f4d15ae31d06ffa67e3abb0e8a4ea4f1c709637b8cd43c.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/745d22f9023454e31f79a1bff148b7b7f66a0e25831357256ea85cd128d01b24.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/842696c04e37f7a2449a8741af53ead912a1a828c10ef0cc2bfe06e2207bbe27.jpg",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/98874d6f525cc45176a2ebdfd5fec3143a51760c606ca76eac7615d230a4d75b.png"
+      "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_01.jpg",
+      "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_02.jpg",
+      "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_03.jpg",
+      "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_04.jpg",
+      "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1519346664",
@@ -1404,7 +1466,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/leshamalow/yokai-watch-2-vita/releases/download/beta-1/yokai-watch-2-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/yokai-watch-2-vita%20beta-1--d6c7dc5b78cc668137cf6f70.vpk",
         "rec": true
       }
     ]
