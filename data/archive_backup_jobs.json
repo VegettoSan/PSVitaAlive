@@ -76,21 +76,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "retrovault-vita": {
-      "version": "2.24",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.24/RetroVault.vpk",
-      "archive_identifier": "psvitaalive-retrovault-vita",
-      "filename": "retrovault-vita v2.24.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-31T00:40:17+00:00",
-      "size_bytes": 110495605,
-      "title_id": "RETROVLT1",
-      "sha256": "974f6715e98222848c554be1188eacf1e87703410cf6ea29a6f450a0c14e8cc2",
-      "md5": "b27d48adb91ec9bfd8f9c838bb2cefbf",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-31T00:42:38+00:00"
-    },
     "soundshaper": {
       "version": "2.1",
       "source_url": "https://github.com/nyirsh/soundshaper/releases/download/2.1/soundshaper.vpk",
@@ -565,14 +550,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-31T06:41:43+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "vitarps5",
       "version": "4.2.3-beta.2",
       "source_url": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
@@ -581,12 +558,12 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "silent-hill-2",
-      "version": "0.8.1",
-      "source_url": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
-      "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-31T06:47:34+00:00",
-      "last_status": "VERIFYING"
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-31T07:26:37+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
