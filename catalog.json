@@ -30,7 +30,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-devilutionx/devilutionx%20v1.5.6.vpk",
         "rec": true
       },
       {
@@ -186,7 +186,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ATSPwang618/tsik-vita/releases/download/0.16.1/tsuk-vita-0.16-hotfix29.vpk",
+        "u": "https://archive.org/download/psvitaalive-tsik-vita-knif00541/tsik-vita%20v0.16.1.vpk",
         "sz": 15160268,
         "rec": true
       },
@@ -245,7 +245,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.8/VitaSurf.Alpha-0.0.8.vpk",
+        "u": "https://archive.org/download/psvitaalive-vitasurf/vitasurf%20Alpha-0.0.8--b76f543c07d029f696160dd4.vpk",
         "sz": 22120088,
         "rec": true
       },
@@ -855,7 +855,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.1/kam_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v1.1.vpk",
         "rec": true
       }
     ]
@@ -981,7 +981,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.10.0.vpk",
         "sz": 4628671,
         "rec": true
       }
@@ -1571,7 +1571,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/haskou/subahibi-psvita/releases/download/v1.2.3-rc.1/Subahibi.vpk",
+        "u": "https://archive.org/download/psvitaalive-subahibi-psvita/subahibi-psvita%20v1.2.3-rc.1.vpk",
         "rec": true
       }
     ]
