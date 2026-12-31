@@ -165,6 +165,21 @@
       "sha256": "f3b44d64a213be83585ef66575162aabf451fd4556c7816967151f14d059578f",
       "md5": "570136f2574fecb695eb3bd4442dba3e",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-31T06:28:26+00:00"
+    },
+    "vitasurf": {
+      "version": "Alpha-0.0.8",
+      "source_url": "https://github.com/Breezyslasher/VitaSurf/releases/download/Alpha-0.0.8/VitaSurf.Alpha-0.0.8.vpk",
+      "archive_identifier": "psvitaalive-vitasurf",
+      "filename": "vitasurf Alpha-0.0.8--b76f543c07d029f696160dd4.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T06:28:36+00:00",
+      "size_bytes": 22120088,
+      "title_id": "VSRF00001",
+      "sha256": "38b69da2052a58cbecb648756749b7ba928af2802ae187f23e904fdb9d8745e4",
+      "md5": "568f38f32642e0c572205341b226ec59",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -640,6 +655,14 @@
       "source_url": "https://github.com/nyirsh/soundshaper/releases/download/2.1/soundshaper.vpk",
       "queued_at": "2026-12-31T06:20:51+00:00",
       "last_deferred_at": "2026-12-31T06:20:51+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "nfs-carbon",
+      "version": "0.9.3",
+      "source_url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.3/NFSCVita.vpk",
+      "queued_at": "2026-12-31T06:28:26+00:00",
+      "last_deferred_at": "2026-12-31T06:28:26+00:00",
       "last_status": "VERIFYING"
     }
   ]
