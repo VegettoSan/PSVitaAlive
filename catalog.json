@@ -79,7 +79,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/sabaudaniel/Area51-vita/releases/download/v2.0/Area51-Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-area-51-area51gam/area-51%20v2.0.vpk",
         "sz": 2707828,
         "rec": true
       },
@@ -173,6 +173,50 @@
       }
     ],
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.5.1"
+  },
+  {
+    "id": "broforce-vita",
+    "tid": "BROF00001",
+    "n": "Broforce",
+    "d": "Unofficial native port of Broforce for PS Vita and PS TV. Bring your own copy of the game.",
+    "ld": "They said the Vita was dead. Nobody told the bros.",
+    "aids": [
+      "kygol304"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Copy output/ux0/data/broforce to ux0:data/ on the console.\n- You need kubridge.skprx and libshacccg.suprx on the console, and Python 3.11 to 3.14 on Linux (nothing to install on Windows): see the full guide (https://github.com/kygol304/broforce-vita#installation).\n- To enable kubridge.skprx, make a copy of ur0:tai/config.txt, add this line right below KERNEL, then reboot. If ux0:tai/config.txt exists, the console uses that one instead.\n- In VitaShell, press SELECT to start USB or FTP. Copy the folder output/ux0/data/broforce into ux0:data/, so that you get ux0:data/broforce/base.apk.\n- Saves: ux0:data/broforce/save/. Copy this folder to back them up.",
+    "st": "Archive",
+    "v": "1.0.1",
+    "vd": "2026-12-31",
+    "sz": 4125635,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/f411c9a01649da35a531b46ccd70cd52ccdcffd9c0380ceb00d7e3baa738bd7e.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/12a241ef41f249b4ff48025cad89485abd836825ce6f2f0939070ad8dd93ad72.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/2a19ea9022dd06a5beb488e30419c7cb3c2f979ee24477ed86aa4fab9325d161.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/1889016758f4832c82930c758cd4370e558065a649962451a38b0fff2556ac78.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/4d16dbbcbc615181b0244d2a8b65fa995529dddb7fb46d5de0e3a1239f465bda.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/9d9dd0acaf4fb53e418b3fbbc6b59d93958c7dfb062b1915f0839373e2542608.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1515425962",
+    "su": "https://github.com/kygol304/broforce-vita",
+    "rp": "https://github.com/kygol304/broforce-vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/kygol304/broforce-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.1/broforce.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "champions-of-norrath-psvita",
@@ -497,7 +541,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.4.0/NFS3-v1.4.0-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.4.0.vpk",
         "rec": true
       }
     ]
@@ -538,7 +582,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.5/NFS4-v1.0.5-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.5.vpk",
         "rec": true
       }
     ]
@@ -581,7 +625,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.4/NFSPU-v1.0.4-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.4.vpk",
         "rec": true
       }
     ]
@@ -811,7 +855,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.4.0/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v2.4.0.vpk",
         "sz": 11907672,
         "rec": true
       },
@@ -993,7 +1037,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/klNuno/spotivita/releases/download/v0.2.1/spotivita.vpk",
+        "u": "https://archive.org/download/psvitaalive-spotivita-spotivita/spotivita%20v0.2.1.vpk",
         "rec": true
       }
     ]
@@ -1238,6 +1282,46 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.3.3.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "uncharted-x-releases",
+    "tid": "UNCX00001",
+    "n": "uncharted-x",
+    "d": "Releases repository for the Uncharted X: The Dark Secret reimplementation",
+    "ld": "Builds of an unofficial engine, written from scratch, that runs *Uncharted: Golden Abyss* (PS Vita, 2012) on other systems. It is work in progress: all 39 chapters have been played from start to end, but faults remain.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.2.0",
+    "vd": "2026-12-31",
+    "sz": 1218683,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/930fe642696e8d9348c867194346ff7cf56a2acf75886c78ad9d2045a6a13e9f.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/835c1a70c83e149187622ca66b4a5a617ad7003b1c79f9845d1292f863ab31c8.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1516703805",
+    "su": "https://github.com/xesf/uncharted-x-releases",
+    "rp": "https://github.com/xesf/uncharted-x-releases/releases/tag/v0.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/uncharted-x-releases"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/uncharted-x-releases/releases/download/v0.2.0/uncharted-x-v0.2.0-vita.vpk",
         "rec": true
       }
     ]
@@ -7479,6 +7563,50 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-pizzafrenzy-popcaps-vita-port-pcpf00001/pizzafrenzy-popcaps-vita-port%20v1.0.0.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "sanitarium",
+    "tid": "SANI00001",
+    "n": "Sanitarium",
+    "d": "A reimplementation of the Sanitarium engine (DreamForge, 1998) in C99",
+    "ld": "A reimplementation of the Sanitarium engine (DreamForge, 1998) in C99. It runs the game from its original data files, on macOS, Windows, Linux (the Steam Deck), Android, iPhone and iPad. There is also a package for the PlayStation Vita, not yet tried on a real one.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "games",
+    "sids": [
+      "other"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.1.2",
+    "vd": "2026-12-23",
+    "sz": 482692,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0eeeda648d63c9fa9fce93aac2946261694c17e7f8cb665079cf3970044adad2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/17f81dbcf90000ac5dc2f29e05d1a59f135d3651b2512c893182086520464cb4.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/dc89fc1b02ba3d71c1badd4b15c79d7b6116011e5595b5bcd42cb99e3f37bc39.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/fdae9e23eeeede56c0ed0769b70e220af8e2bb0bb161e493c7499dc95265e01a.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0873ebe439abb039840a20a0edfd90856d044e4bbc15780ac523d613f2394ea2.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/a14e4e4ae7f0e0cb8d4cd7af2b97f6ab47590b9f1d6837c3bd6dedca14e16b1b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1507251809",
+    "su": "https://github.com/xesf/sanitarium",
+    "rp": "https://github.com/xesf/sanitarium/releases/tag/v0.1.2",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/sanitarium"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/sanitarium/releases/download/v0.1.2/sanitarium-vita-0.1.2.vpk",
         "rec": true
       }
     ]

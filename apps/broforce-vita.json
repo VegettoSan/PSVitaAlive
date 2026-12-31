@@ -1,0 +1,44 @@
+{
+  "id": "broforce-vita",
+  "tid": "BROF00001",
+  "n": "Broforce",
+  "d": "Unofficial native port of Broforce for PS Vita and PS TV. Bring your own copy of the game.",
+  "ld": "They said the Vita was dead. Nobody told the bros.",
+  "aids": [
+    "kygol304"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Copy output/ux0/data/broforce to ux0:data/ on the console.\n- You need kubridge.skprx and libshacccg.suprx on the console, and Python 3.11 to 3.14 on Linux (nothing to install on Windows): see the full guide (https://github.com/kygol304/broforce-vita#installation).\n- To enable kubridge.skprx, make a copy of ur0:tai/config.txt, add this line right below KERNEL, then reboot. If ux0:tai/config.txt exists, the console uses that one instead.\n- In VitaShell, press SELECT to start USB or FTP. Copy the folder output/ux0/data/broforce into ux0:data/, so that you get ux0:data/broforce/base.apk.\n- Saves: ux0:data/broforce/save/. Copy this folder to back them up.",
+  "st": "Archive",
+  "v": "1.0.1",
+  "vd": "2026-12-31",
+  "sz": 4125635,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/f411c9a01649da35a531b46ccd70cd52ccdcffd9c0380ceb00d7e3baa738bd7e.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/12a241ef41f249b4ff48025cad89485abd836825ce6f2f0939070ad8dd93ad72.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/2a19ea9022dd06a5beb488e30419c7cb3c2f979ee24477ed86aa4fab9325d161.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/1889016758f4832c82930c758cd4370e558065a649962451a38b0fff2556ac78.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/4d16dbbcbc615181b0244d2a8b65fa995529dddb7fb46d5de0e3a1239f465bda.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/9d9dd0acaf4fb53e418b3fbbc6b59d93958c7dfb062b1915f0839373e2542608.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1515425962",
+  "su": "https://github.com/kygol304/broforce-vita",
+  "rp": "https://github.com/kygol304/broforce-vita/releases/tag/v1.0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/kygol304/broforce-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.1/broforce.vpk",
+      "rec": true
+    }
+  ]
+}

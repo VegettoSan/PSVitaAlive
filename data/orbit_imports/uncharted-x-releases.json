@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "uncharted-x-releases",
+  "candidate_key": "gh:1516703805",
+  "repo": "xesf/uncharted-x-releases",
+  "tag": "v0.2.0",
+  "sha256": "c9e5774d701bfa90b6749117252e834a0b2a1d091e843bfd10c969ddf6ad5561"
+}

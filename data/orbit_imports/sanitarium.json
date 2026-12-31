@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "sanitarium",
+  "candidate_key": "gh:1507251809",
+  "repo": "xesf/sanitarium",
+  "tag": "v0.1.2",
+  "sha256": "63a4599299731ddf836389f88decd657e7cbef8db8ae3645120a45333dcfabd6"
+}

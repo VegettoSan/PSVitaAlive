@@ -1,0 +1,44 @@
+{
+  "id": "sanitarium",
+  "tid": "SANI00001",
+  "n": "Sanitarium",
+  "d": "A reimplementation of the Sanitarium engine (DreamForge, 1998) in C99",
+  "ld": "A reimplementation of the Sanitarium engine (DreamForge, 1998) in C99. It runs the game from its original data files, on macOS, Windows, Linux (the Steam Deck), Android, iPhone and iPad. There is also a package for the PlayStation Vita, not yet tried on a real one.",
+  "aids": [
+    "xesf"
+  ],
+  "cid": "games",
+  "sids": [
+    "other"
+  ],
+  "req": "- no data",
+  "st": "Archive",
+  "v": "0.1.2",
+  "vd": "2026-12-23",
+  "sz": 482692,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0eeeda648d63c9fa9fce93aac2946261694c17e7f8cb665079cf3970044adad2.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/17f81dbcf90000ac5dc2f29e05d1a59f135d3651b2512c893182086520464cb4.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/dc89fc1b02ba3d71c1badd4b15c79d7b6116011e5595b5bcd42cb99e3f37bc39.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/fdae9e23eeeede56c0ed0769b70e220af8e2bb0bb161e493c7499dc95265e01a.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/0873ebe439abb039840a20a0edfd90856d044e4bbc15780ac523d613f2394ea2.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/sanitarium/a14e4e4ae7f0e0cb8d4cd7af2b97f6ab47590b9f1d6837c3bd6dedca14e16b1b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1507251809",
+  "su": "https://github.com/xesf/sanitarium",
+  "rp": "https://github.com/xesf/sanitarium/releases/tag/v0.1.2",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/xesf/sanitarium"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/xesf/sanitarium/releases/download/v0.1.2/sanitarium-vita-0.1.2.vpk",
+      "rec": true
+    }
+  ]
+}
