@@ -1,0 +1,20 @@
+{
+  "id": "marcolaux",
+  "n": "marcolaux",
+  "av": "https://github.com/marcolaux.png",
+  "b": "",
+  "l": [
+    {
+      "t": "GitHub",
+      "n": "GitHub",
+      "u": "https://github.com/marcolaux",
+      "rec": true
+    },
+    {
+      "t": "Web",
+      "n": "OpenFUEL Website",
+      "u": "https://marcolaux.github.io/openfuel/"
+    }
+  ],
+  "ic": "https://github.com/marcolaux.png"
+}

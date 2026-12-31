@@ -1,0 +1,68 @@
+{
+  "id": "openfuel",
+  "tid": "FUELIG001",
+  "n": "OpenFUEL",
+  "d": "Open-source native PS Vita reimplementation of FUEL (2009), the open-world off-road racing game. Needs your own PC copy.",
+  "ld": "OpenFUEL is an open-source native reimplementation of FUEL (Asobo Studio / Codemasters, 2009) for the PlayStation Vita. No game files are included: you need your own installed copy of FUEL for PC.\n\nWHAT WORKS\n- The whole open world streamed from your PC copy's files, with day and night, rain, snow, storms and lightning\n- Career races, challenges and free ride against computer drivers, with the game's vehicles, handling and visible damage (no online play)\n- The game's menus, Bink intro/zone films, localised texts and trophies\n- Music: original PC music (default), procedural music written for this port (included in the larger VPK), or your own audio files (MP3, AAC, M4A, OGG, OPUS, FLAC, WAV)\n- Targets 30 FPS (29.8 FPS average across all 72 career races measured on a real PS Vita), with Quality and Performance display modes\n- Precompiled shader programs are bundled in the VPK so libshacccg.suprx is not needed for the tested PC edition\n\nTWO VPK OPTIONS\n- VPK (10 MB): everything except the optional procedural music\n- VPK (with procedural music) (350 MB): the same program plus the CC0 procedural free-ride and race music packs\n\nPLEASE KNOW\n- PC saves cannot be used; you start a new save on the Vita\n- Only one edition of the PC game has been tested so far\n\nUnofficial fan project, not affiliated with Asobo Studio, Codemasters or Sony.",
+  "aids": [
+    "marcolaux"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing",
+    "open-world",
+    "source-port"
+  ],
+  "v": "1.0.1",
+  "vd": "2026-12-31",
+  "cl": "1.0.1:\n- Fixed collision on the ramps and scenery of the first career race and similar objects in other career races.\n- Added L + START to change the camera view and updated the in-game controls diagram.",
+  "req": "- Your own installed copy of FUEL for PC (only one PC edition has been tested).\n- About 4.5 GB free on ux0: (5.3 GB for the version with procedural music).\n- No extra plugins or libshacccg.suprx required for the tested PC edition (precompiled shaders are bundled in the VPK).\n\nInstallation:\n1. Copy everything inside your installed PC FUEL folder (the folder containing FUEL.exe, WORLD, DATAS, MUSIC, etc.) to ux0:data/fuel/ so that ux0:data/fuel/WORLD/USA1.DPC exists.\n2. Install one of the two VPKs (10 MB standard or 350 MB with procedural music).\n3. Launch FUEL from the LiveArea.",
+  "sz": 10069412,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/marcolaux/openfuel/releases/download/1.0.1/openfuel-vita-1.0.1.vpk",
+      "sz": 10069412,
+      "rec": true
+    },
+    {
+      "t": "Download",
+      "n": "VPK (with procedural music)",
+      "u": "https://github.com/marcolaux/openfuel/releases/download/1.0.1/openfuel-vita-1.0.1-with-music.vpk",
+      "sz": 350560510
+    },
+    {
+      "t": "Official Website",
+      "n": "Website",
+      "u": "https://marcolaux.github.io/openfuel/"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation guide",
+      "u": "https://github.com/marcolaux/openfuel/blob/main/docs/INSTALL.md"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/marcolaux/openfuel"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a bug",
+      "u": "https://github.com/marcolaux/openfuel/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/marcolaux/openfuel/main/data/livearea/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/race-desert.jpg",
+    "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/race-dusk.jpg",
+    "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/race-forest.jpg",
+    "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/night.jpg",
+    "https://raw.githubusercontent.com/marcolaux/openfuel/main/docs/images/map.jpg"
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/marcolaux/openfuel",
+  "rp": "https://github.com/marcolaux/openfuel/releases/tag/1.0.1"
+}
