@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "champions-of-norrath-psvita",
+  "candidate_key": "gh:1518629572",
+  "repo": "boruno-dev/champions-of-norrath-psvita",
+  "tag": "30h",
+  "sha256": "3da06b47136a9241b2b0c9a1e52cc3b46f453ac4dc9aac5f5818d6706e9dbf51"
+}

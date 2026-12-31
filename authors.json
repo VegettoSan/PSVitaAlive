@@ -1648,6 +1648,21 @@
     "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
   },
   {
+    "id": "boruno-dev",
+    "n": "Boruno",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/79768022?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/boruno-dev",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "bosshunter",
     "n": "bosshunter",
     "b": "Developer",
@@ -14040,6 +14055,21 @@
         "t": "Other",
         "n": "Buscar autor",
         "u": "https://github.com/search?q=Yabause+Team&type=users",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
+    "id": "leshamalow",
+    "n": "Yazumi",
+    "b": "French High School Student who starts programming.",
+    "av": "https://avatars.githubusercontent.com/u/87190808?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/leshamalow",
         "rec": true
       }
     ],

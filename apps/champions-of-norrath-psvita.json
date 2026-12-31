@@ -1,0 +1,40 @@
+{
+  "id": "champions-of-norrath-psvita",
+  "tid": "CONR00001",
+  "n": "Champions of Norrath",
+  "d": "PS Vita port of the PS2 game Champions of Norrath. Needs your own USA copy of the game.",
+  "ld": "Support the project:** the port is free. If you enjoy it, you can buy me a coffee. Donations are voluntary and for the work on the port; they buy no game files.",
+  "aids": [
+    "boruno-dev"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Updating: install the VPK over the old one with VitaShell; your saves stay. Coming from 30e or older: at the first start the game renames the old folder ux0:data/con to ux0:data/conr and con.iso to conr.iso by itself. It can play online with 30c to 30g.\n- In short: install the VPK, then put these into ux0:data/conr/:\n- You also need HENkaku or Enso with Enable Unsafe Homebrew, libshacccg.suprx in ur0:data/, and about 9 GB free. The first start checks your disc image: about 38 minutes, only once,\n- A fan project without any connection to the makers or owners of the game. Champions of Norrath and its names belong to their owners. The picture and the logo on the icon come from the game's cover and title screen and belong to its owners. You need the original game.\n- In Settings -> HENkaku Settings: Enable Unsafe Homebrew switched on.\n- Create the folder ux0:data/conr/ and copy into it:\n- (with your own numbers), then copy isofix.bin to ux0:data/conr/. The check compares with one particular good image; if every piece is bad, your\n- The game writes what it does to ux0:data/conr/log_gxm.txt. Every start begins this file anew: after a crash, copy it before you start the game again.",
+  "st": "Archive",
+  "v": "30h",
+  "vd": "2026-12-31",
+  "sz": 16810254,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1518629572",
+  "su": "https://github.com/boruno-dev/champions-of-norrath-psvita",
+  "rp": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/tag/30h",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/boruno-dev/champions-of-norrath-psvita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/download/30h/conr.vpk",
+      "rec": true
+    }
+  ]
+}

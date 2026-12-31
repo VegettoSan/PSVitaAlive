@@ -56,6 +56,46 @@
     "ua": "2026-08-13T15:34:48.414649+00:00"
   },
   {
+    "id": "champions-of-norrath-psvita",
+    "tid": "CONR00001",
+    "n": "Champions of Norrath",
+    "d": "PS Vita port of the PS2 game Champions of Norrath. Needs your own USA copy of the game.",
+    "ld": "Support the project:** the port is free. If you enjoy it, you can buy me a coffee. Donations are voluntary and for the work on the port; they buy no game files.",
+    "aids": [
+      "boruno-dev"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Updating: install the VPK over the old one with VitaShell; your saves stay. Coming from 30e or older: at the first start the game renames the old folder ux0:data/con to ux0:data/conr and con.iso to conr.iso by itself. It can play online with 30c to 30g.\n- In short: install the VPK, then put these into ux0:data/conr/:\n- You also need HENkaku or Enso with Enable Unsafe Homebrew, libshacccg.suprx in ur0:data/, and about 9 GB free. The first start checks your disc image: about 38 minutes, only once,\n- A fan project without any connection to the makers or owners of the game. Champions of Norrath and its names belong to their owners. The picture and the logo on the icon come from the game's cover and title screen and belong to its owners. You need the original game.\n- In Settings -> HENkaku Settings: Enable Unsafe Homebrew switched on.\n- Create the folder ux0:data/conr/ and copy into it:\n- (with your own numbers), then copy isofix.bin to ux0:data/conr/. The check compares with one particular good image; if every piece is bad, your\n- The game writes what it does to ux0:data/conr/log_gxm.txt. Every start begins this file anew: after a crash, copy it before you start the game again.",
+    "st": "Archive",
+    "v": "30h",
+    "vd": "2026-12-31",
+    "sz": 16810254,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1518629572",
+    "su": "https://github.com/boruno-dev/champions-of-norrath-psvita",
+    "rp": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/tag/30h",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/boruno-dev/champions-of-norrath-psvita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/download/30h/conr.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "gamenexumvita",
     "tid": "GNXV00001",
     "n": "GameNexumVita",
@@ -165,7 +205,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.13/MetroidPrimeVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-metroid-prime-ps-vita/metroid-prime%20v1.13.vpk",
         "sz": 14307006,
         "rec": true
       },
@@ -224,7 +264,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swisha33/NFSCVita/releases/download/v0.9.3/NFSCVita.vpk",
+        "u": "https://archive.org/download/NFSCVita/nfs-carbon%20v0.9.3.vpk",
         "sz": 16510793,
         "rec": true
       },
@@ -343,7 +383,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/nyirsh/soundshaper/releases/download/2.1/soundshaper.vpk",
+        "u": "https://archive.org/download/psvitaalive-soundshaper/soundshaper%20v2.1.vpk",
         "rec": true
       }
     ]
@@ -384,7 +424,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/the-x-files-game/releases/download/v0.5.5/xfiles-v0.5.5-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-the-x-files-game/the-x-files-game%20v0.5.5.vpk",
         "rec": true
       }
     ]
@@ -531,6 +571,50 @@
     ],
     "ss": [
       "https://raw.githubusercontent.com/Breezyslasher/VitaSurf/297b385369d862274793af37ce6fc928e4447c73/sce_sys/pic0.png"
+    ]
+  },
+  {
+    "id": "yokai-watch-2-vita",
+    "tid": "CLKW00002",
+    "n": "Yo-kai Watch 2",
+    "d": "Yo-kai Watch 2 running natively on PS Vita (a port of Clockwork). No game files: bring your own.",
+    "ld": "Yo-kai Watch 2* (3DS) running **natively** on the PS Vita, tried with the European *Psychic Specters*. This is not an emulator: the game's code is translated to C by Clockwork, then compiled for the Vita, with a display, controls and a renderer rebuilt for a single screen.",
+    "aids": [
+      "leshamalow"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "other"
+    ],
+    "req": "- On the Vita, in VitaShell, install ux0:/yokai-watch-2-vita.vpk, and start the game.\n- You need 4 GB free on the Vita's memory card (3.92 GB with the European Psychic Specters). The README (https://github.com/leshamalow/yokai-watch-2-vita#install) has the rest, with pictures. These files contain nothing from the game: no ROM, no picture, no sound, no code. Everyone uses their own cartridge, and shares neither its copy nor the code (.suprx) the tool makes from it.\n- Choose your copy of the game, say how to reach the Vita (Wi-Fi or cable), then press Install. The tool does all the rest: half an hour to prepare the game, about an hour to\n- On the Vita, in VitaShell, open ux0:, install yokai-watch-2-vita.vpk, and start the game.\n- Bringing a save from a 3DS (Checkpoint, JKSM): with the game closed, copy head.yw, game1.yw, game2.yw and game3.yw to ux0:data/ykw2/games/00040000001b2900/save/. Always keep a backup.\n- If you already had a version that kept everything in ux0:data/clockwork: don't move anything, the game and the tool find your copy and your saves there.",
+    "st": "Archive",
+    "v": "beta-1",
+    "vd": "2026-12-31",
+    "sz": 1252197,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/a9bb444c2bd7e92bcaf20f4fbc6a93c438b9ab88fcd67dc4d3ef9464fc7590ee.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/21aedf649e864d08ea98cbeeff816adf1c73cec77ab2bc34183b50365e87f39d.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/8f1e5d8e54f24ca0d4f4d15ae31d06ffa67e3abb0e8a4ea4f1c709637b8cd43c.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/745d22f9023454e31f79a1bff148b7b7f66a0e25831357256ea85cd128d01b24.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/842696c04e37f7a2449a8741af53ead912a1a828c10ef0cc2bfe06e2207bbe27.jpg",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/98874d6f525cc45176a2ebdfd5fec3143a51760c606ca76eac7615d230a4d75b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1519346664",
+    "su": "https://github.com/leshamalow/yokai-watch-2-vita",
+    "rp": "https://github.com/leshamalow/yokai-watch-2-vita/releases/tag/beta-1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/leshamalow/yokai-watch-2-vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/leshamalow/yokai-watch-2-vita/releases/download/beta-1/yokai-watch-2-vita.vpk",
+        "rec": true
+      }
     ]
   },
   {
@@ -8178,6 +8262,50 @@
       "https://archive.org/download/psvitaalive-burnout3-takedown-vita-brnv00003/shot_03.jpg"
     ],
     "rp": "https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita/releases"
+  },
+  {
+    "id": "cobaltium",
+    "tid": "VTBR00001",
+    "n": "Cobaltium",
+    "d": "Experimental Chromium-based web browser for PS Vita, built on Cobalt and Blink, with tabs, a Chrome-style UI and native controls.",
+    "ld": "Chromium Rendering, Tabs and Native Controls in a Homebrew Web Browser Designed exclusively for PlayStation Vita.",
+    "aids": [
+      "wolff"
+    ],
+    "cid": "networking",
+    "sids": [
+      "web-browser"
+    ],
+    "req": "- PS Vita or PS TV with HENkaku / Ensō.\n- kubridge (https://github.com/bythos14/kubridge) plugin: copy kubridge.skprx to ur0:tai/, add it under KERNEL in ur0:tai/config.txt, then reboot.\n- Install kubridge (https://github.com/bythos14/kubridge): copy kubridge.skprx to ur0:tai/ and add it under KERNEL in ur0:tai/config.txt, then reboot.",
+    "st": "Archive",
+    "v": "0.18",
+    "vd": "2026-12-21",
+    "sz": 45194360,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/d73151b661cf168ab3c1485bca8ea04c42876507ddfee3407db84985da106f41.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/26c47b0c5a5cd1f87e3df0aeee2ff4d553aaf34da9cc6ab9ab46bce74c15ca69.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/11f383af467e54b2044caba70f4b2004969faa1c0e344c74301d2e5dc2708432.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/bd80662c890a8004a46f5c4cec13c58ce1f0546d96be4f23a9a2affa8212f408.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/dc4392fac2bb0475a374999abfcb27c0d52ac4d778e91a1da815c895a39ac024.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/0875405002c0892dada868b6505b0eb0b67ba52826f217e3083c8a92472ee43c.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1504968121",
+    "su": "https://github.com/WolffsRoom/Cobaltium",
+    "rp": "https://github.com/WolffsRoom/Cobaltium/releases/tag/v0.18",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/WolffsRoom/Cobaltium"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/WolffsRoom/Cobaltium/releases/download/v0.18/Cobaltium.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "deus-ex-gxm",

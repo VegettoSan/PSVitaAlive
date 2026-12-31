@@ -1,0 +1,44 @@
+{
+  "id": "cobaltium",
+  "tid": "VTBR00001",
+  "n": "Cobaltium",
+  "d": "Experimental Chromium-based web browser for PS Vita, built on Cobalt and Blink, with tabs, a Chrome-style UI and native controls.",
+  "ld": "Chromium Rendering, Tabs and Native Controls in a Homebrew Web Browser Designed exclusively for PlayStation Vita.",
+  "aids": [
+    "wolff"
+  ],
+  "cid": "networking",
+  "sids": [
+    "web-browser"
+  ],
+  "req": "- PS Vita or PS TV with HENkaku / Ensō.\n- kubridge (https://github.com/bythos14/kubridge) plugin: copy kubridge.skprx to ur0:tai/, add it under KERNEL in ur0:tai/config.txt, then reboot.\n- Install kubridge (https://github.com/bythos14/kubridge): copy kubridge.skprx to ur0:tai/ and add it under KERNEL in ur0:tai/config.txt, then reboot.",
+  "st": "Archive",
+  "v": "0.18",
+  "vd": "2026-12-21",
+  "sz": 45194360,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/d73151b661cf168ab3c1485bca8ea04c42876507ddfee3407db84985da106f41.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/26c47b0c5a5cd1f87e3df0aeee2ff4d553aaf34da9cc6ab9ab46bce74c15ca69.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/11f383af467e54b2044caba70f4b2004969faa1c0e344c74301d2e5dc2708432.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/bd80662c890a8004a46f5c4cec13c58ce1f0546d96be4f23a9a2affa8212f408.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/dc4392fac2bb0475a374999abfcb27c0d52ac4d778e91a1da815c895a39ac024.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/0875405002c0892dada868b6505b0eb0b67ba52826f217e3083c8a92472ee43c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1504968121",
+  "su": "https://github.com/WolffsRoom/Cobaltium",
+  "rp": "https://github.com/WolffsRoom/Cobaltium/releases/tag/v0.18",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/WolffsRoom/Cobaltium"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/WolffsRoom/Cobaltium/releases/download/v0.18/Cobaltium.vpk",
+      "rec": true
+    }
+  ]
+}
