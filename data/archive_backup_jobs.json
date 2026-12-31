@@ -135,20 +135,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-31T14:43:23+00:00"
-    },
-    "metroid-prime": {
-      "version": "1.13",
-      "source_url": "https://github.com/CuriousFox446/Metroid-Prime-Vita-Port/releases/download/1.13/MetroidPrimeVita.vpk",
-      "archive_identifier": "psvitaalive-metroid-prime-ps-vita",
-      "filename": "metroid-prime v1.13.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-31T14:43:41+00:00",
-      "size_bytes": 14307006,
-      "title_id": "MPPT00001",
-      "sha256": "96b15a1829f512689c131a50d203adc91c43ee8f212933ddca645ee1417bee65",
-      "md5": "560b3c11b64c6add93ec629c9aa08a3b",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
