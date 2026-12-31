@@ -84,7 +84,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.5.1/AutoPluginRt3-v3.5.1-standard.vpk",
+        "u": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/autoplugin-rt3%20v3.5.1.vpk",
         "sz": 12122729,
         "rec": true
       },
@@ -124,9 +124,9 @@
     "v": "30h",
     "vd": "2026-12-31",
     "sz": 16810254,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png",
+    "ic": "https://archive.org/download/psvitaalive-champions-of-norrath-psvita-conr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png"
+      "https://archive.org/download/psvitaalive-champions-of-norrath-psvita-conr00001/icon0.png"
     ],
     "sn": "Orbit",
     "si": "gh:1518629572",
@@ -141,7 +141,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/download/30h/conr.vpk",
+        "u": "https://archive.org/download/psvitaalive-champions-of-norrath-psvita-conr00001/champions-of-norrath-psvita%2030h--a8da0436098832b06e8cbf83.vpk",
         "rec": true
       }
     ]
@@ -225,7 +225,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.2/kam_vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-kinghts-and-merchants-psvita-kamr00001/kinghts-and-merchants-psvita%20v1.2.vpk",
         "rec": true
       }
     ]
@@ -757,7 +757,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/xesf/umd-player/releases/download/v1.3.3/umdplayer-v1.3.3.vpk",
+        "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.3.3.vpk",
         "rec": true
       }
     ]
@@ -1978,14 +1978,14 @@
     "l": [
       {
         "t": "Download",
-        "n": "slayervita",
-        "u": "https://release-assets.githubusercontent.com/github-production-release-asset/1518243925/8834a515-b685-4206-a7e2-3337ca67625d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-30T16%3A39%3A49Z&rscd=attachment%3B+filename%3DSlayer-Vita-33.vpk&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-30T15%3A39%3A29Z&ske=2026-12-30T16%3A39%3A49Z&sks=b&skv=2018-11-09&sig=yi%2FvURgeBxZfWlWcGoRPgcBFX85tkGRC1a4DT5HhiCY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODY0NTQ3MCwibmJmIjoxNzk4NjQ1MTcwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.t7_jNhXbgv81YV_YMtGKlz3OkKlde0iK15HDSmqYWss&response-content-disposition=attachment%3B%20filename%3DSlayer-Vita-33.vpk&response-content-type=application%2Foctet-stream",
+        "n": "VPK",
+        "u": "https://github.com/televimulatorsc/slayer-vita/releases/download/SlayerVita-v1.0/Slayer-Vita-33.vpk",
         "sz": 3177185
       },
       {
         "t": "Data Files",
         "n": "data",
-        "u": "https://release-assets.githubusercontent.com/github-production-release-asset/1518243925/016f8a33-052b-4f29-b6c3-52c171d1523f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-30T16%3A37%3A41Z&rscd=attachment%3B+filename%3Ddata.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-30T15%3A37%3A21Z&ske=2026-12-30T16%3A37%3A41Z&sks=b&skv=2018-11-09&sig=nRrzS9W4XuqlyeKXwKfogKbUZjsOGHkC3e2okNC2VT8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODY0ODcyMCwibmJmIjoxNzk4NjQ1MTIwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.bTm3OLc6eWQZ7RVv-sIocBWhWoo8hYv2VHLNoKWvvaw&response-content-disposition=attachment%3B%20filename%3Ddata.zip&response-content-type=application%2Foctet-stream",
+        "u": "https://github.com/televimulatorsc/slayer-vita/releases/download/SlayerVita-v1.0/data.zip",
         "xp": "ux0:/"
       }
     ],
@@ -3509,7 +3509,7 @@
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/desert.jpg",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/san-francisco.jpg",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/cop-chase.jpg",
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/england.jpg",
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_f7176ad3c18d29d512a6f1390eb75ecb5fe5393a7d515a18d3b6188ed43cfe0d.jpg",
       "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_b0ff60cb8eef35ac1d15e9c16c28b7e433feb8435e55842000d6f46f8eeec83a.jpg"
     ]
   },
@@ -8344,13 +8344,13 @@
     "v": "0.18",
     "vd": "2026-12-21",
     "sz": 45194360,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/d73151b661cf168ab3c1485bca8ea04c42876507ddfee3407db84985da106f41.png",
+    "ic": "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/26c47b0c5a5cd1f87e3df0aeee2ff4d553aaf34da9cc6ab9ab46bce74c15ca69.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/11f383af467e54b2044caba70f4b2004969faa1c0e344c74301d2e5dc2708432.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/bd80662c890a8004a46f5c4cec13c58ce1f0546d96be4f23a9a2affa8212f408.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/dc4392fac2bb0475a374999abfcb27c0d52ac4d778e91a1da815c895a39ac024.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/0875405002c0892dada868b6505b0eb0b67ba52826f217e3083c8a92472ee43c.png"
+      "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/shot_03.png",
+      "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/shot_04.png",
+      "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1504968121",
@@ -8365,7 +8365,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/WolffsRoom/Cobaltium/releases/download/v0.18/Cobaltium.vpk",
+        "u": "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/cobaltium%20v0.18.vpk",
         "rec": true
       }
     ]
