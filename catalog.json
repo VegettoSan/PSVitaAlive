@@ -913,6 +913,52 @@
     "rp": "https://github.com/Tolstovku/recettear-vita/releases/tag/v1.1"
   },
   {
+    "id": "retrovault-vita",
+    "tid": "RETROVLT1",
+    "n": "RetroVault",
+    "d": "Open-source retro gaming frontend for PS Vita supporting 15 systems, with Retro Arena, Special Challenges, global leaderboards and customizable profiles.",
+    "ld": "Project Eclipse 2.24 adds ten ranked SNES Arena challenges, corrected NES score tracking, enhanced Eclipse-style run notifications and background score submission. Profiles now feature 44 regular achievements and separate Arena podium statistics. World Chat adds full-color emojis, on-demand private-to-your-screen translations and faster participant refresh. Menu and library performance, Quick Menu return behavior, PlayStation disc-size reporting, icons and multilingual tutorials are improved. No ROMs or BIOS files are included.",
+    "aids": [
+      "humpelfunftel"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
+    "st": "Verified",
+    "v": "2.24",
+    "vd": "2026-12-30",
+    "sz": 110495605,
+    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
+    ],
+    "cl": "RetroVault 2.24 — Project Eclipse\n\nRETRO ARENA\n10 verified SNES challenges are now ranked: Axelay, Contra III, Super Ghouls 'n Ghosts, Gradius III, Parodius, Super R-Type, Super Turrican, Super Turrican 2, Wild Guns and Zombies Ate My Neighbors.\nContra III: single player, default settings, no Continue; finish Stage 1 and wait until Stage 2 is playable.\nCorrected NES score detection and validation, including Gradius, Yoshi's Cookie, Space Invaders and Dr. Mario.\nGold trophies identify active Arena games. Regions and rules are displayed in Arena. Press X for rankings and Square for rules.\nLarger Eclipse-style start, capture and rejection notifications stay visible for eight seconds. Wait for score capture before returning via Quick Menu.\nScore submission runs in the background with a persistent retry queue. Captured scores are not confirmed until the server accepts them.\nFuture compatible SNES definitions can be added through the Update Center after verification.\n\nCOMMUNITY\nFull-color emojis; SELECT or tap a message to translate it into your interface language. The original remains visible; translations are local to the requesting player's screen.\nSTART opens the participant list with automatic refresh. Anonymous Now Playing totals show shared game titles. Privacy controls remain available.\nImproved chat entry, sending, roster refresh and cached translations.\n\nPROFILES\n12 new regular achievements (44 total), existing XP and progress preserved, plus separate gold/silver/bronze Arena podium statistics.\n\nINTERFACE AND PERFORMANCE\nImproved menu and library responsiveness, score-submission and Quick Menu return behavior. Consistent Help Center and community icons, calendar icon for release year, corrected PlayStation disc-size reporting, updated EN/DE/ES help and tutorials.\nMega Drive Columns and Puyo Puyo remain planned rather than publicly ranked.\n\nInstall this update over RetroVault 2.23. Keep your existing user data. No ROMs or BIOS files are included.",
+    "sn": "Orbit",
+    "si": "gh:1480403266",
+    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.24",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.24/RetroVault.vpk",
+        "sz": 110495605,
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "ridge-racer-slipstream",
     "tid": "RRSS00001",
     "n": "Ridge Racer Slipstream",
@@ -2694,52 +2740,6 @@
     "ic": "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/icon0.png",
     "ss": [
       "https://archive.org/download/nba-2k16-android-port-for-playstation-vita/shot0.png"
-    ]
-  },
-  {
-    "id": "retrovault-vita",
-    "tid": "RETROVLT1",
-    "n": "RetroVault",
-    "d": "Open-source retro gaming frontend for PS Vita supporting 15 systems, with Retro Arena, Special Challenges, global leaderboards and customizable profiles.",
-    "ld": "Project Eclipse 2.23 - The Arena Update expands Retro Arena to 107 classic competition entries, with automatic score submissions for verified games, podium trophies, timestamps and improved notifications. Special Challenges introduce 18 game groups, including Pokemon progress tracking and Platinum completion trophies. Additional planned games will be activated through downloadable definitions. Improved PlayStation 1 performance, adjustable frame skip, dedicated Arena artwork downloads, Wi-Fi transfer progress, pausable downloads, larger fonts and updated English, German and Spanish tutorials. No games or BIOS files are included.",
-    "aids": [
-      "humpelfunftel"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "multi-system"
-    ],
-    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
-    "st": "Verified",
-    "v": "2.23",
-    "vd": "2026-12-28",
-    "sz": 109778390,
-    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
-    ],
-    "cl": "Project Eclipse 2.23 - The Arena Update:\n- Redesigned Retro Arena with 107 classic competition entries.\n- Automatic high-score submission for verified games.\n- Gold, silver and bronze podium trophies and submission timestamps.\n- 18 Special Challenge game groups with Platinum completion goals.\n- Pokemon progress tracking and additional planned challenges.\n- Expanded regional compatibility framework.\n- Dedicated Arena artwork downloader and enlarged cover previews.\n- Improved PS1 performance and adjustable frame skip.\n- Faster navigation, game transitions and background connections.\n- Improved Wi-Fi transfer and update pack progress indicators.\n- Pause and resume supported downloads.\n- Clear Recent and Favorites without deleting games.\n- Updated English, German and Spanish tutorials.\n- Additional Arena games will be activated through future content packs.",
-    "sn": "Orbit",
-    "si": "gh:1480403266",
-    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.23",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.23.vpk",
-        "rec": true,
-        "sz": 109778390
-      }
     ]
   },
   {
@@ -5320,9 +5320,9 @@
     "v": "1.0.0",
     "vd": "2026-12-25",
     "sz": 2256117,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafsl-ps-vita/f68f1be10e7cba72585f4728af487eb3032bca2473aae729fcb5d2187311f211.png",
+    "ic": "https://archive.org/download/psvitaalive-fnafsl-ps-vita-fnsl00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafsl-ps-vita/c84f39c0caa159e27f16803181636c4a3097027c79e8f08935f4bc9feb306e8b.png"
+      "https://archive.org/download/psvitaalive-fnafsl-ps-vita-fnsl00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1464934951",
@@ -5337,7 +5337,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noxgp/fnafSL_ps_vita/releases/download/v1.0.0/FNaFSL_Vita_v1.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-fnafsl-ps-vita-fnsl00001/fnafsl-ps-vita%20v1.0.0.vpk",
         "rec": true
       }
     ]
