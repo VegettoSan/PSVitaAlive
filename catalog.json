@@ -548,7 +548,7 @@
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-5-flow-deck.png",
       "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-2-skins.png",
       "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_3baf5015ed035a3d483e88f6c537ca992c69926916d99f98c81781daa712c255.png",
-      "https://raw.githubusercontent.com/Swaggheavyy/CoverFlowVita/main/docs/screenshots/store-4-flow-park.png"
+      "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/media_a7faf407ffd4303bb50b71702b835f2cd7baffebb363581e0f01c5dddf1b86ca.png"
     ],
     "sn": "GitHub",
     "su": "https://github.com/Swaggheavyy/CoverFlowVita",
@@ -764,7 +764,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.1/dqvin.vpk",
+        "u": "https://archive.org/download/psvitaalive-dqvi-vita-dqvin0001/dqvi-vita%20v1.0.1.vpk",
         "rec": true
       }
     ]
@@ -1252,7 +1252,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.24/RetroVault.vpk",
+        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.24.vpk",
         "sz": 110495605,
         "rec": true
       }
@@ -1433,7 +1433,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AngeloGalav/sh2-vita/releases/download/v0.8.1/sh2vita.vpk",
+        "u": "https://archive.org/download/sh2-vita/silent-hill-2%20v0.8.1.vpk",
         "sz": 1684808,
         "rec": true
       },
