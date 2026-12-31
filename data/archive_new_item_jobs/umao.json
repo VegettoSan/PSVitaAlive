@@ -1,0 +1,56 @@
+{
+  "app_id": "umao",
+  "identifier": "psvitaalive-umao-spdwuma01",
+  "source_url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/umao-v1.0/UMAO.vpk",
+  "files": {
+    "umao v1.0.vpk": {
+      "size": 753177,
+      "md5": "efa39c39287c72bbb3977b52f4bc67c2",
+      "sha256": "adee766ca31a4422a558aa606ec8d5b042796daecd16b95297fc0159c067f8ac"
+    },
+    "icon0.png": {
+      "size": 11577,
+      "md5": "1f00be5474e63d06f7c7e8d1e5884642",
+      "sha256": "627b0429dcf545a8ff83c0f43db2f65e0e33d819cc4be6f717d1fc59bc992e06"
+    },
+    "shot_01.png": {
+      "size": 201375,
+      "md5": "d47d6a712a68fefb27d03f968fc526d7",
+      "sha256": "3eb27e7990d0bb892acf306ba24ed94a7241fe5577ec27ead90deb3c35c4eec2"
+    },
+    "shot_02.png": {
+      "size": 132101,
+      "md5": "5465e96b8d03ae787562ae6265e22579",
+      "sha256": "aa16629295e8622d73b1350975f21c9e554b5eb6dc7666eaef951d1235fbbe37"
+    },
+    "SOURCES.txt": {
+      "size": 661,
+      "md5": "4a6b8cecf9f1eaac6f700dec92ee358d",
+      "sha256": "baa616ae3e2a18c2e35639e0a39fa1433b8a3005822d459da6adfc5c25e2aa05"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/sce_sys/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/grid.png": "shot_01.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/menu.png": "shot_02.png"
+  },
+  "attempted": [
+    "umao v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-31T21:45:01+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SPDWUMA01",
+    "name": "UMAO!",
+    "search_title": "UMAO",
+    "version": "1.0",
+    "repo": "SilverCrow2323/AutoPlugin-Rt3",
+    "tag": "umao-v1.0",
+    "asset": "UMAO.vpk",
+    "url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/umao-v1.0/UMAO.vpk",
+    "size": 753177,
+    "sha256": "adee766ca31a4422a558aa606ec8d5b042796daecd16b95297fc0159c067f8ac",
+    "creator": "SilverCrow"
+  }
+}
