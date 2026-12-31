@@ -137,6 +137,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-31T00:42:38+00:00"
+    },
+    "soundshaper": {
+      "version": "2.1",
+      "source_url": "https://github.com/nyirsh/soundshaper/releases/download/2.1/soundshaper.vpk",
+      "archive_identifier": "psvitaalive-soundshaper",
+      "filename": "soundshaper v2.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T06:18:12+00:00",
+      "size_bytes": 831677,
+      "title_id": "SSHP00001",
+      "sha256": "f1c3a5e4efc59c547fca66214ec171d58d862231db00c34179d8e3d80c1c6367",
+      "md5": "4bb542b31c222dea9802bb21ea544ce0",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
