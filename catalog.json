@@ -239,7 +239,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.03/BubblixManager.vpk",
+        "u": "https://archive.org/download/psvitaalive-bubblix-manager-bblx00000/bubblix-manager%20v1.03.vpk",
         "rec": true
       }
     ]
@@ -267,7 +267,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk",
+        "u": "https://archive.org/download/psvitaalive-coverflow-vita-cfvita001/coverflow-vita%20v1.29.vpk",
         "sz": 101318355,
         "rec": true
       },
@@ -713,7 +713,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.3.0/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v2.3.0.vpk",
         "sz": 12177468,
         "rec": true
       },
@@ -847,7 +847,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.1/punisher.vpk",
+        "u": "https://archive.org/download/psvitaalive-punisher-vita-punr00001/punisher-vita%20v0.8.1.vpk",
         "rec": true
       }
     ]
