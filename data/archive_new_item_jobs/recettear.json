@@ -1,0 +1,68 @@
+{
+  "app_id": "recettear",
+  "identifier": "psvitaalive-recettear-vsbt00001",
+  "source_url": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita.vpk",
+  "files": {
+    "recettear v1.1.vpk": {
+      "size": 2456650,
+      "md5": "bfe4434fc28aa74d56d6e4cf396d919e",
+      "sha256": "f645ebcace1b0275a8aaf70721a6c46be1c0b1c41b94dab882db41636f63d590"
+    },
+    "icon0.png": {
+      "size": 13121,
+      "md5": "60b6cb2a0405f815eefe5d7ec4a6dc5c",
+      "sha256": "59fc603a612f0173ff65a9db020b8ea31ba8c3a321bac35a2cf19ebbfcea0777"
+    },
+    "shot_01.png": {
+      "size": 1211715,
+      "md5": "a3978f547e9798b3e9250c7c483ecdf3",
+      "sha256": "099c2d9b8ec48f03e9fbec404d9f540cccee3e9ee897a37f870c7d92a8ca30a9"
+    },
+    "shot_02.png": {
+      "size": 1218511,
+      "md5": "eb993cb5ca08ef8563ddc2d6f03d6b6a",
+      "sha256": "8074a0571889e4bc5d5cc6b87c04c833f869df0da1ed6b637ce23b6b13de157e"
+    },
+    "shot_03.png": {
+      "size": 932080,
+      "md5": "a9506f90abaec83e9121c3db1584c6c8",
+      "sha256": "bc0b883b8e0458bafdb5e4fab85898006a0e45421ed5619932d1029f6a50de1a"
+    },
+    "shot_04.png": {
+      "size": 895819,
+      "md5": "575569e0c6dee5ca546c53aba79cde58",
+      "sha256": "c6a9327bece4ffd82fb0285e06be2c21506905d27e07492299088f95b3660c78"
+    },
+    "SOURCES.txt": {
+      "size": 835,
+      "md5": "d0a3788e413ab8e502b0e8d91e6172b3",
+      "sha256": "3b84b38486176d8b3f3cc22cfa36fb1e570c6f7bf9174f13c5bab96966f75830"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/icon0.png": "icon0.png",
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/shop.png": "shot_01.png",
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/dungeon.png": "shot_02.png",
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/order.png": "shot_03.png",
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/town.png": "shot_04.png"
+  },
+  "attempted": [
+    "recettear v1.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-31T00:46:33+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VSBT00001",
+    "name": "Recettear: An Item Shop's Tale",
+    "search_title": "Recettear  An Item Shop s Tale",
+    "version": "1.1",
+    "repo": "Tolstovku/recettear-vita",
+    "tag": "v1.1",
+    "asset": "Recettear-Vita.vpk",
+    "url": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita.vpk",
+    "size": 2456650,
+    "sha256": "f645ebcace1b0275a8aaf70721a6c46be1c0b1c41b94dab882db41636f63d590",
+    "creator": "Tolstovku"
+  }
+}
