@@ -1494,7 +1494,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-recettear-vsbt00001/recettear%20v1.1.vpk",
         "sz": 2456650,
         "rec": true
       },
@@ -1519,12 +1519,12 @@
         "u": "https://github.com/Tolstovku/recettear-vita/issues"
       }
     ],
-    "ic": "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/icon0.png",
+    "ic": "https://archive.org/download/psvitaalive-recettear-vsbt00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/shop.png",
-      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/dungeon.png",
-      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/order.png",
-      "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/town.png"
+      "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_03.png",
+      "https://archive.org/download/psvitaalive-recettear-vsbt00001/shot_04.png"
     ],
     "sn": "GitHub",
     "su": "https://github.com/Tolstovku/recettear-vita",
@@ -3398,7 +3398,7 @@
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/san-francisco.jpg",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/cop-chase.jpg",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/england.jpg",
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/drivers.jpg"
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_b0ff60cb8eef35ac1d15e9c16c28b7e433feb8435e55842000d6f46f8eeec83a.jpg"
     ]
   },
   {
