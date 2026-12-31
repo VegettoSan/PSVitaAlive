@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/cobaltium/0875405002c0892dada868b6505b0eb0b67ba52826f217e3083c8a92472ee43c.png": "shot_05.png"
   },
   "attempted": [
-    "cobaltium v0.18.vpk"
+    "cobaltium v0.18.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-31T16:32:39+00:00",
