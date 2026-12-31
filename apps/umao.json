@@ -1,0 +1,50 @@
+{
+  "id": "umao",
+  "tid": "SPDWUMA01",
+  "n": "UMAO!",
+  "d": "The games on uma0: finally start, without swapping memories. PS Vita games, homebrew, PSP and PS1, all with a bubble.",
+  "ld": "The games on uma0: finally start, without swapping memories. PS Vita games, homebrew, PSP and PS1, all with a bubble.\n\nHow to use it:\n- Open UMAO!, choose a game and press Cross\n- If it needs a bubble, the app makes it: a few MB on ux0:, the game stays on uma0:\n- The first time, say yes to its plugin. When a game has started: START > Install the plugin for good\n- PSP and PS1 need Adrenaline and AdrBubbleBooter\n\nTried on a PS Vita 1000 (OLED) with firmware 3.65 Ensō, with homebrew and encrypted games up to 4 GB: not every game has been tried. If one stops, START > Encrypted games has a Method B. Deleting a bubble from the LiveArea also deletes its saves. Written with the help of AI.",
+  "aids": [
+    "silvercrow"
+  ],
+  "cid": "system",
+  "sids": [
+    "launcher",
+    "storage"
+  ],
+  "v": "1.0",
+  "vd": "2026-12-31",
+  "req": "- Firmware 3.65 with Ensō or HENkaku, and unsafe homebrew enabled\n- A memory mounted as uma0:\n- Its kernel plugin is inside the app, which turns it on only when you say yes\n- PSP and PS1: Adrenaline and AdrBubbleBooter",
+  "sz": 753177,
+  "st": "Verified",
+  "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/grid.png",
+    "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/menu.png"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/umao-v1.0/UMAO.vpk",
+      "sz": 753177,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/tree/master/umao"
+    },
+    {
+      "t": "Documentation",
+      "n": "README",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/umao/README.md"
+    },
+    {
+      "t": "Issues",
+      "n": "Issues",
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+    }
+  ],
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/umao-v1.0"
+}
