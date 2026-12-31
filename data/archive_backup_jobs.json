@@ -71,6 +71,21 @@
       "sha256": "665cf8aa49941be341502ff8359e7e43e442a398c903e3f33ebb1065a83ad9fb",
       "md5": "ed13bdaf3f2a7a7f19e32fdd17811542",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-31T22:39:56+00:00"
+    },
+    "pokemon-soulsilver-vita": {
+      "version": "2.0.0",
+      "source_url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-SoulSilver-v2.0.0.vpk",
+      "archive_identifier": "psvitaalive-pokemon-soulsilver-vita",
+      "filename": "pokemon-soulsilver-vita v2.0.0.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T22:40:06+00:00",
+      "size_bytes": 70865247,
+      "title_id": "PKMNSS001",
+      "sha256": "ccbebebd9319e30a174adf23aa89649684369468539eeb6580e5cd3040a7337c",
+      "md5": "52381c41d057ea0e0a8e11ea832cb349",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -499,6 +514,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-31T22:07:50+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "pokemon-heartgold-vita",
+      "version": "2.0.0",
+      "source_url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-HeartGold-v2.0.0.vpk",
+      "queued_at": "2026-12-31T22:39:56+00:00",
+      "last_deferred_at": "2026-12-31T22:39:56+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
