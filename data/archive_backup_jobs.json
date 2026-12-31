@@ -551,14 +551,6 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2026-12-31T00:02:23+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "phantasy-star-zero",
       "version": "0.10.0",
       "source_url": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.0/psz-decomp-v0.10.0-vita.vpk",
@@ -581,6 +573,14 @@
       "queued_at": "2026-12-30T17:04:35+00:00",
       "last_deferred_at": "2026-12-31T00:16:20+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2026-12-31T00:32:25+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
