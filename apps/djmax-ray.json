@@ -13,17 +13,17 @@
     "simulation",
     "source-port"
   ],
-  "v": "1.0",
-  "vd": "2026-10-30",
+  "v": "01.10",
+  "vd": "2026-12-27",
   "req": "- kubridge v0.3.1 or later by bythos14\n- libshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.",
-  "sz": 1468006,
+  "sz": 1482080,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/djmax-ray-for-ps-vita/djmaxray%20v1.0.vpk",
-      "sz": 1468006,
+      "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/DJMAX%20Ray/djmaxray.vpk",
+      "sz": 1482080,
       "rec": true
     },
     {
@@ -38,8 +38,8 @@
     },
     {
       "t": "Repository",
-      "n": "Github",
-      "u": "https://github.com/papilenote/vita-ports/tree/main/DJMAX%20Ray"
+      "n": "GitHub",
+      "u": "https://github.com/vitarender/vita-ports/tree/main/DJMAX%20Ray"
     }
   ],
   "ic": "https://archive.org/download/djmax-ray-for-ps-vita/icon0.png",

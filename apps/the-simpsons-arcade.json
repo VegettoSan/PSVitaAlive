@@ -13,17 +13,17 @@
     "puzzle",
     "source-port"
   ],
-  "v": "1.1",
-  "vd": "2026-11-14",
+  "v": "01.20",
+  "vd": "2026-12-22",
   "req": "- kubridge by bythos14\n- libshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.\n- About 130 MB free on ux0: (the .ipa is 51 MB, the game it unpacks 66 MB).",
-  "sz": 1363149,
+  "sz": 1241422,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/the-simpsons-arcade-for-ps-vita/simpsons%20v1.1.vpk",
-      "sz": 1363149,
+      "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/The%20Simpsons%20Arcade/simpsons.vpk",
+      "sz": 1241422,
       "rec": true
     },
     {
@@ -38,8 +38,8 @@
     },
     {
       "t": "Repository",
-      "n": "Github",
-      "u": "https://github.com/papilenote/vita-ports/tree/main/The%20Simpsons%20Arcade"
+      "n": "GitHub",
+      "u": "https://github.com/vitarender/vita-ports/tree/main/The%20Simpsons%20Arcade"
     }
   ],
   "ic": "https://archive.org/download/the-simpsons-arcade-for-ps-vita/icon0.png",

@@ -2,10 +2,10 @@
   "id": "devil-may-cry-3-special-edition-papilenote",
   "tid": "DMCS00003",
   "n": "Devil May Cry 3 Special Edition",
-  "d": "A PS Vita port of the 2006 PC Special Edition by papilenote.",
+  "d": "A PS Vita port of the 2006 PC Special Edition by papileno.",
   "ld": "This is a separate port and installation from Devil May Cry 3 SE (DMC300001). No original game data is included in the VPK.",
   "aids": [
-    "papilenote"
+    "papileno"
   ],
   "cid": "ports",
   "sids": [
@@ -38,12 +38,12 @@
     {
       "t": "Repository",
       "n": "GitHub",
-      "u": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
+      "u": "https://github.com/vitarender/Devil-May-Cry-3-PSVita"
     }
   ],
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/4d993b75cddecbb0303da81e92404cdaf046b9867c2891dca8918a3eef17d929.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/devil-may-cry-3-special-edition-papilenote/catalog-pic0.jpg"
   ],
-  "su": "https://github.com/papilenote/vita-ports/tree/main/Devil%20May%20Cry%203"
+  "su": "https://github.com/vitarender/Devil-May-Cry-3-PSVita"
 }

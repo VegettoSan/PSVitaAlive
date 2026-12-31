@@ -14,17 +14,17 @@
     "strategy",
     "source-port"
   ],
-  "v": "1.2",
-  "vd": "2026-11-05",
+  "v": "01.40",
+  "vd": "2026-12-25",
   "req": "- A PS Vita with HENkaku (Ensō or h-encore). A PS TV was not tested.\n- kubridge v0.3.1 or later by bythos14.\n- ibshacccg.suprx (Sony's shader compiler) in ur0:data/ or ur0:data/external/.\n- our own iOS .ipa of the game, version 1.00.00 (decrypted).\nAbout 330 MB free on ux0: for the first start (the .ipa and the unpacked game). After the first start the .ipa can be deleted; the unpacked game takes 167 MB.",
-  "sz": 1782579,
+  "sz": 1784017,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/mvc2%20v1.2.vpk",
-      "sz": 1782579,
+      "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Marvel%20VS%20Capcom%202/mvc2.vpk",
+      "sz": 1784017,
       "rec": true
     },
     {
@@ -39,8 +39,8 @@
     },
     {
       "t": "Repository",
-      "n": "Github",
-      "u": "https://github.com/papilenote/vita-ports/tree/main/Marvel%20VS%20Capcom%202"
+      "n": "GitHub",
+      "u": "https://github.com/vitarender/vita-ports/tree/main/Marvel%20VS%20Capcom%202"
     }
   ],
   "ic": "https://archive.org/download/marvel-vs.-capcom-2-for-ps-vita/icon0.png",

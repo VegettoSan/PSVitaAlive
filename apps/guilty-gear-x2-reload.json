@@ -1,0 +1,42 @@
+{
+  "id": "guilty-gear-x2-reload",
+  "tid": "GGX200001",
+  "n": "Guilty Gear X2 #Reload",
+  "d": "Unofficial PlayStation Vita port of Guilty Gear X2 #Reload (PC).",
+  "ld": "Unofficial PlayStation Vita port of Guilty Gear X2 #Reload (PC), powered by VitaRender (an independent PlayStation Vita SceGxm graphics runtime & OpenGL ES 2.0 layer) and pcrecomp (win32hle) with hardware H.264/AAC movie playback, LZ4-HC packed game data, and an in-game overlay menu (L + R + SELECT). No commercial game files are included.",
+  "aids": [
+    "papileno"
+  ],
+  "cid": "ports",
+  "sids": [
+    "fighting",
+    "arcade",
+    "source-port"
+  ],
+  "v": "01.00",
+  "vd": "2026-12-28",
+  "req": "- PS Vita or PS TV with HENkaku / Enso (3.60 / 3.65) and Enable unsafe homebrew enabled.\n- libshacccg.suprx in ur0:data/.\n- Your own PC copy of Guilty Gear X2 #Reload (Steam Build 373753), packed with tools/prepare_data.py (~456 MB on ux0:data/ggx2/).",
+  "sz": 5870456,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Guilty%20Gear%20X2%20%23Reload/ggx2.vpk",
+      "sz": 5870456,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/vitarender/vita-ports/tree/main/Guilty%20Gear%20X2%20%23Reload"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/vitarender/vita-ports/main/Guilty%20Gear%20X2%20%23Reload/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot1.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot2.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot3.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/guilty-gear-x2-reload/shot4.jpg"
+  ]
+}
