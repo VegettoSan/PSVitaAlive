@@ -47,7 +47,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/nba-street-v2-xbox-vita/d24fd487769e694ec5b823a598dda24181889c14cb32afbdb9238b8b84beef07.jpg": "shot_04.jpg"
   },
   "attempted": [
-    "nba-street-v2-xbox-vita v1.0.vpk"
+    "nba-street-v2-xbox-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-31T01:08:31+00:00",
