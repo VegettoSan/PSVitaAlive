@@ -627,6 +627,9 @@
     "BRNV00003": {
       "version": "0.9.5"
     },
+    "BROF00001": {
+      "version": "1.0.1"
+    },
     "BROS00001": {
       "version": "1.03"
     },
@@ -3861,6 +3864,9 @@
     "SAMOR0001": {
       "version": "1.0"
     },
+    "SANI00001": {
+      "version": "0.1.2"
+    },
     "SAVECLOUD": {
       "version": "v.2026.04.06"
     },
@@ -4649,6 +4655,9 @@
     },
     "UNCV00001": {
       "version": "0.1"
+    },
+    "UNCX00001": {
+      "version": "0.2.0"
     },
     "UNPK00001": {
       "version": "01.00"
