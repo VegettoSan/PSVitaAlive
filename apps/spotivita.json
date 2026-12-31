@@ -13,9 +13,9 @@
   ],
   "req": "- and \"Enable Unsafe Homebrew\" turned on in HENkaku Settings.",
   "st": "Archive",
-  "v": "0.2.0",
-  "vd": "2026-12-30",
-  "sz": 3205045,
+  "v": "0.2.1",
+  "vd": "2026-12-31",
+  "sz": 3033046,
   "ic": "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-spotivita-spotivita/icon0.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-spotivita-spotivita/spotivita%20v0.2.0.vpk",
+      "u": "https://github.com/klNuno/spotivita/releases/download/v0.2.1/spotivita.vpk",
       "rec": true
     }
   ]

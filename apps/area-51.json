@@ -13,17 +13,17 @@
     "shooter",
     "source-port"
   ],
-  "v": "1.3",
-  "vd": "2026-12-27",
+  "v": "2.0",
+  "vd": "2026-12-31",
   "req": "- A PS Vita that runs homebrew. Tested on a PCH-1103 with firmware 3.65.\n- About 2.5 GB free on ux0:.\n- Your own Xbox (USA) disc image of Area 51. Other regions are untested. No game files are included.\n- A PC with Python 3.8 or newer to prepare the game files, and FFmpeg for the cutscenes.\n- Required: the CapUnlocker kernel plugin, which unlocks the fourth CPU core.\n- Required: libshacccg.suprx, the shader compiler.\n- Highly recommended: PSVshell or PSVshellPlus with the CPU at 500 MHz.",
-  "sz": 2699109,
+  "sz": 2707828,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-area-51-area51gam/area-51%20v1.3.vpk",
-      "sz": 2699109,
+      "u": "https://github.com/sabaudaniel/Area51-vita/releases/download/v2.0/Area51-Vita.vpk",
+      "sz": 2707828,
       "rec": true
     },
     {
