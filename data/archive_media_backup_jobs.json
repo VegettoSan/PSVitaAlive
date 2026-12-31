@@ -72,6 +72,18 @@
         "sha256": "a7faf407ffd4303bb50b71702b835f2cd7baffebb363581e0f01c5dddf1b86ca"
       },
       "created_at": "2026-12-30T03:58:17+00:00"
+    },
+    "a3aefae6dcad09c566e229e08fdefae70448440b23283d31b8407145746e29bf": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_b0ff60cb8eef35ac1d15e9c16c28b7e433feb8435e55842000d6f46f8eeec83a.jpg",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/drivers.jpg",
+      "info": {
+        "size": 123406,
+        "md5": "4d19ca93ece43e955cdd9f0f2fa5cef0",
+        "sha256": "b0ff60cb8eef35ac1d15e9c16c28b7e433feb8435e55842000d6f46f8eeec83a"
+      },
+      "created_at": "2026-12-31T06:50:44+00:00"
     }
   },
   "completed": {
