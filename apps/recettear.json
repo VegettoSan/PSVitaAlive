@@ -1,0 +1,60 @@
+{
+  "id": "recettear",
+  "tid": "VSBT00001",
+  "n": "Recettear: An Item Shop's Tale",
+  "d": "Native PS Vita port of Recettear: An Item Shop's Tale, with real widescreen and about 60 FPS. Needs your own PC copy.",
+  "ld": "Run an item shop with Recette and the fairy Tear: haggle with customers, hire adventurers and explore dungeons for goods to sell, until her father's debt is paid.\n\nThis is a native port. No game data is included: you need your own English PC copy (GOG or Steam) and a computer to make the data from it.\n\nWHAT YOU GET\n- The whole game: story, shop, guilds, all dungeons, all eight adventurers, New Game+, Endless Mode, Survival and Boss Rush\n- About 60 frames per second at the normal clock speed\n- Music, sound effects, voices and the opening movie from your copy\n- The original save format\n- No extra plugins and no overclocking needed\n\nIMPROVEMENTS OVER THE ORIGINAL\n- Real widescreen in the dungeons and in the shop: you see more to the left and right\n- Customer Hearts: see how much a customer likes you, from 0 to 10, while you trade. The original keeps this hidden. Turn it on under Options > Customer Hearts\n- Vita buttons in the game's texts\n- Adventurer skills on L, R and the right stick\n\nPLEASE KNOW\n- The game has not been played through from start to finish yet. If you find a bug, please report it on GitHub\n- Some screens are 4:3 with black bars, because their pictures were drawn that way\n\nUnofficial fan project, not connected with EasyGameStation, Carpe Fulgur or Sony.",
+  "aids": [
+    "tolstovku"
+  ],
+  "cid": "ports",
+  "sids": [
+    "rpg",
+    "simulation",
+    "source-port"
+  ],
+  "v": "1.1",
+  "vd": "2026-12-30",
+  "req": "- Your own English PC copy of Recettear (GOG or Steam). The Japanese version does not work. The Steam version has not been fully tested.\n- A computer with Windows 10/11, macOS or Linux, and Python 3.9 or newer.\n- About 850 MB free on ux0:\n- No extra plugins, no libshacccg.suprx and no overclocking. Tested on firmware 3.65; PlayStation TV is not tested.\n\nInstallation:\n1. Install the VPK.\n2. On the computer, download \"prepare (PC tool)\" and run it on your game folder.\n3. Copy out/data/VSBT00001 to ux0:data/VSBT00001 and start the Recettear bubble.",
+  "sz": 2456650,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita.vpk",
+      "sz": 2456650,
+      "rec": true
+    },
+    {
+      "t": "Other",
+      "n": "prepare (PC tool)",
+      "u": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.1/Recettear-Vita-1.1.zip"
+    },
+    {
+      "t": "Documentation",
+      "n": "Installation guide",
+      "u": "https://github.com/Tolstovku/recettear-vita/blob/main/docs/INSTALL.md"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Tolstovku/recettear-vita"
+    },
+    {
+      "t": "Issues",
+      "n": "Report a bug",
+      "u": "https://github.com/Tolstovku/recettear-vita/issues"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/shop.png",
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/dungeon.png",
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/order.png",
+    "https://raw.githubusercontent.com/Tolstovku/recettear-vita/main/docs/images/town.png"
+  ],
+  "sn": "GitHub",
+  "su": "https://github.com/Tolstovku/recettear-vita",
+  "rp": "https://github.com/Tolstovku/recettear-vita/releases/tag/v1.1"
+}
