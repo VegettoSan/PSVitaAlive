@@ -2920,6 +2920,82 @@
         "matches": [],
         "outer_sha256": "f99a8385430bce47f0638e116b92c285de3790573619a8ed49333ed9e75bd9d4"
       }
+    },
+    "dd71e677cf22818d9a95880342c19a233fe7fbebd852c354c16326f5e9acacbe": {
+      "app_id": "vita-auto",
+      "title_id": "VITAUTO01",
+      "asset": {
+        "repo": "gavwalsh15/vita_auto",
+        "tag": "v0.2.3",
+        "release_id": 505451342,
+        "asset_id": 978455172,
+        "name": "vita-auto-v0.2.3-quiet.zip",
+        "url": "https://github.com/Gavwalsh15/Vita_Auto/releases/download/v0.2.3/vita-auto-v0.2.3-quiet.zip",
+        "size": 820981,
+        "updated_at": "2026-12-31T14:20:14Z",
+        "digest": "sha256:64c29f13424a4ad2d52397ea6653a94e22b8891c37fcb560aeeefc8ddc381150"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "vita-auto-v0.2.3-quiet/vita_auto.vpk",
+            "size": 752385,
+            "sha256": "3e39c3b161b3a4a0f6de018eeb7de17684b10f3aaac536a2a4a027f2b19a8479",
+            "title_id": "VITAUTO01"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "64c29f13424a4ad2d52397ea6653a94e22b8891c37fcb560aeeefc8ddc381150"
+      }
+    },
+    "57aca66ad8ea11cb56f29b57d0b8f15e24fd88af643e8af8471697e17835ec2f": {
+      "app_id": "tux-paddle",
+      "title_id": "TXPDL0003",
+      "asset": {
+        "repo": "git-effl/tux-paddle",
+        "tag": "v1.4",
+        "release_id": 505413751,
+        "asset_id": 978292432,
+        "name": "tuxpaddle-wiiu.zip",
+        "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.4/tuxpaddle-wiiu.zip",
+        "size": 72239839,
+        "updated_at": "2026-12-31T13:45:57Z",
+        "digest": "sha256:5e830838f681388f6976be9d3c6691ab666e9feeba8219781d5a58a5a9af6c4b"
+      },
+      "result": {
+        "status": "NO_VPK",
+        "matches": [],
+        "outer_sha256": "5e830838f681388f6976be9d3c6691ab666e9feeba8219781d5a58a5a9af6c4b"
+      }
+    },
+    "24fab51ca5ec5bab5cca20fc38b8b5b42ff6bd7b70cbd978d2c99128a47d048e": {
+      "app_id": "vita-auto",
+      "title_id": "VITAUTO01",
+      "asset": {
+        "repo": "gavwalsh15/vita_auto",
+        "tag": "v0.2.3",
+        "release_id": 505451342,
+        "asset_id": 978455160,
+        "name": "vita-auto-v0.2.3-diagnostic.zip",
+        "url": "https://github.com/Gavwalsh15/Vita_Auto/releases/download/v0.2.3/vita-auto-v0.2.3-diagnostic.zip",
+        "size": 833012,
+        "updated_at": "2026-12-31T14:20:15Z",
+        "digest": "sha256:3fbe19126c655c23d539c95f176a1b5cd1cd6f1027845a3e22b21514d9ba25eb"
+      },
+      "result": {
+        "status": "VPK_FOUND",
+        "matches": [
+          {
+            "entry": "vita-auto-v0.2.3-diagnostic/vita_auto.vpk",
+            "size": 763498,
+            "sha256": "c6ef061bb80951d107fa22fedb7553e0ffa1d7d419b01876130a6fae8d1c2989",
+            "title_id": "VITAUTO01"
+          }
+        ],
+        "vpk_entries": 1,
+        "outer_sha256": "3fbe19126c655c23d539c95f176a1b5cd1cd6f1027845a3e22b21514d9ba25eb"
+      }
     }
   }
 }
