@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-12-25",
   "sz": 2256117,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafsl-ps-vita/f68f1be10e7cba72585f4728af487eb3032bca2473aae729fcb5d2187311f211.png",
+  "ic": "https://archive.org/download/psvitaalive-fnafsl-ps-vita-fnsl00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafsl-ps-vita/c84f39c0caa159e27f16803181636c4a3097027c79e8f08935f4bc9feb306e8b.png"
+    "https://archive.org/download/psvitaalive-fnafsl-ps-vita-fnsl00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1464934951",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/noxgp/fnafSL_ps_vita/releases/download/v1.0.0/FNaFSL_Vita_v1.0.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-fnafsl-ps-vita-fnsl00001/fnafsl-ps-vita%20v1.0.0.vpk",
       "rec": true
     }
   ]
