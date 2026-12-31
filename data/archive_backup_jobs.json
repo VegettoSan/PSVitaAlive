@@ -118,6 +118,21 @@
       "sha256": "beb424acc21fef983d028fd8ce5278ba5330018a9f05eb7806c48f27d9a5003b",
       "md5": "e31410f28fd7918f29008c1329cdf577",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2026-12-31T14:41:41+00:00"
+    },
+    "kinghts-and-merchants-psvita": {
+      "version": "1.2",
+      "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.2/kam_vita.vpk",
+      "archive_identifier": "psvitaalive-kinghts-and-merchants-psvita-kamr00001",
+      "filename": "kinghts-and-merchants-psvita v1.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T14:41:51+00:00",
+      "size_bytes": 4939261,
+      "title_id": "KAMR00001",
+      "sha256": "e805222d8acf822f441c2cb808a5b4ef1403eacfd8b17e223acfc0b5ef0eb8aa",
+      "md5": "3412f997855cd1e1475b252e7467ec5d",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -570,6 +585,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-31T07:26:37+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "umd-player",
+      "version": "1.3.3",
+      "source_url": "https://github.com/xesf/umd-player/releases/download/v1.3.3/umdplayer-v1.3.3.vpk",
+      "queued_at": "2026-12-31T14:41:41+00:00",
+      "last_deferred_at": "2026-12-31T14:41:41+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
