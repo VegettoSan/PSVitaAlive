@@ -2,8 +2,8 @@
   "id": "openfuel",
   "tid": "FUELIG001",
   "n": "OpenFUEL",
-  "d": "Open-source native PS Vita reimplementation of FUEL (2009), the open-world off-road racing game. Needs your own PC copy.",
-  "ld": "OpenFUEL is an open-source native reimplementation of FUEL (Asobo Studio / Codemasters, 2009) for the PlayStation Vita. No game files are included: you need your own installed copy of FUEL for PC.\n\nWHAT WORKS\n- The whole open world streamed from your PC copy's files, with day and night, rain, snow, storms and lightning\n- Career races, challenges and free ride against computer drivers, with the game's vehicles, handling and visible damage (no online play)\n- The game's menus, Bink intro/zone films, localised texts and trophies\n- Music: original PC music (default), procedural music written for this port (included in the larger VPK), or your own audio files (MP3, AAC, M4A, OGG, OPUS, FLAC, WAV)\n- Targets 30 FPS (29.8 FPS average across all 72 career races measured on a real PS Vita), with Quality and Performance display modes\n- Precompiled shader programs are bundled in the VPK so libshacccg.suprx is not needed for the tested PC edition\n\nTWO VPK OPTIONS\n- VPK (10 MB): everything except the optional procedural music\n- VPK (with procedural music) (350 MB): the same program plus the CC0 procedural free-ride and race music packs\n\nPLEASE KNOW\n- PC saves cannot be used; you start a new save on the Vita\n- Only one edition of the PC game has been tested so far\n\nUnofficial fan project, not affiliated with Asobo Studio, Codemasters or Sony.",
+  "d": "Open-source native PS Vita reimplementation of FUEL (2009), the open-world off-road racing game.",
+  "ld": "OpenFUEL is an open-source native reimplementation of FUEL (Asobo Studio / Codemasters, 2009) for the PlayStation Vita.\n\nWHAT WORKS\n- The whole open world streamed from the PC game files, with day and night, rain, snow, storms and lightning\n- Career races, challenges and free ride against computer drivers, with the game's vehicles, handling and visible damage (no online play)\n- The game's menus, Bink intro/zone films, localised texts and trophies\n- Music: original PC music (default), procedural music written for this port (included in the larger VPK), or your own audio files (MP3, AAC, M4A, OGG, OPUS, FLAC, WAV)\n- Targets 30 FPS (29.8 FPS average across all 72 career races measured on a real PS Vita), with Quality and Performance display modes\n- Precompiled shader programs are bundled in the VPK so libshacccg.suprx is not needed for the tested PC edition\n\nTWO VPK OPTIONS\n- VPK (10 MB): everything except the optional procedural music\n- VPK (with procedural music) (350 MB): the same program plus the CC0 procedural free-ride and race music packs\n\nPLEASE KNOW\n- PC saves cannot be used; you start a new save on the Vita\n\nUnofficial fan project, not affiliated with Asobo Studio, Codemasters or Sony.",
   "aids": [
     "marcolaux"
   ],
@@ -16,7 +16,7 @@
   "v": "1.0.1",
   "vd": "2026-12-31",
   "cl": "1.0.1:\n- Fixed collision on the ramps and scenery of the first career race and similar objects in other career races.\n- Added L + START to change the camera view and updated the in-game controls diagram.",
-  "req": "- Your own installed copy of FUEL for PC (only one PC edition has been tested).\n- About 4.5 GB free on ux0: (5.3 GB for the version with procedural music).\n- No extra plugins or libshacccg.suprx required for the tested PC edition (precompiled shaders are bundled in the VPK).\n\nInstallation:\n1. Copy everything inside your installed PC FUEL folder (the folder containing FUEL.exe, WORLD, DATAS, MUSIC, etc.) to ux0:data/fuel/ so that ux0:data/fuel/WORLD/USA1.DPC exists.\n2. Install one of the two VPKs (10 MB standard or 350 MB with procedural music).\n3. Launch FUEL from the LiveArea.",
+  "req": "- Game Files extracted to ux0:data/FUEL/ (or copy your own PC FUEL installation to ux0:data/fuel/).\n- About 4.5 GB free on ux0: (5.3 GB for the version with procedural music; extra space needed during ZIP extraction).\n- No extra plugins or libshacccg.suprx required for the tested PC edition (precompiled shaders are bundled in the VPK).",
   "sz": 10069412,
   "st": "Verified",
   "l": [
@@ -32,6 +32,16 @@
       "n": "VPK (with procedural music)",
       "u": "https://github.com/marcolaux/openfuel/releases/download/1.0.1/openfuel-vita-1.0.1-with-music.vpk",
       "sz": 350560510
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/fuel_2009/FUEL.zip",
+      "sz": 3671804712,
+      "xp": "ux0:data/",
+      "ips": [
+        "FUEL"
+      ]
     },
     {
       "t": "Official Website",
