@@ -70,11 +70,11 @@
       "title_id": "VRPS50001",
       "sha256": "44727d86c4e8cf8078f675be173c1fa820095518c633218389ea63eb2e51e357",
       "md5": "a744725b09470dde8b6820f8914fc342",
-      "reconcile_checks": 2,
+      "reconcile_checks": 3,
       "retry_uploads": 0,
-      "last_checked_at": "2026-12-31T14:51:52+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Archive.org VPK public download unavailable"
+      "last_checked_at": "2026-12-31T21:32:14+00:00",
+      "recovery_status": "RETRY_READY",
+      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
     }
   },
   "superseded": {
@@ -496,28 +496,20 @@
   },
   "deferred": [
     {
-      "app_id": "kinghts-and-merchants-psvita",
-      "version": "1.2",
-      "source_url": "https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v1.2/kam_vita.vpk",
-      "queued_at": "2026-12-31T14:43:23+00:00",
-      "last_deferred_at": "2026-12-31T14:43:23+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
-      "app_id": "vitarps5",
-      "version": "4.2.3-beta.2",
-      "source_url": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-31T14:51:52+00:00",
-      "last_status": "VERIFYING"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2026-12-31T21:29:13+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "vitarps5",
+      "version": "4.2.3-beta.2",
+      "source_url": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
+      "queued_at": "2026-12-30T23:48:21+00:00",
+      "last_deferred_at": "2026-12-31T21:32:14+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
