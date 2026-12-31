@@ -16,13 +16,13 @@
   "v": "beta-1",
   "vd": "2026-12-31",
   "sz": 1252197,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/a9bb444c2bd7e92bcaf20f4fbc6a93c438b9ab88fcd67dc4d3ef9464fc7590ee.png",
+  "ic": "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/21aedf649e864d08ea98cbeeff816adf1c73cec77ab2bc34183b50365e87f39d.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/8f1e5d8e54f24ca0d4f4d15ae31d06ffa67e3abb0e8a4ea4f1c709637b8cd43c.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/745d22f9023454e31f79a1bff148b7b7f66a0e25831357256ea85cd128d01b24.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/842696c04e37f7a2449a8741af53ead912a1a828c10ef0cc2bfe06e2207bbe27.jpg",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/yokai-watch-2-vita/98874d6f525cc45176a2ebdfd5fec3143a51760c606ca76eac7615d230a4d75b.png"
+    "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_01.jpg",
+    "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_02.jpg",
+    "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_03.jpg",
+    "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_04.jpg",
+    "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/shot_05.png"
   ],
   "sn": "Orbit",
   "si": "gh:1519346664",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/leshamalow/yokai-watch-2-vita/releases/download/beta-1/yokai-watch-2-vita.vpk",
+      "u": "https://archive.org/download/psvitaalive-yokai-watch-2-vita-clkw00002/yokai-watch-2-vita%20beta-1--d6c7dc5b78cc668137cf6f70.vpk",
       "rec": true
     }
   ]
