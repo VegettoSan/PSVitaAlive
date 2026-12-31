@@ -16,9 +16,9 @@
   "v": "30h",
   "vd": "2026-12-31",
   "sz": 16810254,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png",
+  "ic": "https://archive.org/download/psvitaalive-champions-of-norrath-psvita-conr00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png"
+    "https://archive.org/download/psvitaalive-champions-of-norrath-psvita-conr00001/icon0.png"
   ],
   "sn": "Orbit",
   "si": "gh:1518629572",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/download/30h/conr.vpk",
+      "u": "https://archive.org/download/psvitaalive-champions-of-norrath-psvita-conr00001/champions-of-norrath-psvita%2030h--a8da0436098832b06e8cbf83.vpk",
       "rec": true
     }
   ]
