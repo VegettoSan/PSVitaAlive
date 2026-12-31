@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/835c1a70c83e149187622ca66b4a5a617ad7003b1c79f9845d1292f863ab31c8.png": "shot_01.png"
   },
   "attempted": [
-    "uncharted-x-releases v0.2.0.vpk"
+    "uncharted-x-releases v0.2.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2026-12-31T22:55:38+00:00",
