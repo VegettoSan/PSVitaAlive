@@ -93,21 +93,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "project-zero": {
-      "version": "2.3.0",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.3.0/Project-Zero-EU-25th.vpk",
-      "archive_identifier": "psvitaalive-project-zero",
-      "filename": "project-zero v2.3.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-30T19:39:26+00:00",
-      "size_bytes": 12177468,
-      "title_id": "PZEROEU01",
-      "sha256": "7098eda2af9fd4a0670ee910fe7d6ca64731f7d27e033e05db7fba952c616749",
-      "md5": "b4ff9ce9f82051555e3889967b52c3e7",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-30T19:40:55+00:00"
-    },
     "coverflow-vita": {
       "version": "1.29",
       "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk",
@@ -611,30 +596,6 @@
       "queued_at": "2026-12-30T23:48:21+00:00",
       "last_deferred_at": "2026-12-30T23:48:21+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "punisher-vita",
-      "version": "0.8.1",
-      "source_url": "https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.1/punisher.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-30T23:48:21+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-digital-devil-saga-1",
-      "version": "r423",
-      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-30T23:48:21+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2026-12-30T23:48:21+00:00",
-      "last_deferred_at": "2026-12-30T23:48:21+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
