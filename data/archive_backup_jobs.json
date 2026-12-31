@@ -122,6 +122,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-31T00:05:20+00:00"
+    },
+    "retrovault-vita": {
+      "version": "2.24",
+      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.24/RetroVault.vpk",
+      "archive_identifier": "psvitaalive-retrovault-vita",
+      "filename": "retrovault-vita v2.24.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T00:40:17+00:00",
+      "size_bytes": 110495605,
+      "title_id": "RETROVLT1",
+      "sha256": "974f6715e98222848c554be1188eacf1e87703410cf6ea29a6f450a0c14e8cc2",
+      "md5": "b27d48adb91ec9bfd8f9c838bb2cefbf",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
