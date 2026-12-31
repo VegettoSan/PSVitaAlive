@@ -93,21 +93,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "coverflow-vita": {
-      "version": "1.29",
-      "source_url": "https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk",
-      "archive_identifier": "psvitaalive-coverflow-vita-cfvita001",
-      "filename": "coverflow-vita v1.29.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-30T19:42:47+00:00",
-      "size_bytes": 101318355,
-      "title_id": "CFVITA001",
-      "sha256": "201d799189a6a113429340496898ddd89a6d9b1f66f14304492b3da965292468",
-      "md5": "dbe4d9b510f4f53533d2fba8c29a5b62",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2026-12-30T19:45:26+00:00"
-    },
     "vitarps5": {
       "version": "4.2.3-beta.2",
       "source_url": "https://github.com/mauricio-gg/vitaki-vitarps5/releases/download/v4.2.3-beta.2/VitaRPS5-v4.2.3-beta.2.vpk",
@@ -557,14 +542,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "project-zero",
-      "version": "2.3.0",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.3.0/Project-Zero-EU-25th.vpk",
-      "queued_at": "2026-12-30T17:04:35+00:00",
-      "last_deferred_at": "2026-12-30T23:48:21+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
     {
       "app_id": "coverflow-vita",
       "version": "1.29",
