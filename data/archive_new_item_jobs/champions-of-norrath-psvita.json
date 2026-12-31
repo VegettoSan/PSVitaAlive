@@ -1,0 +1,44 @@
+{
+  "app_id": "champions-of-norrath-psvita",
+  "identifier": "psvitaalive-champions-of-norrath-psvita-conr00001",
+  "source_url": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/download/30h/conr.vpk",
+  "files": {
+    "champions-of-norrath-psvita 30h--a8da0436098832b06e8cbf83.vpk": {
+      "size": 16810254,
+      "md5": "2666cef868b640ad450b4104dedf5613",
+      "sha256": "3da06b47136a9241b2b0c9a1e52cc3b46f453ac4dc9aac5f5818d6706e9dbf51"
+    },
+    "icon0.png": {
+      "size": 15283,
+      "md5": "2bced574f78200d4e6f0850a1f4b033b",
+      "sha256": "94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343"
+    },
+    "SOURCES.txt": {
+      "size": 539,
+      "md5": "4695d8a2dfa54e9c31ad52b78cbe2b69",
+      "sha256": "ac3c6083d43887e64a65f53ec4317180d3330e9b4eef944fef65786098acff89"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/champions-of-norrath-psvita/94f955806d0c901d57e538929e8a29d6f0e73ad3ad643a0b9f5d45bc8e051343.png": "icon0.png"
+  },
+  "attempted": [
+    "champions-of-norrath-psvita 30h--a8da0436098832b06e8cbf83.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2026-12-31T16:30:46+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "CONR00001",
+    "name": "Champions of Norrath",
+    "search_title": "Champions of Norrath",
+    "version": "30h",
+    "repo": "boruno-dev/champions-of-norrath-psvita",
+    "tag": "30h",
+    "asset": "conr.vpk",
+    "url": "https://github.com/boruno-dev/champions-of-norrath-psvita/releases/download/30h/conr.vpk",
+    "size": 16810254,
+    "sha256": "3da06b47136a9241b2b0c9a1e52cc3b46f453ac4dc9aac5f5818d6706e9dbf51",
+    "creator": "Boruno"
+  }
+}
