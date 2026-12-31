@@ -167,6 +167,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-31T06:28:26+00:00"
+    },
+    "subahibi-psvita": {
+      "version": "1.2.3-rc.1",
+      "source_url": "https://github.com/haskou/subahibi-psvita/releases/download/v1.2.3-rc.1/Subahibi.vpk",
+      "archive_identifier": "psvitaalive-subahibi-psvita",
+      "filename": "subahibi-psvita v1.2.3-rc.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2026-12-31T06:34:24+00:00",
+      "size_bytes": 44344386,
+      "title_id": "SHBI00001",
+      "sha256": "1ce8c018bf5fd640fd95751b22d12c0e7b6cdb47555a947814c56b8f3b25eace",
+      "md5": "3b7982980792af15b330468d37434615",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
