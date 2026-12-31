@@ -1,0 +1,62 @@
+{
+  "id": "pokemon-platinum-vita",
+  "tid": "PKMNPT001",
+  "n": "Pokemon Platinum",
+  "d": "Native single-screen 16:9 widescreen PS Vita port of Pokemon Platinum.",
+  "ld": "Native-speed single-screen 16:9 widescreen (960x544) PlayStation Vita port of Pokemon Platinum (PKMNPT001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores, LiveArea dynamic language switching (EN/DE/FR/ES/IT; CPUE USA Rev 1 for EN), Fulldex pause menu, RetroAchievements, Action Replay cheats, Display filters, and 60 FPS Companion HUD.",
+  "aids": [
+    "arfatnaik0"
+  ],
+  "cid": "ports",
+  "sids": [
+    "adventure",
+    "rpg"
+  ],
+  "v": "1.0.0",
+  "vd": "2027-01-01",
+  "req": "libshacccg.suprx (required), CapUnlocker (recommended for 4-core performance), Game Files in ux0:data/PKMNPT/",
+  "sz": 107975375,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-Platinum-v1.0.0.vpk",
+      "sz": 107975375,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Game Files",
+      "u": "https://archive.org/download/pkm-plat/PKMNPT-data-v1.0.0.zip",
+      "sz": 254790998,
+      "xp": "ux0:data/",
+      "ips": [
+        "PKMNPT"
+      ]
+    },
+    {
+      "t": "Plugin",
+      "n": "CapUnlocker 1.4 (Recommended)",
+      "u": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
+      "sz": 5256,
+      "xp": "ur0:tai/",
+      "sec": "*KERNEL",
+      "ln": "ur0:tai/CapUnlocker.skprx",
+      "rq": false
+    },
+    {
+      "t": "Repository",
+      "n": "Source",
+      "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"
+    }
+  ],
+  "ic": "https://archive.org/download/icon0_20261231_2149/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-LiveArea.png",
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-Twinleaf.png",
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-Menu.png",
+    "https://raw.githubusercontent.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/main/images/Platinum-Languages.png"
+  ],
+  "dsz": 254790998
+}
