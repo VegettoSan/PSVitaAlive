@@ -137,20 +137,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-30T23:48:21+00:00"
-    },
-    "bubblix-manager": {
-      "version": "1.03",
-      "source_url": "https://github.com/theheroGAC/Bubblix-Manager/releases/download/1.03/BubblixManager.vpk",
-      "archive_identifier": "psvitaalive-bubblix-manager-bblx00000",
-      "filename": "bubblix-manager v1.03.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2026-12-31T00:02:25+00:00",
-      "size_bytes": 3900800,
-      "title_id": "BBLX00000",
-      "sha256": "80151982b27d2e7db0114f3cf3a5486daa14452fe2d37749fc9bdd792c7a77aa",
-      "md5": "d9fbdbc7c5534b70768f760e420815d8",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
