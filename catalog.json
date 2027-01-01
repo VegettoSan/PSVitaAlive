@@ -106,6 +106,46 @@
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.7.0"
   },
   {
+    "id": "fnafworld-ps-vita",
+    "tid": "FNAFW0001",
+    "n": "FNaF World",
+    "d": "Unofficial native PS Vita port of FNaF World. Clickteam Fusion runtime written in C++, you supply your own game files.",
+    "ld": "An unofficial PS Vita port of **FNaF World** (Android version 1.0).",
+    "aids": [
+      "noxgp"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- ⚠️ No game files are included. You need your own copy of the FNaF World Android APK.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF World Android APK (and, optionally, the PC version for its extra animations).\n- You need a Vita with HENkaku/Ensō and VitaShell, Python 3 on a computer (Windows, Mac or Linux) or on an Android phone (Termux), and your own FNaF World Android APK.\n- build_data.py writes fnafworld_data/game/ (the game data) and, with --vpk, fnafworld_data/FNaFWorld_Vita_full.vpk. Instead of the full VPK you can also install FNaFWorld_Vita.vpk and copy the game folder to ux0:data/fnafworld/, so that ux0:data/fnafworld/game/game.ccn exists. If the game says \"Game data not found\", check that path.",
+    "st": "Archive",
+    "v": "1.0.4",
+    "vd": "2027-01-01",
+    "sz": 2977203,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/4c1f5f6f5cb9332c4c98dbc9f2f6121631b1e457c9b700ed130faae884ee03d3.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/26765ef0edda9630ad5375a004f5d080f50ce0e201f8fc3c7d6dc10fcfbcf6d2.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1495237145",
+    "su": "https://github.com/noxgp/fnafworld_ps_vita",
+    "rp": "https://github.com/noxgp/fnafworld_ps_vita/releases/tag/v1.0.1",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/noxgp/fnafworld_ps_vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.4/FNaFWorld_Vita.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "nfs3",
     "tid": "NFS300001",
     "n": "Need for Speed III: Hot Pursuit",
@@ -292,6 +332,50 @@
     "dsz": 254790998
   },
   {
+    "id": "princesse-lila",
+    "tid": "PRLA00001",
+    "n": "Princesse Lila",
+    "d": "A first platformer for 4-year-olds: spoken hints in English, Spanish or French, no death, 42 levels in 7 worlds.",
+    "ld": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken, in English, Spanish or French (the console language by default, changeable on a settings screen), there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\n\n42 short levels in 7 worlds, picked on a world map: meadow, magic garden, beach, forest, snowy mountain, starry sky and night castle. Each level introduces one idea (jumping higher, gaps, enemies, moving and sinking platforms, slippery ice, low gravity, buttons that open doors). Progress is saved, with a crown for each finished level and a flag for each finished world. Runs at 60 fps.",
+    "aids": [
+      "hoopshaker"
+    ],
+    "cid": "games",
+    "sids": [
+      "platformer",
+      "casual"
+    ],
+    "req": "- Extended permissions (unsafe homebrew enabled in HENkaku settings)",
+    "st": "Archive",
+    "v": "03.00",
+    "vd": "2027-01-01",
+    "sz": 31855795,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/carte.png",
+      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/champignons.png",
+      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/radeaux.png",
+      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/final.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1494718965",
+    "su": "https://github.com/Hoopshaker/princesse-lila",
+    "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v02.10",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Hoopshaker/princesse-lila"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v03.00/princesse-03.00.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "project-zero",
     "tid": "PZEROEU01",
     "n": "Project Zero (Fatal Frame)",
@@ -423,6 +507,46 @@
       }
     ],
     "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/umao-v1.1"
+  },
+  {
+    "id": "uncharted-x-releases",
+    "tid": "UNCX00001",
+    "n": "uncharted-x",
+    "d": "Releases repository for the Uncharted X: The Dark Secret reimplementation",
+    "ld": "Builds of an unofficial engine, written from scratch, that runs *Uncharted: Golden Abyss* (PS Vita, 2012) on other systems. It is work in progress: all 39 chapters have been played from start to end, but faults remain.",
+    "aids": [
+      "xesf"
+    ],
+    "cid": "utilities",
+    "sids": [
+      "launcher"
+    ],
+    "req": "- no data",
+    "st": "Archive",
+    "v": "0.3.0",
+    "vd": "2027-01-01",
+    "sz": 1236342,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/930fe642696e8d9348c867194346ff7cf56a2acf75886c78ad9d2045a6a13e9f.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/835c1a70c83e149187622ca66b4a5a617ad7003b1c79f9845d1292f863ab31c8.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1516703805",
+    "su": "https://github.com/xesf/uncharted-x-releases",
+    "rp": "https://github.com/xesf/uncharted-x-releases/releases/tag/v0.2.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/xesf/uncharted-x-releases"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/xesf/uncharted-x-releases/releases/download/v0.3.0/uncharted-x-v0.3.0-vita.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "void-trader",
@@ -1550,46 +1674,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-umd-player/umd-player%20v1.3.3.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "uncharted-x-releases",
-    "tid": "UNCX00001",
-    "n": "uncharted-x",
-    "d": "Releases repository for the Uncharted X: The Dark Secret reimplementation",
-    "ld": "Builds of an unofficial engine, written from scratch, that runs *Uncharted: Golden Abyss* (PS Vita, 2012) on other systems. It is work in progress: all 39 chapters have been played from start to end, but faults remain.",
-    "aids": [
-      "xesf"
-    ],
-    "cid": "utilities",
-    "sids": [
-      "launcher"
-    ],
-    "req": "- no data",
-    "st": "Archive",
-    "v": "0.2.0",
-    "vd": "2026-12-31",
-    "sz": 1218683,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/930fe642696e8d9348c867194346ff7cf56a2acf75886c78ad9d2045a6a13e9f.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/835c1a70c83e149187622ca66b4a5a617ad7003b1c79f9845d1292f863ab31c8.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1516703805",
-    "su": "https://github.com/xesf/uncharted-x-releases",
-    "rp": "https://github.com/xesf/uncharted-x-releases/releases/tag/v0.2.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/xesf/uncharted-x-releases"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/xesf/uncharted-x-releases/releases/download/v0.2.0/uncharted-x-v0.2.0-vita.vpk",
         "rec": true
       }
     ]
@@ -5645,46 +5729,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-daioujou-vita-ddpd00001/daioujou-vita%20v1.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "fnafworld-ps-vita",
-    "tid": "FNAFW0001",
-    "n": "FNaF World",
-    "d": "Unofficial native PS Vita port of FNaF World. Clickteam Fusion runtime written in C++, you supply your own game files.",
-    "ld": "An unofficial PS Vita port of **FNaF World** (Android version 1.0).",
-    "aids": [
-      "noxgp"
-    ],
-    "cid": "ports",
-    "sids": [
-      "other"
-    ],
-    "req": "- ⚠️ No game files are included. You need your own copy of the FNaF World Android APK.\n- This repository contains no game files. You need your own legally obtained copy of the FNaF World Android APK (and, optionally, the PC version for its extra animations).\n- You need a Vita with HENkaku/Ensō and VitaShell, Python 3 on a computer (Windows, Mac or Linux) or on an Android phone (Termux), and your own FNaF World Android APK.\n- build_data.py writes fnafworld_data/game/ (the game data) and, with --vpk, fnafworld_data/FNaFWorld_Vita_full.vpk. Instead of the full VPK you can also install FNaFWorld_Vita.vpk and copy the game folder to ux0:data/fnafworld/, so that ux0:data/fnafworld/game/game.ccn exists. If the game says \"Game data not found\", check that path.",
-    "st": "Archive",
-    "v": "1.0.3",
-    "vd": "2026-12-26",
-    "sz": 2955673,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/4c1f5f6f5cb9332c4c98dbc9f2f6121631b1e457c9b700ed130faae884ee03d3.png",
-    "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/fnafworld-ps-vita/26765ef0edda9630ad5375a004f5d080f50ce0e201f8fc3c7d6dc10fcfbcf6d2.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1495237145",
-    "su": "https://github.com/noxgp/fnafworld_ps_vita",
-    "rp": "https://github.com/noxgp/fnafworld_ps_vita/releases/tag/v1.0.1",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/noxgp/fnafworld_ps_vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/noxgp/fnafworld_ps_vita/releases/download/v1.0.3/FNaFWorld_Vita.vpk",
         "rec": true
       }
     ]
@@ -12198,50 +12242,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-open-desktop-adventures-odaa00001/open-desktop-adventures%20v1.0.0.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "princesse-lila",
-    "tid": "PRLA00001",
-    "n": "Princesse Lila",
-    "d": "A first platformer for 4-year-olds: spoken hints in English, Spanish or French, no death, 42 levels in 7 worlds.",
-    "ld": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken, in English, Spanish or French (the console language by default, changeable on a settings screen), there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\n\n42 short levels in 7 worlds, picked on a world map: meadow, magic garden, beach, forest, snowy mountain, starry sky and night castle. Each level introduces one idea (jumping higher, gaps, enemies, moving and sinking platforms, slippery ice, low gravity, buttons that open doors). Progress is saved, with a crown for each finished level and a flag for each finished world. Runs at 60 fps.",
-    "aids": [
-      "hoopshaker"
-    ],
-    "cid": "games",
-    "sids": [
-      "platformer",
-      "casual"
-    ],
-    "req": "- Extended permissions (unsafe homebrew enabled in HENkaku settings)",
-    "st": "Archive",
-    "v": "02.10",
-    "vd": "2026-12-13",
-    "sz": 31774959,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
-    "ss": [
-      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/carte.png",
-      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/champignons.png",
-      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/radeaux.png",
-      "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/final.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1494718965",
-    "su": "https://github.com/Hoopshaker/princesse-lila",
-    "rp": "https://github.com/Hoopshaker/princesse-lila/releases/tag/v02.10",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Hoopshaker/princesse-lila"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk",
         "rec": true
       }
     ]
