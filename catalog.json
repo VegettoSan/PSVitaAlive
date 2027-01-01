@@ -89,7 +89,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.4.1/NFS3-v1.4.1-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs3/nfs3%20v1.4.1.vpk",
         "rec": true
       }
     ]
@@ -130,7 +130,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0.6/NFS4-v1.0.6-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfs4-nfs400001/nfs4%20v1.0.6.vpk",
         "rec": true
       }
     ]
@@ -584,13 +584,13 @@
     "v": "1.0.1",
     "vd": "2026-12-31",
     "sz": 4125635,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/f411c9a01649da35a531b46ccd70cd52ccdcffd9c0380ceb00d7e3baa738bd7e.png",
+    "ic": "https://archive.org/download/psvitaalive-broforce-vita-brof00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/12a241ef41f249b4ff48025cad89485abd836825ce6f2f0939070ad8dd93ad72.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/2a19ea9022dd06a5beb488e30419c7cb3c2f979ee24477ed86aa4fab9325d161.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/1889016758f4832c82930c758cd4370e558065a649962451a38b0fff2556ac78.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/4d16dbbcbc615181b0244d2a8b65fa995529dddb7fb46d5de0e3a1239f465bda.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/broforce-vita/9d9dd0acaf4fb53e418b3fbbc6b59d93958c7dfb062b1915f0839373e2542608.png"
+      "https://archive.org/download/psvitaalive-broforce-vita-brof00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-broforce-vita-brof00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-broforce-vita-brof00001/shot_03.png",
+      "https://archive.org/download/psvitaalive-broforce-vita-brof00001/shot_04.png",
+      "https://archive.org/download/psvitaalive-broforce-vita-brof00001/shot_05.png"
     ],
     "sn": "Orbit",
     "si": "gh:1515425962",
@@ -605,7 +605,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.1/broforce.vpk",
+        "u": "https://archive.org/download/psvitaalive-broforce-vita-brof00001/broforce-vita%20v1.0.1.vpk",
         "rec": true
       }
     ]
