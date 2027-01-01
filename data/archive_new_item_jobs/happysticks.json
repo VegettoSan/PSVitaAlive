@@ -1,0 +1,37 @@
+{
+  "app_id": "happysticks",
+  "identifier": "psvitaalive-happysticks-hpstk0001",
+  "source_url": "https://github.com/n-kremeris/happysticks/releases/download/v1.5.0/Happysticks.vpk",
+  "files": {
+    "happysticks v1.5.0.vpk": {
+      "size": 93480,
+      "md5": "e5c38277001c55f99ca0497354680980",
+      "sha256": "4fa22cffafd2a0ba5eb9337b794833a4f119b61225fe89cf4aad2730bdefbbb3"
+    },
+    "SOURCES.txt": {
+      "size": 327,
+      "md5": "c4dc3b0710acc0a063ca1f6db9a28fa9",
+      "sha256": "5adead8343d00fe682672370b2983a437978b2ee8fdd7268d6a0788ef56f9ab3"
+    }
+  },
+  "media": {},
+  "attempted": [
+    "happysticks v1.5.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2027-01-01T21:00:39+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "HPSTK0001",
+    "name": "Happysticks",
+    "search_title": "Happysticks",
+    "version": "1.5.0",
+    "repo": "n-kremeris/happysticks",
+    "tag": "v1.5.0",
+    "asset": "Happysticks.vpk",
+    "url": "https://github.com/n-kremeris/happysticks/releases/download/v1.5.0/Happysticks.vpk",
+    "size": 93480,
+    "sha256": "4fa22cffafd2a0ba5eb9337b794833a4f119b61225fe89cf4aad2730bdefbbb3",
+    "creator": "Norbert Kremeris"
+  }
+}
