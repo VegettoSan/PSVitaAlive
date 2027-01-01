@@ -55,6 +55,57 @@
     "ua": "2026-08-13T15:34:48.333586+00:00"
   },
   {
+    "id": "autoplugin-rt3",
+    "tid": "RTAP00001",
+    "n": "AutoPlugin Rt:3",
+    "d": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.",
+    "ld": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.\n\nHow to use it:\n- Copy ur0:tai/config.txt to a PC, then open the app\n- Open Plugins, then the catalogue, choose one and press Cross to install it\n- Start on the first page searches everything: plugins, apps, games, pages\n- Press Cross on an installed plugin to turn it on or off\n- Select opens the quick panel from any page, Start the options of a list\n- Restart the Vita when you have finished: the app checks for conflicts first\n- If the Vita does not start, turn it on holding L, open the app and choose Plugins > Time machine, and go back to a point that worked\n\nWhat it does:\n- A time machine for config.txt: every change, whoever made it\n- Plugins by category and by game, with their date, parts, conflicts and firmware\n- Folders by topic, with a frame around the plugins that cannot stay together\n- Profiles of config.txt, and an undo for updates\n- SD2Vita, screen and speed, boot animations and sounds, Quick Menu\n- UMA0! Toolset, in Games: starts the games on uma0: without swapping memories, all from here\n- Apps, saves and useless files, in 11 languages\n- Tai Zeppelin, SettingsDeploy and Esplora Risorse are in the plugin list\n\nBased on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0). Used on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.7.0 has only passed tests on a PC. Written with the help of AI.",
+    "aids": [
+      "silvercrow"
+    ],
+    "cid": "plugins",
+    "sids": [
+      "system",
+      "quality-of-life"
+    ],
+    "v": "3.7.0",
+    "vd": "2027-01-01",
+    "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
+    "sz": 12599411,
+    "st": "Verified",
+    "ic": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_01.png",
+      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_02.png",
+      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/autoplugin-rt3%20v3.7.0.vpk",
+        "sz": 12599411,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
+      },
+      {
+        "t": "Documentation",
+        "n": "User guide",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/docs/GUIDE.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+      }
+    ],
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.7.0"
+  },
+  {
     "id": "nfs3",
     "tid": "NFS300001",
     "n": "Need for Speed III: Hot Pursuit",
@@ -325,6 +376,55 @@
     "cl": "v2.0.0 Stable (PZEROEU01, APP_VER=02.00): full MikuPan v1.0.0+ (5a11cd66) parity including flashlight starbursts/halos, ghost glow/trails/fade-out, depth focus, cutscene fade fixes, pond clipping, courtyard rope shadows, enlarged 16:9 mini map, and Original Title Screen option. Fixes Nights 2–4 out-of-bounds and pointer crashes (including Night 4 R023_IKESU and Magatoki animation release), repairs multi-slot EU photo album loading/saving with exported PNGs, and delivers hardware-verified locked 30 FPS at native 960 × 544 across all 5 chapters, rooms, and 20 Battle Mode stages (including the fixed Night 1 mirror). Includes optional Japanese voices/movies + Japanese game text (JapaneseText.bin in the updated data pack), runtime 3D resolution scaling, GPU YUV420p FMVs, gyro aiming, borderless ad0 LiveArea, and native PS Vita auto-updater."
   },
   {
+    "id": "umao",
+    "tid": "SPDWUMA01",
+    "n": "UMAO!",
+    "d": "The games on uma0: finally start, without swapping memories. PS Vita games, homebrew, PSP and PS1, all with a bubble.",
+    "ld": "The games on uma0: finally start, without swapping memories. PS Vita games, homebrew, PSP and PS1, all with a bubble.\n\nHow to use it:\n- Open UMAO!, choose a game and press Cross\n- If it needs a bubble, the app makes it: a few MB on ux0:, the game stays on uma0:\n- The first time, say yes to its plugin. When a game has started: START > Install the plugin for good\n- PSP and PS1 need Adrenaline and AdrBubbleBooter\n\nTried on a PS Vita 1000 (OLED) with firmware 3.65 Ensō, with homebrew and encrypted games up to 4 GB: not every game has been tried. If one stops, START > Encrypted games has a Method B. Deleting a bubble from the LiveArea also deletes its saves. Written with the help of AI.",
+    "aids": [
+      "silvercrow"
+    ],
+    "cid": "system",
+    "sids": [
+      "storage"
+    ],
+    "v": "1.1",
+    "vd": "2027-01-01",
+    "req": "- Firmware 3.65 with Ensō or HENkaku, and unsafe homebrew enabled\n- A memory mounted as uma0:\n- Its kernel plugin is inside the app, which turns it on only when you say yes\n- PSP and PS1: Adrenaline and AdrBubbleBooter",
+    "sz": 676016,
+    "st": "Verified",
+    "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/grid.png",
+      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/menu.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/umao-v1.1/UMAO.vpk",
+        "sz": 676016,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/tree/master/umao"
+      },
+      {
+        "t": "Documentation",
+        "n": "README",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/umao/README.md"
+      },
+      {
+        "t": "Issues",
+        "n": "Issues",
+        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
+      }
+    ],
+    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/umao-v1.1"
+  },
+  {
     "id": "augustus",
     "tid": "AUGUSTUS1",
     "n": "Augustus",
@@ -514,57 +614,6 @@
     "su": "https://github.com/sabaudaniel/Area51-vita",
     "sn": "GitHub",
     "cl": "- Invisible enemies: enemies and objects no longer stop being drawn in long sessions, most often after turning into a mutant.\n- Black walls: walls no longer turn black or disappear when shots explode near them.\n- Stray grenades: on the Vita, grenades are thrown only from the top right corner of the screen.\n- Aiming: holding L, or L2 on a controller, now counts as one press.\n- DualShock 4 through ds4vita: the touch corners are off while you use the controller.\n- Controller vibration for DualShock 3 and 4 on a PS TV. Not yet tested on a PS TV.\n- Fuller shader cache: over 30 more prepared shaders, for fewer short pauses."
-  },
-  {
-    "id": "autoplugin-rt3",
-    "tid": "RTAP00001",
-    "n": "AutoPlugin Rt:3",
-    "d": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.",
-    "ld": "Installs, updates and repairs the plugins of your PS Vita from one app, with a check before anything is written.\n\nHow to use it:\n- Copy ur0:tai/config.txt to a PC, then open the app\n- Open Plugins, then the catalogue, choose one and press Cross to install it\n- Start on the first page searches everything: plugins, apps, games, pages\n- Press Cross on an installed plugin to turn it on or off\n- Select opens the quick panel from any page, Start the options of a list\n- Restart the Vita when you have finished: the app checks for conflicts first\n- If the Vita does not start, turn it on holding L, open the app and choose Plugins > Time machine, and go back to a point that worked\n\nWhat it does:\n- A time machine for config.txt: every change, whoever made it\n- Plugins by category and by game, with their date, parts, conflicts and firmware\n- Folders by topic, with a frame around the plugins that cannot stay together\n- Profiles of config.txt, and an undo for updates\n- SD2Vita, screen and speed, boot animations and sounds, Quick Menu\n- Apps, saves and useless files, in 11 languages\n- Tai Zeppelin, SettingsDeploy and Esplora Risorse are in the plugin list\n\nBased on AutoPlugin II by theheroGAC and ONElua (CC BY-SA 4.0). Used on a PS Vita 1000 (OLED) with firmware 3.65 Ensō. Still in development: what is new in 3.5.1 has only passed tests on a PC. Written with the help of AI.",
-    "aids": [
-      "silvercrow"
-    ],
-    "cid": "plugins",
-    "sids": [
-      "system",
-      "quality-of-life"
-    ],
-    "v": "3.5.1",
-    "vd": "2026-12-31",
-    "req": "- Ensō or HENkaku, with unsafe homebrew enabled\n- Plugin files are downloaded when you install them\n- Plugins can stop the console from starting: keep a copy of config.txt, and hold L at start to skip them",
-    "sz": 12122729,
-    "st": "Verified",
-    "ic": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_01.png",
-      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_02.png",
-      "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-autoplugin-rt3-rtap00001/autoplugin-rt3%20v3.5.1.vpk",
-        "sz": 12122729,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3"
-      },
-      {
-        "t": "Documentation",
-        "n": "User guide",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/docs/GUIDE.md"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
-      }
-    ],
-    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/v3.5.1"
   },
   {
     "id": "broforce-vita",
@@ -1424,55 +1473,6 @@
     "rp": "https://github.com/ATSPwang618/tsik-vita/releases/tag/0.15",
     "su": "https://github.com/ATSPwang618/tsik-vita",
     "sn": "GitHub"
-  },
-  {
-    "id": "umao",
-    "tid": "SPDWUMA01",
-    "n": "UMAO!",
-    "d": "The games on uma0: finally start, without swapping memories. PS Vita games, homebrew, PSP and PS1, all with a bubble.",
-    "ld": "The games on uma0: finally start, without swapping memories. PS Vita games, homebrew, PSP and PS1, all with a bubble.\n\nHow to use it:\n- Open UMAO!, choose a game and press Cross\n- If it needs a bubble, the app makes it: a few MB on ux0:, the game stays on uma0:\n- The first time, say yes to its plugin. When a game has started: START > Install the plugin for good\n- PSP and PS1 need Adrenaline and AdrBubbleBooter\n\nTried on a PS Vita 1000 (OLED) with firmware 3.65 Ensō, with homebrew and encrypted games up to 4 GB: not every game has been tried. If one stops, START > Encrypted games has a Method B. Deleting a bubble from the LiveArea also deletes its saves. Written with the help of AI.",
-    "aids": [
-      "silvercrow"
-    ],
-    "cid": "system",
-    "sids": [
-      "storage"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-31",
-    "req": "- Firmware 3.65 with Ensō or HENkaku, and unsafe homebrew enabled\n- A memory mounted as uma0:\n- Its kernel plugin is inside the app, which turns it on only when you say yes\n- PSP and PS1: Adrenaline and AdrBubbleBooter",
-    "sz": 753177,
-    "st": "Verified",
-    "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/sce_sys/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/grid.png",
-      "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/docs/shots/menu.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/umao-v1.0/UMAO.vpk",
-        "sz": 753177,
-        "rec": true
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/tree/master/umao"
-      },
-      {
-        "t": "Documentation",
-        "n": "README",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/blob/master/umao/README.md"
-      },
-      {
-        "t": "Issues",
-        "n": "Issues",
-        "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
-      }
-    ],
-    "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/umao-v1.0"
   },
   {
     "id": "umd-player",
@@ -3339,9 +3339,9 @@
     "v": "r64",
     "vd": "2026-12-29",
     "sz": 13868587,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/167f115f605769de19b91f3769b0ebdb7d79b349e02053fffd919bb2db32a9fc.png",
+    "ic": "https://archive.org/download/psvitaalive-p3fes-port-releases-p3fesport/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/b7185b220ec88bf1f5cd872ff44649ba79251b8eb90f8516274732b89852571b.png"
+      "https://archive.org/download/psvitaalive-p3fes-port-releases-p3fesport/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1511256591",
@@ -3356,7 +3356,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/P3FES-port-releases/releases/download/r64/p3fes_n83.vpk",
+        "u": "https://archive.org/download/psvitaalive-p3fes-port-releases-p3fesport/p3fes-port-releases%20r64--c2b8fb0ee220e5aeb7f53553.vpk",
         "rec": true
       }
     ]
