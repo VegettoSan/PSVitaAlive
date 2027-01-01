@@ -11,10 +11,10 @@
   "sids": [
     "storage"
   ],
-  "v": "1.0",
-  "vd": "2026-12-31",
+  "v": "1.1",
+  "vd": "2027-01-01",
   "req": "- Firmware 3.65 with Ensō or HENkaku, and unsafe homebrew enabled\n- A memory mounted as uma0:\n- Its kernel plugin is inside the app, which turns it on only when you say yes\n- PSP and PS1: Adrenaline and AdrBubbleBooter",
-  "sz": 753177,
+  "sz": 676016,
   "st": "Verified",
   "ic": "https://raw.githubusercontent.com/SilverCrow2323/AutoPlugin-Rt3/master/umao/sce_sys/icon0.png",
   "ss": [
@@ -25,8 +25,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/umao-v1.0/UMAO.vpk",
-      "sz": 753177,
+      "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/umao-v1.1/UMAO.vpk",
+      "sz": 676016,
       "rec": true
     },
     {
@@ -45,5 +45,5 @@
       "u": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/issues"
     }
   ],
-  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/umao-v1.0"
+  "rp": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/tag/umao-v1.1"
 }
