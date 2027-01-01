@@ -75,6 +75,20 @@
       "last_checked_at": "2027-01-01T20:39:04+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
+    },
+    "broforce-vita": {
+      "version": "1.0.2",
+      "source_url": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.2/broforce.vpk",
+      "archive_identifier": "psvitaalive-broforce-vita-brof00001",
+      "filename": "broforce-vita v1.0.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-01T23:37:04+00:00",
+      "size_bytes": 4126040,
+      "title_id": "BROF00001",
+      "sha256": "4f77422cf7e83a4113791bb11ab9f816dc9155b213259475dce873fd7c688e49",
+      "md5": "ace61a580ec0d97568388f5871b8b97e",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
