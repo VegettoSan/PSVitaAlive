@@ -72,6 +72,18 @@
         "sha256": "22ecddfe13eee0e6d3b4c5a98eb2a69ac9bfa7b1e928aac300cca6057d9a3b93"
       },
       "created_at": "2026-12-31T14:55:43+00:00"
+    },
+    "7503901dd40615ae209181b4a6e95510be03c5a8aef4f957ddda6c2fd9433f91": {
+      "app_id": "superchix-76",
+      "identifier": "psvitaalive-superchix-76-schix0076",
+      "filename": "media_25d31f0388d5f8b3aaea21ecbfed88f87f5dcd9a2e77b691cd155c5eab9aa475.jpg",
+      "source_url": "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/desert.jpg",
+      "info": {
+        "size": 157139,
+        "md5": "987482adad39a99759281ec3a48997d1",
+        "sha256": "25d31f0388d5f8b3aaea21ecbfed88f87f5dcd9a2e77b691cd155c5eab9aa475"
+      },
+      "created_at": "2027-01-01T17:16:34+00:00"
     }
   },
   "completed": {
