@@ -53,7 +53,8 @@
     "https://raw.githubusercontent.com/Ziegenbeisser/vita-steamlink/main/docs/screenshots/rear-touch-zones.png": "shot_05.png"
   },
   "attempted": [
-    "vita-steam-link v1.01.vpk"
+    "vita-steam-link v1.01.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2027-01-01T21:56:21+00:00",
