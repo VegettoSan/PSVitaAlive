@@ -62,7 +62,7 @@
     "shot_05.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2027-01-01T21:56:21+00:00",
   "source_spec": {
     "automatic": true,
@@ -77,5 +77,6 @@
     "size": 810323,
     "sha256": "8a137a2649ee55005ac2d999580c0dd8a51b06186d00a286e2ac8c8cef7a2547",
     "creator": "Vankash"
-  }
+  },
+  "completed_at": "2027-01-01T23:42:18+00:00"
 }
