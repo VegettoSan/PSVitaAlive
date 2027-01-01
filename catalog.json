@@ -62,6 +62,73 @@
     "dsz": 254790998
   },
   {
+    "id": "augustus",
+    "tid": "AUGUSTUS1",
+    "n": "Augustus",
+    "d": "Port of Augustus for PSVITA.",
+    "ld": "Augustus is a fork of the Julius project that intends to incorporate gameplay changes. The aim of this project is to provide enhanced, customizable gameplay to Caesar 3 using project Julius UI enhancements.\nAugustus is able to load Caesar 3 and Julius saves, however saves made with Augustus will not work outside Augustus.\n\n- PsVitaAlive -",
+    "aids": [
+      "keriew",
+      "devnoname120",
+      "julius-team"
+    ],
+    "cid": "ports",
+    "sids": [
+      "strategy"
+    ],
+    "v": "5.0.0",
+    "vd": "2026-12-31",
+    "req": "- Game Data Files: PC",
+    "sz": 20876406,
+    "st": "Legacy",
+    "ic": "https://archive.org/download/psvitaalive-augustus/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-augustus/shot_01.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-vita.vpk",
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files (Free Community Campaign)",
+        "u": "https://archive.org/download/psvitaalive-augustus/Game%20Files%20for%20PSVA.zip",
+        "sz": 110608156,
+        "xp": "ux0:data/",
+        "ips": [
+          "julius/Desert Oasis.map",
+          "julius/Open Fields.map",
+          "julius/Northern Frontier.map",
+          "julius/Tiber Valley.map",
+          "julius/psvitaalive-community-campaign"
+        ]
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Keriew/augustus/releases"
+      },
+      {
+        "t": "Official Website",
+        "n": "Release Page",
+        "u": "https://github.com/Keriew/augustus/releases/tag/v4.0.0"
+      },
+      {
+        "t": "Repository",
+        "n": "Repositorio",
+        "u": "https://github.com/Keriew/augustus"
+      }
+    ],
+    "sn": "VitaHomebrewDB",
+    "si": "746",
+    "su": "https://github.com/Keriew/augustus",
+    "rp": "https://github.com/Keriew/augustus/releases",
+    "ua": "2026-08-13T15:34:48.456580+00:00"
+  },
+  {
     "id": "devilutionx",
     "tid": "DVLX00001",
     "n": "devilutionX",
@@ -316,6 +383,50 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-champions-of-norrath-psvita-conr00001/champions-of-norrath-psvita%2030h--a8da0436098832b06e8cbf83.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "emustation",
+    "tid": "EMUS00001",
+    "n": "EmuStation",
+    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
+    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
+    "aids": [
+      "dadcapgamer"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "game-boy-advance",
+      "game-boy-color",
+      "snes",
+      "nes",
+      "genesis"
+    ],
+    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
+    "st": "Archive",
+    "v": "0.9.5",
+    "vd": "2026-12-31",
+    "sz": 41705085,
+    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1482848887",
+    "su": "https://github.com/dadcapgamer/EmuStation",
+    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/dadcapgamer/EmuStation"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.5/EmuStation.vpk",
         "rec": true
       }
     ]
@@ -9875,50 +9986,6 @@
         "t": "Download",
         "n": "VPK",
         "u": "https://archive.org/download/psvitaalive-earntodie2vita-e2d200001/earntodie2vita%20v0.1.0-preview.vpk",
-        "rec": true
-      }
-    ]
-  },
-  {
-    "id": "emustation",
-    "tid": "EMUS00001",
-    "n": "EmuStation",
-    "d": "A console-style emulator frontend for the PS Vita, built on libretro cores.",
-    "ld": "A modern retro-emulation frontend for the PlayStation Vita. Pick a system, pick a game, play. It has save states with thumbnails, resume-where-you-left-off, sharp pixel scaling, per-system settings, themes and accent colours. Everything on screen, the menus and the in-game quick menu, is built on Astro, the shared design system for these Vita apps.",
-    "aids": [
-      "dadcapgamer"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "game-boy-advance",
-      "game-boy-color",
-      "snes",
-      "nes",
-      "genesis"
-    ],
-    "req": "- Copy your games to ux0:data/EmuStation/roms/<system>/ (folders: nes snes gb gbc gba sms gg md). ux0:roms/<system>/ is scanned too.\n- Copy your games to ux0:data/EmuStation/roms/<system>/, for example roms/gba/, roms/snes/,\n- BIOS files, where a core needs one (such as gba_bios.bin for accurate GBA), go in\n- the log, ux0:data/EmuStation/log.txt (VitaShell's FTP server is the quickest way to copy it).",
-    "st": "Archive",
-    "v": "0.9.4",
-    "vd": "2026-12-18",
-    "sz": 41625545,
-    "ic": "https://archive.org/download/psvitaalive-emustation/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-emustation/shot_01.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1482848887",
-    "su": "https://github.com/dadcapgamer/EmuStation",
-    "rp": "https://github.com/dadcapgamer/EmuStation/releases/tag/v0.9.0",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/dadcapgamer/EmuStation"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.4.vpk",
         "rec": true
       }
     ]
@@ -52436,73 +52503,6 @@
     "su": "https://github.com/kaonkaon/ztwo",
     "rp": "https://github.com/kaonkaon/ztwo/releases",
     "ua": "2026-08-13T15:34:48.455704+00:00"
-  },
-  {
-    "id": "augustus",
-    "tid": "AUGUSTUS1",
-    "n": "Augustus",
-    "d": "Port of Augustus for PSVITA.",
-    "ld": "Augustus is a fork of the Julius project that intends to incorporate gameplay changes. The aim of this project is to provide enhanced, customizable gameplay to Caesar 3 using project Julius UI enhancements.\nAugustus is able to load Caesar 3 and Julius saves, however saves made with Augustus will not work outside Augustus.\n\n- PsVitaAlive -",
-    "aids": [
-      "keriew",
-      "devnoname120",
-      "julius-team"
-    ],
-    "cid": "ports",
-    "sids": [
-      "strategy"
-    ],
-    "v": "v.4.0.0",
-    "vd": "2023-12-28",
-    "req": "- Game Data Files: PC",
-    "sz": 15627999,
-    "st": "Legacy",
-    "ic": "https://archive.org/download/psvitaalive-augustus/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-augustus/shot_01.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-augustus/augustus.vpk",
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files (Free Community Campaign)",
-        "u": "https://archive.org/download/psvitaalive-augustus/Game%20Files%20for%20PSVA.zip",
-        "sz": 110608156,
-        "xp": "ux0:data/",
-        "ips": [
-          "julius/Desert Oasis.map",
-          "julius/Open Fields.map",
-          "julius/Northern Frontier.map",
-          "julius/Tiber Valley.map",
-          "julius/psvitaalive-community-campaign"
-        ]
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Keriew/augustus/releases"
-      },
-      {
-        "t": "Official Website",
-        "n": "Release Page",
-        "u": "https://github.com/Keriew/augustus/releases/tag/v4.0.0"
-      },
-      {
-        "t": "Repository",
-        "n": "Repositorio",
-        "u": "https://github.com/Keriew/augustus"
-      }
-    ],
-    "sn": "VitaHomebrewDB",
-    "si": "746",
-    "su": "https://github.com/Keriew/augustus",
-    "rp": "https://github.com/Keriew/augustus/releases",
-    "ua": "2026-08-13T15:34:48.456580+00:00"
   },
   {
     "id": "bogglevita-bogglestg",
