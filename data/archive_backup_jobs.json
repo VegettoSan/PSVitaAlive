@@ -58,20 +58,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-28T22:35:00+00:00"
-    },
-    "nfs3": {
-      "version": "1.4.1",
-      "source_url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.4.1/NFS3-v1.4.1-PSVita-nodata.vpk",
-      "archive_identifier": "psvitaalive-nfs3",
-      "filename": "nfs3 v1.4.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-01T06:53:38+00:00",
-      "size_bytes": 5089854,
-      "title_id": "NFS300001",
-      "sha256": "23c44b11dca6388efbd3770b2c7bb264b4d5c5a19a3ce8a8249660b11ece57e6",
-      "md5": "c1bae64dfab1f6dc4b8e6e04018e971a",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
