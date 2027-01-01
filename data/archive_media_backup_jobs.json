@@ -84,6 +84,18 @@
         "sha256": "25d31f0388d5f8b3aaea21ecbfed88f87f5dcd9a2e77b691cd155c5eab9aa475"
       },
       "created_at": "2027-01-01T17:16:34+00:00"
+    },
+    "f80ca2040ba7d75cb2bc55b825afed3cd442bb1148ccc3708b9e72fdaa64351b": {
+      "app_id": "vitals-tls-vita",
+      "identifier": "psvitaalive-vitals-tls-vita",
+      "filename": "media_6b52bbcef2e48d9cdb59bda8e81190919718e4d7ffea259019c585a8578b44e6.png",
+      "source_url": "https://raw.githubusercontent.com/nyirsh/vitals/7c6fd76a5194ff43b753e2f85a638b9ee212cd9a/psv/vitals-app/sce_sys/pic0.png",
+      "info": {
+        "size": 13608,
+        "md5": "527773cfcfff50656e1df0e3224a80a1",
+        "sha256": "6b52bbcef2e48d9cdb59bda8e81190919718e4d7ffea259019c585a8578b44e6"
+      },
+      "created_at": "2027-01-01T17:16:41+00:00"
     }
   },
   "completed": {
