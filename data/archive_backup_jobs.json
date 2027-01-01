@@ -75,20 +75,6 @@
       "last_checked_at": "2027-01-01T11:58:51+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
-    },
-    "autoplugin-rt3": {
-      "version": "3.7.0",
-      "source_url": "https://github.com/SilverCrow2323/AutoPlugin-Rt3/releases/download/v3.7.0/AutoPluginRt3-v3.7.0-standard.vpk",
-      "archive_identifier": "psvitaalive-autoplugin-rt3-rtap00001",
-      "filename": "autoplugin-rt3 v3.7.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-01T17:09:02+00:00",
-      "size_bytes": 12599411,
-      "title_id": "RTAP00001",
-      "sha256": "42d734d4bfac4443a01ff05d72c962c8602e3dbc9a2ba9441499b1e3b58d9150",
-      "md5": "d982fb7e750ffab0cf2cfef2b5a6ede6",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
