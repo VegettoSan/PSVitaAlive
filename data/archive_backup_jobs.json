@@ -88,6 +88,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-31T22:44:01+00:00"
+    },
+    "emustation": {
+      "version": "0.9.5",
+      "source_url": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.5/EmuStation.vpk",
+      "archive_identifier": "psvitaalive-emustation",
+      "filename": "emustation v0.9.5.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-01T03:22:58+00:00",
+      "size_bytes": 41705085,
+      "title_id": "EMUS00001",
+      "sha256": "218cf31a7492bb4feeea7f53e45287f12a8023287cc4a107ddbbfba3e4180987",
+      "md5": "99cb413eea862babd1dd450d5f8396e5",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
