@@ -88,6 +88,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2027-01-01T07:48:02+00:00"
+    },
+    "deus-ex-gxm": {
+      "version": "1.05.1",
+      "source_url": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.05.1/DXV.vpk",
+      "archive_identifier": "psvitaalive-deus-ex-gxm",
+      "filename": "deus-ex-gxm v1.05.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-01T11:55:16+00:00",
+      "size_bytes": 2856900,
+      "title_id": "DXGXM2000",
+      "sha256": "41b3557a12fbf305b65c456b4641528ba43deb024f9eff8b80e003076b43535f",
+      "md5": "b442a6f6d0455be423120fab9df3ca9c",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
