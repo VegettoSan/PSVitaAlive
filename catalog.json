@@ -6271,6 +6271,40 @@
     ]
   },
   {
+    "id": "deus-ex-gxm",
+    "tid": "DXGXM2000",
+    "n": "Deus Ex GXM",
+    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
+    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
+    "aids": [
+      "ater-solis"
+    ],
+    "cid": "ports",
+    "sids": [
+      "fps"
+    ],
+    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
+    "st": "Verified",
+    "v": "1.05.1",
+    "vd": "2026-12-25",
+    "sz": 2856900,
+    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
+    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
+    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.05.1/DXV.vpk",
+        "sz": 2856900,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
+    ]
+  },
+  {
     "id": "fnafsl-ps-vita",
     "tid": "FNSL00001",
     "n": "FNaF Sister Location",
@@ -8844,40 +8878,6 @@
         "u": "https://archive.org/download/psvitaalive-cobaltium-vtbr00001/cobaltium%20v0.18.vpk",
         "rec": true
       }
-    ]
-  },
-  {
-    "id": "deus-ex-gxm",
-    "tid": "DXGXM2000",
-    "n": "Deus Ex GXM",
-    "d": "Native PS Vita port of Deus Ex with an sceGxm renderer.",
-    "ld": "Ater-Solis brings the original Deus Ex to Vita using OpenDE. The VPK does not include the PC game data.",
-    "aids": [
-      "ater-solis"
-    ],
-    "cid": "ports",
-    "sids": [
-      "fps"
-    ],
-    "req": "Requires your own Deus Ex GOTY 1112fm installation or the official 1002f demo. Copy System, Maps, Textures, Sounds and Music to ux0:data/DXV/game-data/. No kubridge or libshacccg plugin is required.",
-    "st": "Verified",
-    "v": "1.05",
-    "vd": "2026-12-21",
-    "sz": 2832800,
-    "ic": "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png",
-    "su": "https://github.com/Ater-Solis/Deus_Ex_GXM",
-    "rp": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/tag/1.02",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.05.vpk",
-        "sz": 2832800,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-deus-ex-gxm/icon0.png"
     ]
   },
   {
