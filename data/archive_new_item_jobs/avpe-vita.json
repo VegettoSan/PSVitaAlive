@@ -1,0 +1,56 @@
+{
+  "app_id": "avpe-vita",
+  "identifier": "psvitaalive-avpe-vita-sldr00773",
+  "source_url": "https://github.com/Zeusthenen/AVPE-Vita/releases/download/v1.0/AVPEE_By_Zeus_v1.0.vpk",
+  "files": {
+    "avpe-vita v1.0.vpk": {
+      "size": 3081339,
+      "md5": "59d6d31cb9b9b86c6396ce3c74f9355e",
+      "sha256": "18ef24573aa99eb60784f7f560c5b4fc0d17bf4aea1a1aea1a055d3c0673f294"
+    },
+    "icon0.png": {
+      "size": 13590,
+      "md5": "d5cc5450b1dbcaf11097d8e58573fad1",
+      "sha256": "915acd775001bf097d4a6e530a95fb86244b3d57e152fb20ed02c9f267e956d2"
+    },
+    "shot_01.png": {
+      "size": 291290,
+      "md5": "baf78121a62898b7b5aa4e2ede3b16f8",
+      "sha256": "64c50226a80286713bda2cc262cc5dd1ef6054d8ba27a860dea502aa1f6f6c96"
+    },
+    "shot_02.png": {
+      "size": 230834,
+      "md5": "1ae2eee590a99912dfc54dbcd6a65672",
+      "sha256": "7466456ff8fa517520edf0450b430377131c273cc0b0a23e95940a5279ba91fd"
+    },
+    "SOURCES.txt": {
+      "size": 803,
+      "md5": "22127c7f48a96b9527ef2de6b200ed09",
+      "sha256": "2520df5b92515d92700a1cbdbe2067a9e72196cf193069ccc2a1a2276777ff60"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/915acd775001bf097d4a6e530a95fb86244b3d57e152fb20ed02c9f267e956d2.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/64c50226a80286713bda2cc262cc5dd1ef6054d8ba27a860dea502aa1f6f6c96.png": "shot_01.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/7466456ff8fa517520edf0450b430377131c273cc0b0a23e95940a5279ba91fd.png": "shot_02.png"
+  },
+  "attempted": [
+    "avpe-vita v1.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2027-01-01T12:47:34+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "SLDR00773",
+    "name": "AVPEE",
+    "search_title": "AVPEE",
+    "version": "1.0",
+    "repo": "Zeusthenen/AVPE-Vita",
+    "tag": "v1.0",
+    "asset": "AVPEE_By_Zeus_v1.0.vpk",
+    "url": "https://github.com/Zeusthenen/AVPE-Vita/releases/download/v1.0/AVPEE_By_Zeus_v1.0.vpk",
+    "size": 3081339,
+    "sha256": "18ef24573aa99eb60784f7f560c5b4fc0d17bf4aea1a1aea1a055d3c0673f294",
+    "creator": "Zeusthenen"
+  }
+}
