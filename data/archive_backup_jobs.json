@@ -70,11 +70,11 @@
       "title_id": "NFSPU0001",
       "sha256": "2737e3061fab172a7ce5b98b8b4d04e02ed3a46d74dbcaa7f14987fa64b9b3fc",
       "md5": "447241bbc6735d676b964142346f29c8",
-      "reconcile_checks": 3,
-      "retry_uploads": 0,
-      "last_checked_at": "2027-01-01T20:37:07+00:00",
-      "recovery_status": "RETRY_READY",
-      "recovery_detail": "Manifest and public URL still absent after spaced checks; identical source bytes may be retried in a later upload slot"
+      "reconcile_checks": 0,
+      "retry_uploads": 1,
+      "last_checked_at": "2027-01-01T20:54:25+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
     "void-trader": {
       "version": "1.9.1",
