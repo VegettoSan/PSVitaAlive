@@ -70,24 +70,11 @@
       "title_id": "NFSPU0001",
       "sha256": "2737e3061fab172a7ce5b98b8b4d04e02ed3a46d74dbcaa7f14987fa64b9b3fc",
       "md5": "447241bbc6735d676b964142346f29c8",
-      "reconcile_checks": 0,
+      "reconcile_checks": 1,
       "retry_uploads": 0,
-      "last_checked_at": "2027-01-01T06:55:06+00:00"
-    },
-    "emu4vita": {
-      "version": "0.82",
-      "source_url": "https://github.com/noword/Emu4VitaPlus/releases/download/v0.82/Emu4VitaPlus_v0.82.vpk",
-      "archive_identifier": "psvitaalive-emu4vita",
-      "filename": "emu4vita v0.82.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-01T07:41:58+00:00",
-      "size_bytes": 200548719,
-      "title_id": "EMU4VPLUS",
-      "sha256": "30d6a6393c20f4808720178d9bcb172ca698106c6f122a0acf38f45bac608d05",
-      "md5": "fef4b78184b06667879301b38c1a4d24",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2027-01-01T07:48:02+00:00"
+      "last_checked_at": "2027-01-01T11:58:51+00:00",
+      "recovery_status": "VERIFYING",
+      "recovery_detail": "Archive.org VPK public download unavailable"
     }
   },
   "superseded": {
@@ -509,11 +496,11 @@
   },
   "deferred": [
     {
-      "app_id": "nfspu",
-      "version": "1.0.5",
-      "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.5/NFSPU-v1.0.5-PSVita-nodata.vpk",
+      "app_id": "emu4vita",
+      "version": "0.82",
+      "source_url": "https://github.com/noword/Emu4VitaPlus/releases/download/v0.82/Emu4VitaPlus_v0.82.vpk",
       "queued_at": "2027-01-01T06:55:06+00:00",
-      "last_deferred_at": "2027-01-01T07:48:36+00:00",
+      "last_deferred_at": "2027-01-01T07:48:02+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -521,15 +508,15 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2027-01-01T07:39:24+00:00",
+      "last_deferred_at": "2027-01-01T11:57:03+00:00",
       "last_status": "WAITING_SOURCE"
     },
     {
-      "app_id": "emu4vita",
-      "version": "0.82",
-      "source_url": "https://github.com/noword/Emu4VitaPlus/releases/download/v0.82/Emu4VitaPlus_v0.82.vpk",
+      "app_id": "nfspu",
+      "version": "1.0.5",
+      "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.5/NFSPU-v1.0.5-PSVita-nodata.vpk",
       "queued_at": "2027-01-01T06:55:06+00:00",
-      "last_deferred_at": "2027-01-01T07:48:02+00:00",
+      "last_deferred_at": "2027-01-01T11:58:51+00:00",
       "last_status": "VERIFYING"
     }
   ]
