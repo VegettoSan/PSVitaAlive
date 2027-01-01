@@ -6751,9 +6751,9 @@
     "v": "gpu34",
     "vd": "2026-12-25",
     "sz": 9137047,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32bdca7ba89c1fc0ac0eae3661f07b489ce7bd9b1b2792dd8f61ce55593d57f7.png",
+    "ic": "https://archive.org/download/psvitaalive-raidou-port-releases-raidou001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32a83aee24f0eb3975fdcf386a0fecf26d56cced628415abfcb810a45777f674.png"
+      "https://archive.org/download/psvitaalive-raidou-port-releases-raidou001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1510745387",
@@ -6768,7 +6768,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/zilla416/Raidou-port-releases/releases/download/gpu34/raidou_gpu34.vpk",
+        "u": "https://archive.org/download/psvitaalive-raidou-port-releases-raidou001/raidou-port-releases%20gpu34--6c0c51e17dc5c1d18910ec52.vpk",
         "rec": true
       }
     ]
