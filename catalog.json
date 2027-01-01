@@ -305,7 +305,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.5/NFSPU-v1.0.5-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.5.vpk",
         "rec": true
       }
     ]
@@ -4420,7 +4420,7 @@
     ],
     "ic": "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_ec0e2d384605dd824adbd264a03edb04a761edc7a27d4a1ac7fce454206d6aaa.png",
     "ss": [
-      "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/desert.jpg",
+      "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_25d31f0388d5f8b3aaea21ecbfed88f87f5dcd9a2e77b691cd155c5eab9aa475.jpg",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/san-francisco.jpg",
       "https://raw.githubusercontent.com/mctery/superchix76-vita/main/docs/images/cop-chase.jpg",
       "https://archive.org/download/psvitaalive-superchix-76-schix0076/media_f7176ad3c18d29d512a6f1390eb75ecb5fe5393a7d515a18d3b6188ed43cfe0d.jpg",
