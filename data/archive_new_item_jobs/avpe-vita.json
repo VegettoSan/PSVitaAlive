@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/7466456ff8fa517520edf0450b430377131c273cc0b0a23e95940a5279ba91fd.png": "shot_02.png"
   },
   "attempted": [
-    "avpe-vita v1.0.vpk"
+    "avpe-vita v1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2027-01-01T12:47:34+00:00",
