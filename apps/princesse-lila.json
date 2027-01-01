@@ -14,9 +14,9 @@
   ],
   "req": "- Extended permissions (unsafe homebrew enabled in HENkaku settings)",
   "st": "Archive",
-  "v": "02.10",
-  "vd": "2026-12-13",
-  "sz": 31774959,
+  "v": "03.00",
+  "vd": "2027-01-01",
+  "sz": 31855795,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/princesse-lila/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
   "ss": [
     "https://raw.githubusercontent.com/Hoopshaker/princesse-lila/main/docs/captures/carte.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk",
+      "u": "https://github.com/Hoopshaker/princesse-lila/releases/download/v03.00/princesse-03.00.vpk",
       "rec": true
     }
   ]
