@@ -89,7 +89,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-augustus/augustus%20v5.0.0.vpk",
         "rec": true
       },
       {
@@ -426,7 +426,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/dadcapgamer/EmuStation/releases/download/v0.9.5/EmuStation.vpk",
+        "u": "https://archive.org/download/psvitaalive-emustation/emustation%20v0.9.5.vpk",
         "rec": true
       }
     ]
@@ -905,7 +905,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-HeartGold-v2.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokemon-heartgold-vita/pokemon-heartgold-vita%20v2.0.0.vpk",
         "sz": 70840555,
         "rec": true
       },
@@ -966,7 +966,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-SoulSilver-v2.0.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-pokemon-soulsilver-vita/pokemon-soulsilver-vita%20v2.0.0.vpk",
         "sz": 70865247,
         "rec": true
       },
