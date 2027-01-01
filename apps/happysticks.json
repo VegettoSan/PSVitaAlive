@@ -1,0 +1,41 @@
+{
+  "id": "happysticks",
+  "tid": "HPSTK0001",
+  "n": "Happysticks",
+  "d": "Automatic psvita joystic recalibration plugin",
+  "ld": "Happysticks calibrates both PS Vita analog sticks system-wide. The app shows live before-and-after plots, guides you through calibration, and installs the bundled taiHEN kernel plugin.",
+  "aids": [
+    "n-kremeris"
+  ],
+  "cid": "plugins",
+  "sids": [
+    "storage",
+    "input"
+  ],
+  "req": "- The installer uses ur0:, preserves saved calibration, and backs up any taiHEN config it changes. To upgrade an existing installation, install the VPK over the previous app and run Install + Reboot again.\n- The installer registers ur0:tai/Happysticks/Happysticks.skprx under KERNEL and backs up any changed taiHEN config beside the original as config.txt.happysticks.bak. It keeps the calibration already on ur0: or copies a saved calibration from the old install.\n- To install the standalone .skprx, copy it to one of the paths above, add that path under KERNEL in the active taiHEN config, and reboot. Prefer ur0: on a Vita that uses YAMT or another storage plugin. An older saved calibration named calibration.cfg can be renamed to Happysticks.cfg.",
+  "st": "Archive",
+  "v": "1.5.0",
+  "vd": "2027-01-01",
+  "sz": 93480,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/plugins.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/categories/icons/plugins.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1482721192",
+  "su": "https://github.com/n-kremeris/happysticks",
+  "rp": "https://github.com/n-kremeris/happysticks/releases/tag/v1.5.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/n-kremeris/happysticks"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/n-kremeris/happysticks/releases/download/v1.5.0/Happysticks.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -9534,6 +9534,21 @@
     "ic": "https://github.com/noradninja.png"
   },
   {
+    "id": "n-kremeris",
+    "n": "Norbert Kremeris",
+    "b": "Developer",
+    "av": "https://avatars.githubusercontent.com/u/23657178?v=4",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/n-kremeris",
+        "rec": true
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png"
+  },
+  {
     "id": "northfear",
     "n": "Northfear",
     "av": "https://github.com/Northfear.png",
