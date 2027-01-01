@@ -70,9 +70,9 @@
       "title_id": "VTRD00001",
       "sha256": "e6ba5908a88f65532030ddb311f973177ec25abf33b7d01ee514afee8985581b",
       "md5": "789759a250e9371176f1ab4396767ffd",
-      "reconcile_checks": 1,
+      "reconcile_checks": 2,
       "retry_uploads": 0,
-      "last_checked_at": "2027-01-01T20:39:04+00:00",
+      "last_checked_at": "2027-01-01T23:41:49+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
@@ -88,7 +88,8 @@
       "sha256": "4f77422cf7e83a4113791bb11ab9f816dc9155b213259475dce873fd7c688e49",
       "md5": "ace61a580ec0d97568388f5871b8b97e",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2027-01-01T23:39:24+00:00"
     }
   },
   "superseded": {
@@ -510,11 +511,11 @@
   },
   "deferred": [
     {
-      "app_id": "void-trader",
-      "version": "1.9.1",
-      "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
-      "queued_at": "2027-01-01T17:24:41+00:00",
-      "last_deferred_at": "2027-01-01T20:39:04+00:00",
+      "app_id": "broforce-vita",
+      "version": "1.0.2",
+      "source_url": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.2/broforce.vpk",
+      "queued_at": "2027-01-01T23:39:24+00:00",
+      "last_deferred_at": "2027-01-01T23:39:24+00:00",
       "last_status": "VERIFYING"
     },
     {
@@ -522,8 +523,16 @@
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2027-01-01T22:01:12+00:00",
+      "last_deferred_at": "2027-01-01T23:39:58+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "void-trader",
+      "version": "1.9.1",
+      "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
+      "queued_at": "2027-01-01T17:24:41+00:00",
+      "last_deferred_at": "2027-01-01T23:41:49+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
