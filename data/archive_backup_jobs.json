@@ -86,7 +86,8 @@
       "sha256": "30d6a6393c20f4808720178d9bcb172ca698106c6f122a0acf38f45bac608d05",
       "md5": "fef4b78184b06667879301b38c1a4d24",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2027-01-01T07:48:02+00:00"
     }
   },
   "superseded": {
@@ -512,40 +513,8 @@
       "version": "1.0.5",
       "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.5/NFSPU-v1.0.5-PSVita-nodata.vpk",
       "queued_at": "2027-01-01T06:55:06+00:00",
-      "last_deferred_at": "2027-01-01T06:55:06+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "emu4vita",
-      "version": "0.82",
-      "source_url": "https://github.com/noword/Emu4VitaPlus/releases/download/v0.82/Emu4VitaPlus_v0.82.vpk",
-      "queued_at": "2027-01-01T06:55:06+00:00",
-      "last_deferred_at": "2027-01-01T06:55:06+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-iv",
-      "version": "00.36",
-      "source_url": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.36/smt4_iv_00.36.vpk",
-      "queued_at": "2027-01-01T06:55:06+00:00",
-      "last_deferred_at": "2027-01-01T06:55:06+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-digital-devil-saga-1",
-      "version": "r423",
-      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
-      "queued_at": "2027-01-01T06:55:06+00:00",
-      "last_deferred_at": "2027-01-01T06:55:06+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2027-01-01T06:55:06+00:00",
-      "last_deferred_at": "2027-01-01T06:55:06+00:00",
-      "last_status": "BATCH_INTERRUPTED"
+      "last_deferred_at": "2027-01-01T07:48:36+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "vitatrophy",
@@ -554,6 +523,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2027-01-01T07:39:24+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "emu4vita",
+      "version": "0.82",
+      "source_url": "https://github.com/noword/Emu4VitaPlus/releases/download/v0.82/Emu4VitaPlus_v0.82.vpk",
+      "queued_at": "2027-01-01T06:55:06+00:00",
+      "last_deferred_at": "2027-01-01T07:48:02+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
