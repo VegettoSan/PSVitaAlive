@@ -1,0 +1,40 @@
+{
+  "id": "p3fes-port-releases",
+  "tid": "P3FESPORT",
+  "n": "P3: FES",
+  "d": "Builds of the Persona 3 FES Vita port",
+  "ld": "Test builds of the PS Vita port of Shin Megami Tensei: Persona 3 FES (USA). The latest build is on the Releases page.",
+  "aids": [
+    "zilla416"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Turn on Settings > HENkaku Settings > Enable Unsafe Homebrew.\n- Copy your disc image to ux0:data/p3fes and name it disc.iso. Over USB is the quickest way.\n- Copy the folder movies to ux0:data/p3fes, so that there is ux0:data/p3fes/movies.\n- Right after it happens, copy ux0:data/p3fes/log.txt and ux0:data/p3fes/render.stats from the Vita and send both. They are replaced at the next start.",
+  "st": "Archive",
+  "v": "r64",
+  "vd": "2026-12-29",
+  "sz": 13868587,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/167f115f605769de19b91f3769b0ebdb7d79b349e02053fffd919bb2db32a9fc.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/b7185b220ec88bf1f5cd872ff44649ba79251b8eb90f8516274732b89852571b.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1511256591",
+  "su": "https://github.com/zilla416/P3FES-port-releases",
+  "rp": "https://github.com/zilla416/P3FES-port-releases/releases/tag/r64",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/zilla416/P3FES-port-releases"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/zilla416/P3FES-port-releases/releases/download/r64/p3fes_n83.vpk",
+      "rec": true
+    }
+  ]
+}

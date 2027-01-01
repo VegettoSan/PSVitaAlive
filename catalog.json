@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/noword/Emu4VitaPlus/releases/download/v0.82/Emu4VitaPlus_v0.82.vpk",
+        "u": "https://archive.org/download/psvitaalive-emu4vita/emu4vita%20v0.82.vpk",
         "rec": true
       },
       {
@@ -3322,6 +3322,46 @@
     ]
   },
   {
+    "id": "p3fes-port-releases",
+    "tid": "P3FESPORT",
+    "n": "P3: FES",
+    "d": "Builds of the Persona 3 FES Vita port",
+    "ld": "Test builds of the PS Vita port of Shin Megami Tensei: Persona 3 FES (USA). The latest build is on the Releases page.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- Turn on Settings > HENkaku Settings > Enable Unsafe Homebrew.\n- Copy your disc image to ux0:data/p3fes and name it disc.iso. Over USB is the quickest way.\n- Copy the folder movies to ux0:data/p3fes, so that there is ux0:data/p3fes/movies.\n- Right after it happens, copy ux0:data/p3fes/log.txt and ux0:data/p3fes/render.stats from the Vita and send both. They are replaced at the next start.",
+    "st": "Archive",
+    "v": "r64",
+    "vd": "2026-12-29",
+    "sz": 13868587,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/167f115f605769de19b91f3769b0ebdb7d79b349e02053fffd919bb2db32a9fc.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/b7185b220ec88bf1f5cd872ff44649ba79251b8eb90f8516274732b89852571b.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1511256591",
+    "su": "https://github.com/zilla416/P3FES-port-releases",
+    "rp": "https://github.com/zilla416/P3FES-port-releases/releases/tag/r64",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/zilla416/P3FES-port-releases"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/P3FES-port-releases/releases/download/r64/p3fes_n83.vpk",
+        "rec": true
+      }
+    ]
+  },
+  {
     "id": "super-mario-galaxy",
     "tid": "SMGV00001",
     "n": "Super Mario Galaxy",
@@ -3655,6 +3695,47 @@
     ],
     "su": "https://github.com/ayarmz/acww-Vita",
     "cl": "Bug Fixes\n\n    Fixed indoor floor wobble/jitter and outdoor tile seams occurring after entering a house a second time with 60 FPS interpolation enabled (proper display-list cache & interpolation reset on scene transitions).\n\nNew Features & Improvements\n\n    Full 5-Language Native Menu: Added complete German, English, French, Italian, and Spanish (PAL) localizations for the SELECT menu with auto-detection based on Vita system language and an expanded Latin-1 font atlas.\n    Shoe & Sock Changer: Added shoe and sock color customization directly alongside Face & Tan in the Look tab, featuring a redesigned 2-column live-preview bar and .sav persistence (compatible with AC:WW+ / acww-3ds).\n    Visual & Battery Defaults: Set default MSAA to 2x and default GPU clock to 166 MHz for cleaner image quality and better battery life out of the box (existing config.ini files keep their saved settings)."
+  },
+  {
+    "id": "avpe-vita",
+    "tid": "SLDR00773",
+    "n": "AVPEE",
+    "d": "Experimental Android/Unity port of AVP Evolution for PS Vita. Work in progress / beta development.",
+    "ld": "AVPEE permite jugar en PS Vita a la versión para Android de *AVP: Evolution*. Carga los archivos de tu propia copia del juego y los adapta a la consola.",
+    "aids": [
+      "zeusthenen"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- PS Vita with HENkaku or Ensō and unsafe homebrew enabled, kubridge, libshacccg extracted from your console, and your own legitimate Android 1.5.2 copy of AVP: Evolution matching the hash in the installation guide (https://github.com/Zeusthenen/AVPE-Vita/blob/main/en/INSTALLATION.md).",
+    "st": "Archive",
+    "v": "1.0",
+    "vd": "2026-12-28",
+    "sz": 3081339,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/915acd775001bf097d4a6e530a95fb86244b3d57e152fb20ed02c9f267e956d2.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/64c50226a80286713bda2cc262cc5dd1ef6054d8ba27a860dea502aa1f6f6c96.png",
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/7466456ff8fa517520edf0450b430377131c273cc0b0a23e95940a5279ba91fd.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1350600309",
+    "su": "https://github.com/Zeusthenen/AVPE-Vita",
+    "rp": "https://github.com/Zeusthenen/AVPE-Vita/releases/tag/v1.0",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Zeusthenen/AVPE-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Zeusthenen/AVPE-Vita/releases/download/v1.0/AVPEE_By_Zeus_v1.0.vpk",
+        "rec": true
+      }
+    ]
   },
   {
     "id": "bejeweled3-xbox360ver-vita-port",
@@ -6295,7 +6376,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Ater-Solis/Deus_Ex_GXM/releases/download/1.05.1/DXV.vpk",
+        "u": "https://archive.org/download/psvitaalive-deus-ex-gxm/deus-ex-gxm%20v1.05.1.vpk",
         "sz": 2856900,
         "rec": true
       }
@@ -6650,6 +6731,46 @@
       "https://archive.org/download/screenshot-2026-12-26-151505/rre-icons/1ab487f0-14b1-4fff-8eaf-7870bd755f7a.png",
       "https://archive.org/download/screenshot-2026-12-26-151505/rre-icons/Screenshot%202026-12-26%20151143.png",
       "https://archive.org/download/screenshot-2026-12-26-151505/rre-icons/Screenshot%202026-12-26%20151505.png"
+    ]
+  },
+  {
+    "id": "raidou-port-releases",
+    "tid": "RAIDOU001",
+    "n": "DEVIL SUMMONER",
+    "d": "Test builds of the Vita port of Devil Summoner: Raidou Kuzunoha vs. the Soulless Army. Only the app; no game data.",
+    "ld": "Test builds of the PS Vita port of Shin Megami Tensei: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army. The latest build is on the Releases page.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "other"
+    ],
+    "req": "- ux0:data/raidou needs disc.iso (your own USA disc image, a plain .iso) and the folders at3 and movies. tools/player_data.py makes both folders from your disc image, on a PC.\n- Turn on Settings > HENkaku Settings > Enable Unsafe Homebrew.\n- Keep a copy of your saves (ux0:data/raidou/cards).\n- This is an early test version. Keep a copy of your saves (ux0:data/raidou/cards).\n- The game also needs libshacccg.suprx, extracted once on your Vita, as other vitaGL ports do. If it is missing, a screen says where to find the guide. Also turn on Settings > HENkaku Settings > Enable Unsafe Homebrew.\n- Right after it happens, copy ux0:data/raidou/log.txt from the Vita and send it. If you started the game again since, send log.prev.txt too: that is the run before.",
+    "st": "Archive",
+    "v": "gpu34",
+    "vd": "2026-12-25",
+    "sz": 9137047,
+    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32bdca7ba89c1fc0ac0eae3661f07b489ce7bd9b1b2792dd8f61ce55593d57f7.png",
+    "ss": [
+      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32a83aee24f0eb3975fdcf386a0fecf26d56cced628415abfcb810a45777f674.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1510745387",
+    "su": "https://github.com/zilla416/Raidou-port-releases",
+    "rp": "https://github.com/zilla416/Raidou-port-releases/releases/tag/gpu34",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/zilla416/Raidou-port-releases"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/Raidou-port-releases/releases/download/gpu34/raidou_gpu34.vpk",
+        "rec": true
+      }
     ]
   },
   {

@@ -1,0 +1,41 @@
+{
+  "id": "avpe-vita",
+  "tid": "SLDR00773",
+  "n": "AVPEE",
+  "d": "Experimental Android/Unity port of AVP Evolution for PS Vita. Work in progress / beta development.",
+  "ld": "AVPEE permite jugar en PS Vita a la versión para Android de *AVP: Evolution*. Carga los archivos de tu propia copia del juego y los adapta a la consola.",
+  "aids": [
+    "zeusthenen"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- PS Vita with HENkaku or Ensō and unsafe homebrew enabled, kubridge, libshacccg extracted from your console, and your own legitimate Android 1.5.2 copy of AVP: Evolution matching the hash in the installation guide (https://github.com/Zeusthenen/AVPE-Vita/blob/main/en/INSTALLATION.md).",
+  "st": "Archive",
+  "v": "1.0",
+  "vd": "2026-12-28",
+  "sz": 3081339,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/915acd775001bf097d4a6e530a95fb86244b3d57e152fb20ed02c9f267e956d2.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/64c50226a80286713bda2cc262cc5dd1ef6054d8ba27a860dea502aa1f6f6c96.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/7466456ff8fa517520edf0450b430377131c273cc0b0a23e95940a5279ba91fd.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1350600309",
+  "su": "https://github.com/Zeusthenen/AVPE-Vita",
+  "rp": "https://github.com/Zeusthenen/AVPE-Vita/releases/tag/v1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Zeusthenen/AVPE-Vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Zeusthenen/AVPE-Vita/releases/download/v1.0/AVPEE_By_Zeus_v1.0.vpk",
+      "rec": true
+    }
+  ]
+}

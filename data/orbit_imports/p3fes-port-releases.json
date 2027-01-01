@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "p3fes-port-releases",
+  "candidate_key": "gh:1511256591",
+  "repo": "zilla416/P3FES-port-releases",
+  "tag": "r64",
+  "sha256": "ff48c07c131508d2a6c91546e125b999b9030a2560266a63c3cd485cfe3d3080"
+}

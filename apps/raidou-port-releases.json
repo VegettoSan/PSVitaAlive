@@ -1,0 +1,40 @@
+{
+  "id": "raidou-port-releases",
+  "tid": "RAIDOU001",
+  "n": "DEVIL SUMMONER",
+  "d": "Test builds of the Vita port of Devil Summoner: Raidou Kuzunoha vs. the Soulless Army. Only the app; no game data.",
+  "ld": "Test builds of the PS Vita port of Shin Megami Tensei: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army. The latest build is on the Releases page.",
+  "aids": [
+    "zilla416"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- ux0:data/raidou needs disc.iso (your own USA disc image, a plain .iso) and the folders at3 and movies. tools/player_data.py makes both folders from your disc image, on a PC.\n- Turn on Settings > HENkaku Settings > Enable Unsafe Homebrew.\n- Keep a copy of your saves (ux0:data/raidou/cards).\n- This is an early test version. Keep a copy of your saves (ux0:data/raidou/cards).\n- The game also needs libshacccg.suprx, extracted once on your Vita, as other vitaGL ports do. If it is missing, a screen says where to find the guide. Also turn on Settings > HENkaku Settings > Enable Unsafe Homebrew.\n- Right after it happens, copy ux0:data/raidou/log.txt from the Vita and send it. If you started the game again since, send log.prev.txt too: that is the run before.",
+  "st": "Archive",
+  "v": "gpu34",
+  "vd": "2026-12-25",
+  "sz": 9137047,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32bdca7ba89c1fc0ac0eae3661f07b489ce7bd9b1b2792dd8f61ce55593d57f7.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32a83aee24f0eb3975fdcf386a0fecf26d56cced628415abfcb810a45777f674.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1510745387",
+  "su": "https://github.com/zilla416/Raidou-port-releases",
+  "rp": "https://github.com/zilla416/Raidou-port-releases/releases/tag/gpu34",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/zilla416/Raidou-port-releases"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/zilla416/Raidou-port-releases/releases/download/gpu34/raidou_gpu34.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "raidou-port-releases",
+  "candidate_key": "gh:1510745387",
+  "repo": "zilla416/Raidou-port-releases",
+  "tag": "gpu34",
+  "sha256": "c303b7b626a40e48e106a3661fac540e8a4305482c3b987ae97bce771cdeeff0"
+}
