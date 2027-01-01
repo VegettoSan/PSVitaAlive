@@ -13,10 +13,10 @@
   "sids": [
     "strategy"
   ],
-  "v": "v.4.0.0",
-  "vd": "2023-12-28",
+  "v": "5.0.0",
+  "vd": "2026-12-31",
   "req": "- Game Data Files: PC",
-  "sz": 15627999,
+  "sz": 20876406,
   "st": "Legacy",
   "ic": "https://archive.org/download/psvitaalive-augustus/icon0.png",
   "ss": [
@@ -26,7 +26,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-augustus/augustus.vpk",
+      "u": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-vita.vpk",
       "rec": true
     },
     {
