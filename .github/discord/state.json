@@ -2997,6 +2997,9 @@
     "P3FES0001": {
       "version": "0.1.0-beta.4"
     },
+    "P3FESPORT": {
+      "version": "r64"
+    },
     "PANG00001": {
       "version": "v.1.1"
     },
@@ -3537,6 +3540,9 @@
     "RAFT12345": {
       "version": "4"
     },
+    "RAIDOU001": {
+      "version": "gpu34"
+    },
     "RANDOMPSV": {
       "version": "v.1.0"
     },
@@ -4058,6 +4064,9 @@
     },
     "SLCE12345": {
       "version": "v.1.2"
+    },
+    "SLDR00773": {
+      "version": "1.0"
     },
     "SLEEPWALK": {
       "version": "v.1.2"
