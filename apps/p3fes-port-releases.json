@@ -16,9 +16,9 @@
   "v": "r64",
   "vd": "2026-12-29",
   "sz": 13868587,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/167f115f605769de19b91f3769b0ebdb7d79b349e02053fffd919bb2db32a9fc.png",
+  "ic": "https://archive.org/download/psvitaalive-p3fes-port-releases-p3fesport/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/b7185b220ec88bf1f5cd872ff44649ba79251b8eb90f8516274732b89852571b.png"
+    "https://archive.org/download/psvitaalive-p3fes-port-releases-p3fesport/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1511256591",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/zilla416/P3FES-port-releases/releases/download/r64/p3fes_n83.vpk",
+      "u": "https://archive.org/download/psvitaalive-p3fes-port-releases-p3fesport/p3fes-port-releases%20r64--c2b8fb0ee220e5aeb7f53553.vpk",
       "rec": true
     }
   ]

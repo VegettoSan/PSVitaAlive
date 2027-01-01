@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2027-01-01T12:51:16+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 13868587,
     "sha256": "ff48c07c131508d2a6c91546e125b999b9030a2560266a63c3cd485cfe3d3080",
     "creator": "Godzilla"
-  }
+  },
+  "completed_at": "2027-01-01T17:13:58+00:00"
 }
