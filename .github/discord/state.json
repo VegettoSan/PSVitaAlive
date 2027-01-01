@@ -1333,7 +1333,7 @@
       "version": "v.1.0"
     },
     "EMU4VPLUS": {
-      "version": "0.81"
+      "version": "0.82"
     },
     "EMUARCH01": {
       "version": "v.1.10"
@@ -2767,13 +2767,13 @@
       "version": "v.1.0"
     },
     "NFS300001": {
-      "version": "1.4.0"
+      "version": "1.4.1"
     },
     "NFS3VITA1": {
       "version": "release-1.0"
     },
     "NFS400001": {
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     "NFSCOLHUB": {
       "version": "1.2.0"
@@ -2791,7 +2791,7 @@
       "version": "1.7.3-beta1"
     },
     "NFSPU0001": {
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     "NFSR00001": {
       "version": "1.00"
@@ -3502,7 +3502,7 @@
       "version": "v.0.01"
     },
     "PZEROEU01": {
-      "version": "2.4.0"
+      "version": "2.4.1"
     },
     "QKSPMSPKD": {
       "version": "v.1.6"
