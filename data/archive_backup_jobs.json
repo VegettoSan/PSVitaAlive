@@ -88,20 +88,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2026-12-31T22:44:01+00:00"
-    },
-    "augustus": {
-      "version": "5.0.0",
-      "source_url": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-vita.vpk",
-      "archive_identifier": "psvitaalive-augustus",
-      "filename": "augustus v5.0.0.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-01T03:19:53+00:00",
-      "size_bytes": 20876406,
-      "title_id": "AUGUSTUS1",
-      "sha256": "4fa2672ddb12d23330750f52eade41b88d46fc21c63596c2211eb29dbd7aae62",
-      "md5": "9badd614b0bc1dc34b39906a1e055db1",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
