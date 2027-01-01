@@ -73,20 +73,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2027-01-01T06:55:06+00:00"
-    },
-    "project-zero": {
-      "version": "2.4.1",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.4.1/Project-Zero-EU-25th.vpk",
-      "archive_identifier": "psvitaalive-project-zero",
-      "filename": "project-zero v2.4.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-01T07:39:25+00:00",
-      "size_bytes": 11911713,
-      "title_id": "PZEROEU01",
-      "sha256": "5c636e7bdb3c8e906315affdd4433233026e31ce4f0177159d85d7d140617061",
-      "md5": "c5bee13255581fb0bec1aa5bf25a9cb9",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
