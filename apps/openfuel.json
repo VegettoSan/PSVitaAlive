@@ -16,7 +16,7 @@
   "v": "1.0.1",
   "vd": "2026-12-31",
   "cl": "1.0.1:\n- Fixed collision on the ramps and scenery of the first career race and similar objects in other career races.\n- Added L + START to change the camera view and updated the in-game controls diagram.",
-  "req": "- Game Files extracted to ux0:data/FUEL/ (or copy your own PC FUEL installation to ux0:data/fuel/).\n- About 4.5 GB free on ux0: (5.3 GB for the version with procedural music; extra space needed during ZIP extraction).\n- No extra plugins or libshacccg.suprx required for the tested PC edition (precompiled shaders are bundled in the VPK).",
+  "req": "- Game Files extracted to ux0:data/FUEL/ (or copy your own PC FUEL installation to ux0:data/fuel/).\n- About 8 GB free on ux0: while the Game Files are installed (3.7 GB ZIP + 4.1 GB unpacked; 0.8 GB more for the version with procedural music). About 4.5 GB stay in use once the ZIP is removed.\n- No extra plugins or libshacccg.suprx required for the tested PC edition (precompiled shaders are bundled in the VPK).",
   "sz": 10069412,
   "st": "Verified",
   "l": [
