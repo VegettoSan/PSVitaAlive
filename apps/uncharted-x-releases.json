@@ -13,9 +13,9 @@
   ],
   "req": "- no data",
   "st": "Archive",
-  "v": "0.3.0",
+  "v": "0.3.1",
   "vd": "2027-01-01",
-  "sz": 1236342,
+  "sz": 1236589,
   "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/930fe642696e8d9348c867194346ff7cf56a2acf75886c78ad9d2045a6a13e9f.png",
   "ss": [
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/uncharted-x-releases/835c1a70c83e149187622ca66b4a5a617ad7003b1c79f9845d1292f863ab31c8.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/xesf/uncharted-x-releases/releases/download/v0.3.0/uncharted-x-v0.3.0-vita.vpk",
+      "u": "https://github.com/xesf/uncharted-x-releases/releases/download/v0.3.1/uncharted-x-v0.3.1-vita.vpk",
       "rec": true
     }
   ]

@@ -13,9 +13,9 @@
   ],
   "req": "- Copy output/ux0/data/broforce to ux0:data/ on the console.\n- You need kubridge.skprx and libshacccg.suprx on the console, and Python 3.11 to 3.14 on Linux (nothing to install on Windows): see the full guide (https://github.com/kygol304/broforce-vita#installation).\n- To enable kubridge.skprx, make a copy of ur0:tai/config.txt, add this line right below KERNEL, then reboot. If ux0:tai/config.txt exists, the console uses that one instead.\n- In VitaShell, press SELECT to start USB or FTP. Copy the folder output/ux0/data/broforce into ux0:data/, so that you get ux0:data/broforce/base.apk.\n- Saves: ux0:data/broforce/save/. Copy this folder to back them up.",
   "st": "Archive",
-  "v": "1.0.1",
-  "vd": "2026-12-31",
-  "sz": 4125635,
+  "v": "1.0.2",
+  "vd": "2027-01-01",
+  "sz": 4126040,
   "ic": "https://archive.org/download/psvitaalive-broforce-vita-brof00001/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-broforce-vita-brof00001/shot_01.png",
@@ -37,7 +37,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-broforce-vita-brof00001/broforce-vita%20v1.0.1.vpk",
+      "u": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.2/broforce.vpk",
       "rec": true
     }
   ]
