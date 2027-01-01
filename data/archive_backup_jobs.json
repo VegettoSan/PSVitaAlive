@@ -73,6 +73,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2027-01-01T06:55:06+00:00"
+    },
+    "project-zero": {
+      "version": "2.4.1",
+      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.4.1/Project-Zero-EU-25th.vpk",
+      "archive_identifier": "psvitaalive-project-zero",
+      "filename": "project-zero v2.4.1.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-01T07:39:25+00:00",
+      "size_bytes": 11911713,
+      "title_id": "PZEROEU01",
+      "sha256": "5c636e7bdb3c8e906315affdd4433233026e31ce4f0177159d85d7d140617061",
+      "md5": "c5bee13255581fb0bec1aa5bf25a9cb9",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -494,14 +508,6 @@
   },
   "deferred": [
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2027-01-01T06:55:06+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "nfspu",
       "version": "1.0.5",
       "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.5/NFSPU-v1.0.5-PSVita-nodata.vpk",
@@ -548,6 +554,14 @@
       "queued_at": "2027-01-01T06:55:06+00:00",
       "last_deferred_at": "2027-01-01T06:55:06+00:00",
       "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2027-01-01T07:39:24+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
