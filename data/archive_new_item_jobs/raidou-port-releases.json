@@ -1,0 +1,50 @@
+{
+  "app_id": "raidou-port-releases",
+  "identifier": "psvitaalive-raidou-port-releases-raidou001",
+  "source_url": "https://github.com/zilla416/Raidou-port-releases/releases/download/gpu34/raidou_gpu34.vpk",
+  "files": {
+    "raidou-port-releases gpu34--6c0c51e17dc5c1d18910ec52.vpk": {
+      "size": 9137047,
+      "md5": "551f0b86192efe586c602f190a3090de",
+      "sha256": "c303b7b626a40e48e106a3661fac540e8a4305482c3b987ae97bce771cdeeff0"
+    },
+    "icon0.png": {
+      "size": 13978,
+      "md5": "fab8560a509063f967eba45d4812c787",
+      "sha256": "32bdca7ba89c1fc0ac0eae3661f07b489ce7bd9b1b2792dd8f61ce55593d57f7"
+    },
+    "shot_01.png": {
+      "size": 186314,
+      "md5": "e73a17a29470b75fdf0f8885c1a7d8ce",
+      "sha256": "32a83aee24f0eb3975fdcf386a0fecf26d56cced628415abfcb810a45777f674"
+    },
+    "SOURCES.txt": {
+      "size": 691,
+      "md5": "f060a20cd43565f0d2e684d0f2f5bff2",
+      "sha256": "56d3835ad58d64b25134168def93e07f085bf948869658d7b11ae163be64cb63"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32bdca7ba89c1fc0ac0eae3661f07b489ce7bd9b1b2792dd8f61ce55593d57f7.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/raidou-port-releases/32a83aee24f0eb3975fdcf386a0fecf26d56cced628415abfcb810a45777f674.png": "shot_01.png"
+  },
+  "attempted": [
+    "raidou-port-releases gpu34--6c0c51e17dc5c1d18910ec52.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2027-01-01T12:54:05+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "RAIDOU001",
+    "name": "DEVIL SUMMONER",
+    "search_title": "DEVIL SUMMONER",
+    "version": "gpu34",
+    "repo": "zilla416/Raidou-port-releases",
+    "tag": "gpu34",
+    "asset": "raidou_gpu34.vpk",
+    "url": "https://github.com/zilla416/Raidou-port-releases/releases/download/gpu34/raidou_gpu34.vpk",
+    "size": 9137047,
+    "sha256": "c303b7b626a40e48e106a3661fac540e8a4305482c3b987ae97bce771cdeeff0",
+    "creator": "Godzilla"
+  }
+}
