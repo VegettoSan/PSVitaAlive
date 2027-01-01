@@ -377,7 +377,7 @@
     "tid": "PRLA00001",
     "n": "Princesse Lila",
     "d": "A first platformer for 4-year-olds: spoken hints in English, Spanish or French, no death, 42 levels in 7 worlds.",
-    "ld": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken, in English, Spanish or French (the console language by default, changeable on a settings screen), there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\n\n42 short levels in 7 worlds, picked on a world map: meadow, magic garden, beach, forest, snowy mountain, starry sky and night castle. Each level introduces one idea (jumping higher, gaps, enemies, moving and sinking platforms, slippery ice, low gravity, buttons that open doors). Progress is saved, with a crown for each finished level and a flag for each finished world. Runs at 60 fps.",
+    "ld": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken, in English, Spanish or French (the console language by default, changeable on a settings screen), there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\n\n42 short levels in 7 worlds, picked on a world map: meadow, magic garden, beach, forest, snowy mountain, starry sky and night castle. Each level introduces one idea (jumping higher, gaps, enemies, moving and sinking platforms, slippery ice, low gravity, buttons that open doors). Progress is saved, with a crown for each finished level and a flag for each finished world.",
     "aids": [
       "hoopshaker"
     ],
@@ -588,6 +588,49 @@
         "rec": true
       }
     ]
+  },
+  {
+    "id": "vita-steam-link",
+    "tid": "VSLK00001",
+    "n": "Vita Steam Link",
+    "d": "Vita Steam Link streams your Steam games from your PC to a PS Vita over your home network, with video, sound and fully rebindable controls.",
+    "ld": "Vita Steam Link is a free homebrew app that turns the PS Vita into a Steam Remote Play client. It finds PCs running Steam on your home network by itself, pairs with a 4-digit PIN the first time, and then streams whatever Steam shows, from Big Picture to the game you launch, straight to the Vita’s screen.\n\nVideo is decoded by the Vita’s hardware H.264 decoder at up to 60 frames per second, with stereo sound. You choose resolution, bitrate, frame rate and audio buffer to match your Wi-Fi.\n\nThe Vita’s buttons and sticks appear to the PC as a gamepad. The rear touch pad supplies the triggers and stick clicks the Vita lacks, the front touch screen works as a mouse, and a short press of the PS button opens the Steam overlay. Everything can be rebound: each button, plus up to eight zones on each touch surface that you draw yourself in a built-in editor, can act as a gamepad button, mouse button, keyboard key or shortcut.\n\nRequirements: a PS Vita or PS TV with custom firmware (HENkaku or Ensō), and a PC running Steam on the same network. It works at home only, not over the internet.\n\nThis is a beta: it runs well, but expect rough edges. Unofficial software, not affiliated with Valve or Sony.\n\nSource code and install guide: https://github.com/Ziegenbeisser/vita-steamlink",
+    "aids": [
+      "vankash"
+    ],
+    "cid": "networking",
+    "sids": [
+      "game-streaming"
+    ],
+    "v": "1.01",
+    "vd": "2027-01-01",
+    "req": "HENkaku or Ensō CFW",
+    "sz": 810323,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Ziegenbeisser/vita-steamlink/releases/download/v1.01/VitaSteamLink.vpk",
+        "sz": 810323,
+        "rec": true
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Ziegenbeisser/vita-steamlink"
+      }
+    ],
+    "ic": "https://raw.githubusercontent.com/Ziegenbeisser/vita-steamlink/main/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/Ziegenbeisser/vita-steamlink/main/docs/screenshots/big-picture.jpg",
+      "https://raw.githubusercontent.com/Ziegenbeisser/vita-steamlink/main/docs/screenshots/computers.png",
+      "https://raw.githubusercontent.com/Ziegenbeisser/vita-steamlink/main/docs/screenshots/pairing.png",
+      "https://raw.githubusercontent.com/Ziegenbeisser/vita-steamlink/main/docs/screenshots/settings.png",
+      "https://raw.githubusercontent.com/Ziegenbeisser/vita-steamlink/main/docs/screenshots/rear-touch-zones.png"
+    ],
+    "rp": "https://github.com/Ziegenbeisser/vita-steamlink/releases",
+    "cl": "- New look for every screen, and a new icon.\n- Redrawn touch zone editor for the front and the back of the Vita.\n- Circle cancels while connecting, and error messages say what to do next.\n- Settings split into Picture, Sound and Controls.\n- Fixed a memory error that could crash the app, for example when the PC switches games."
   },
   {
     "id": "void-trader",
@@ -29214,39 +29257,6 @@
       "https://archive.org/download/thug-vita/shot1.png"
     ],
     "rp": "https://github.com/iwannagooutside/thug-vita-port/releases"
-  },
-  {
-    "id": "vita-steam-link",
-    "tid": "VSLK00001",
-    "n": "Vita Steam Link",
-    "d": "Vita Steam Link streams your Steam games from your PC to a PS Vita over your home network, with video, sound and fully rebindable controls.",
-    "ld": "Vita Steam Link is a free homebrew app that turns the PS Vita into a Steam Remote Play client. It finds PCs running Steam on your home network by itself, pairs with a 4-digit PIN the first time, and then streams whatever Steam shows, from Big Picture to the game you launch, straight to the Vita’s screen.\n\nVideo is decoded by the Vita’s hardware H.264 decoder at up to 60 frames per second, with stereo sound. You choose resolution, bitrate, frame rate and audio buffer to match your Wi-Fi.\n\nThe Vita’s buttons and sticks appear to the PC as a gamepad. The rear touch pad supplies the triggers and stick clicks the Vita lacks, the front touch screen works as a mouse, and a short press of the PS button opens the Steam overlay. Everything can be rebound: each button, plus up to eight zones on each touch surface that you draw yourself in a built-in editor, can act as a gamepad button, mouse button, keyboard key or shortcut.\n\nRequirements: a PS Vita or PS TV with custom firmware (HENkaku or Ensō), and a PC running Steam on the same network. It works at home only, not over the internet.\n\nThis is a beta: it runs well, but expect rough edges and an occasional crash when the PC switches between games. Unofficial software, not affiliated with Valve or Sony.\n\nDownload and install guide: https://vankash.de/steamonvita/",
-    "aids": [
-      "vankash"
-    ],
-    "cid": "networking",
-    "sids": [
-      "game-streaming"
-    ],
-    "v": "1.0.0",
-    "vd": "2026-10-13",
-    "req": "HENkaku or Ensō CFW",
-    "sz": 567530,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://vankash.de/steamonvita/VitaSteamLink.vpk",
-        "sz": 567530,
-        "rec": true
-      }
-    ],
-    "ic": "https://vankash.de/vitaonsteam.png",
-    "ss": [
-      "https://vankash.de/steamonvita/img/stream-big-picture.jpg",
-      "https://vankash.de/steamonvita/img/main-menu.jpg"
-    ]
   },
   {
     "id": "ctr-high-octane",

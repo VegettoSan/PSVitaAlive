@@ -13263,9 +13263,9 @@
     "b": "I want to bring some stable and working tools for vita.\nI would be happy if you would follow me",
     "l": [
       {
-        "t": "Official Website",
+        "t": "Repository",
         "n": "Vita Steam Link",
-        "u": "https://vankash.de/steamonvita/",
+        "u": "https://github.com/Ziegenbeisser/vita-steamlink",
         "rec": false
       },
       {
