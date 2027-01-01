@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/p3fes-port-releases/b7185b220ec88bf1f5cd872ff44649ba79251b8eb90f8516274732b89852571b.png": "shot_01.png"
   },
   "attempted": [
-    "p3fes-port-releases r64--c2b8fb0ee220e5aeb7f53553.vpk"
+    "p3fes-port-releases r64--c2b8fb0ee220e5aeb7f53553.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2027-01-01T12:51:16+00:00",
