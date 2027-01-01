@@ -31,7 +31,8 @@
   "attempted": [
     "p3fes-port-releases r64--c2b8fb0ee220e5aeb7f53553.vpk",
     "icon0.png",
-    "shot_01.png"
+    "shot_01.png",
+    "SOURCES.txt"
   ],
   "status": "CREATING",
   "created_at": "2027-01-01T12:51:16+00:00",
