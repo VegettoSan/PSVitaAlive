@@ -13,9 +13,9 @@
   ],
   "req": "- Your PS Vita needs homebrew enabled (HENkaku or Ensō) and VitaShell.",
   "st": "Archive",
-  "v": "1.9.0",
-  "vd": "2026-12-28",
-  "sz": 3950379,
+  "v": "1.9.1",
+  "vd": "2027-01-01",
+  "sz": 3955538,
   "ic": "https://archive.org/download/psvitaalive-void-trader/icon0.png",
   "ss": [
     "https://archive.org/download/psvitaalive-void-trader/shot_01.png"
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-void-trader/void-trader%20v1.9.0.vpk",
+      "u": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
       "rec": true
     }
   ]
