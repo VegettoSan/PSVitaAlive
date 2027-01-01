@@ -19,7 +19,7 @@
     "happysticks v1.5.0.vpk",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2027-01-01T21:00:39+00:00",
   "source_spec": {
     "automatic": true,
@@ -34,5 +34,6 @@
     "size": 93480,
     "sha256": "4fa22cffafd2a0ba5eb9337b794833a4f119b61225fe89cf4aad2730bdefbbb3",
     "creator": "Norbert Kremeris"
-  }
+  },
+  "completed_at": "2027-01-01T21:53:49+00:00"
 }
