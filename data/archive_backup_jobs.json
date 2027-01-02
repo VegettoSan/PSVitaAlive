@@ -118,7 +118,8 @@
       "sha256": "4660021e35aa542f03944201490b3498c45d4e809b3c3528538ea48532492471",
       "md5": "04d4c7b7d5ca8250d1e778be17436852",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2027-01-02T13:45:27+00:00"
     }
   },
   "superseded": {
@@ -566,32 +567,32 @@
       "version": "2.25",
       "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.25/RetroVault.vpk",
       "queued_at": "2027-01-02T06:17:38+00:00",
-      "last_deferred_at": "2027-01-02T06:17:38+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "nfspu",
       "version": "1.0.6",
       "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.6/NFSPU-v1.0.6-PSVita-nodata.vpk",
       "queued_at": "2027-01-02T06:19:05+00:00",
-      "last_deferred_at": "2027-01-02T06:19:05+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "void-trader",
       "version": "1.9.1",
       "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
       "queued_at": "2027-01-01T17:24:41+00:00",
-      "last_deferred_at": "2027-01-02T07:10:53+00:00",
-      "last_status": "VERIFYING"
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2027-01-02T07:11:01+00:00",
-      "last_status": "WAITING_SOURCE"
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "kingdom-hearts-vita-remix",
@@ -600,6 +601,54 @@
       "queued_at": "2027-01-02T13:45:04+00:00",
       "last_deferred_at": "2027-01-02T13:45:04+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "amiganexus",
+      "version": "1.07",
+      "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.07/AmigaNexus.vpk",
+      "queued_at": "2027-01-02T13:45:27+00:00",
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+    },
+    {
+      "app_id": "project-zero",
+      "version": "2.5.0",
+      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.5.0/Project-Zero-EU-25th.vpk",
+      "queued_at": "2027-01-02T13:45:27+00:00",
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "modernflow",
+      "version": "0.6.9",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.9/modernflow_v0.6.9.vpk",
+      "queued_at": "2027-01-02T13:45:27+00:00",
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "aniwatch-vita",
+      "version": "0.2.2",
+      "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.2/Aniwatch-0.2.2.vpk",
+      "queued_at": "2027-01-02T13:45:27+00:00",
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "shin-megami-tensei-digital-devil-saga-1",
+      "version": "r423",
+      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
+      "queued_at": "2027-01-02T13:45:27+00:00",
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
+    },
+    {
+      "app_id": "fear-and-hunger",
+      "version": "0.8.5",
+      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
+      "queued_at": "2027-01-02T13:45:27+00:00",
+      "last_deferred_at": "2027-01-02T13:45:27+00:00",
+      "last_status": "BATCH_INTERRUPTED"
     }
   ]
 }
