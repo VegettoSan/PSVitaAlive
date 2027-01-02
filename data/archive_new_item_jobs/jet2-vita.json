@@ -35,7 +35,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jet2-vita/63f6e5035f8f71cdcf8efe88e5d6930aa8f8835d9aeeef05bfc78105b045e7e5.png": "shot_02.png"
   },
   "attempted": [
-    "jet2-vita v0.1.0.vpk"
+    "jet2-vita v0.1.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2027-01-02T16:20:35+00:00",
