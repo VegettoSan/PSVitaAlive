@@ -1,0 +1,40 @@
+{
+  "id": "volantis",
+  "tid": "VLNT00001",
+  "n": "Volantis",
+  "d": "Play your PC games on your PS Vita, free, over a direct connection, at home or away. Custom controls, PC control with the touch screen, and file transfer from PC to Vita. Requires the Volantis app for Windows. Based on Moonlight.",
+  "ld": "Play your PC games on your PS Vita, free, over a direct connection, at home or away. Custom controls, PC control with the touch screen, and file transfer from PC to Vita. Requires the Volantis app for Windows. Based on Moonlight.\n\nJuega en tu PS Vita a los juegos de tu PC, gratis y con conexión directa, en casa o fuera. Mandos a tu gusto, control del PC con la pantalla táctil y archivos del PC a la Vita. Necesita la app Volantis para Windows.\n\nCode written with AI.",
+  "aids": [
+    "kamaleon69"
+  ],
+  "cid": "networking",
+  "sids": [
+    "game-streaming"
+  ],
+  "v": "1.4.0",
+  "vd": "2027-01-01",
+  "req": "Windows PC with the Volantis app",
+  "sz": 12172593,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/kamaleon69/volantis/releases/download/v1.4.0/Volantis-Vita-1.4.0.vpk",
+      "sz": 12172593,
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "Source",
+      "u": "https://github.com/kamaleon69/volantis"
+    }
+  ],
+  "ic": "https://raw.githubusercontent.com/kamaleon69/volantis/main/vita/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/kamaleon69/volantis/main/docs/vita-inicio.jpg",
+    "https://raw.githubusercontent.com/kamaleon69/volantis/main/docs/vita-dormido.jpg",
+    "https://raw.githubusercontent.com/kamaleon69/volantis/main/docs/vita-mandos.jpg"
+  ],
+  "su": "https://github.com/kamaleon69/volantis"
+}
