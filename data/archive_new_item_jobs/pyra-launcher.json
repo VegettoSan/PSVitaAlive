@@ -34,7 +34,7 @@
     "shot_01.png",
     "SOURCES.txt"
   ],
-  "status": "CREATING",
+  "status": "PUBLISHED_VERIFIED",
   "created_at": "2027-01-02T16:24:25+00:00",
   "source_spec": {
     "automatic": true,
@@ -49,5 +49,6 @@
     "size": 3612345,
     "sha256": "5125fdd74f4e9dd9a5ba2c721e2194e40cbfc0cb442548aeac7305a49dd8ec82",
     "creator": "ziemnakPCD"
-  }
+  },
+  "completed_at": "2027-01-02T16:37:04+00:00"
 }

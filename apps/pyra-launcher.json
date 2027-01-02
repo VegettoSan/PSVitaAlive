@@ -16,9 +16,9 @@
   "v": "1.0.0",
   "vd": "2026-12-31",
   "sz": 3612345,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pyra-launcher/fa15fa0175827d51ec6596c1f0f153113b7005fdcdb41eeae1653887921472ff.png",
+  "ic": "https://archive.org/download/psvitaalive-pyra-launcher-pyrl00001/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pyra-launcher/979891dc91eb282e5031d28f16c1d3e57375e8ac4bf40fa916b390b9531acdd9.png"
+    "https://archive.org/download/psvitaalive-pyra-launcher-pyrl00001/shot_01.png"
   ],
   "sn": "Orbit",
   "si": "gh:1519635764",
@@ -33,7 +33,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/ziemnakPCD/Pyra-Launcher/releases/download/v1.0.0/PyraLauncher.vpk",
+      "u": "https://archive.org/download/psvitaalive-pyra-launcher-pyrl00001/pyra-launcher%20v1.0.0.vpk",
       "rec": true
     }
   ]
