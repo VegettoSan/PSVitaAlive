@@ -1,0 +1,68 @@
+{
+  "app_id": "honmaru-vita",
+  "identifier": "psvitaalive-honmaru-vita-hnmr00004",
+  "source_url": "https://github.com/AngeloGalav/honmaru-vita/releases/download/v1.0.1/honmaru.vpk",
+  "files": {
+    "honmaru-vita v1.0.1.vpk": {
+      "size": 3209865,
+      "md5": "4c5be6f235fb8913765dae2a4eec0ea2",
+      "sha256": "ea0600f8a50a836ca3bbb6bfb39e2630382f685b82bfa81aaf07bdfe757a4c65"
+    },
+    "icon0.png": {
+      "size": 13052,
+      "md5": "c58bfccd1c90516b783caf2bfcef848f",
+      "sha256": "e64894fecc4d572fc6a436676e80603019e30fc02758745372ee2c7faa6a1767"
+    },
+    "shot_01.jpg": {
+      "size": 153425,
+      "md5": "313e65565f202c4c0e6b1020759c8afd",
+      "sha256": "de6b6739ee9fce64606bc2be810e0f05ac396cbfc94b481a6b7eceee58d5a85c"
+    },
+    "shot_02.jpg": {
+      "size": 93002,
+      "md5": "a5067a2d67de61469b3f6bdfd7012070",
+      "sha256": "6fd75bd1860af0cb9bf878e4ab2ae9f59a67edec23457a1e68245c8e456a473b"
+    },
+    "shot_03.jpg": {
+      "size": 92311,
+      "md5": "f3b3823e86514d9c377a538307beff16",
+      "sha256": "3cf82fcadf7f140dd221cd6dad45e886121cacc93ef14bf7dbb26c518cf188dd"
+    },
+    "shot_04.jpg": {
+      "size": 109438,
+      "md5": "1866bcaece7c0ccc30977c531922e928",
+      "sha256": "6fabb24cdc301531cc287d520b3a719a68003cda9507231ac96327e2530426b0"
+    },
+    "SOURCES.txt": {
+      "size": 1159,
+      "md5": "b695cc87056df29d1425588910b55fcb",
+      "sha256": "c633471132cbc9808ea9223dd11ebe039b14dbd7dae2dbf15fe09a8137fe98b3"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/e64894fecc4d572fc6a436676e80603019e30fc02758745372ee2c7faa6a1767.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/de6b6739ee9fce64606bc2be810e0f05ac396cbfc94b481a6b7eceee58d5a85c.jpg": "shot_01.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/6fd75bd1860af0cb9bf878e4ab2ae9f59a67edec23457a1e68245c8e456a473b.jpg": "shot_02.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/3cf82fcadf7f140dd221cd6dad45e886121cacc93ef14bf7dbb26c518cf188dd.jpg": "shot_03.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/6fabb24cdc301531cc287d520b3a719a68003cda9507231ac96327e2530426b0.jpg": "shot_04.jpg"
+  },
+  "attempted": [
+    "honmaru-vita v1.0.1.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2027-01-02T16:18:49+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "HNMR00004",
+    "name": "Tekken 4",
+    "search_title": "Tekken 4",
+    "version": "1.0.1",
+    "repo": "AngeloGalav/honmaru-vita",
+    "tag": "v1.0.1",
+    "asset": "honmaru.vpk",
+    "url": "https://github.com/AngeloGalav/honmaru-vita/releases/download/v1.0.1/honmaru.vpk",
+    "size": 3209865,
+    "sha256": "ea0600f8a50a836ca3bbb6bfb39e2630382f685b82bfa81aaf07bdfe757a4c65",
+    "creator": "AngeloGalav"
+  }
+}
