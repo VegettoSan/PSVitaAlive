@@ -1,0 +1,50 @@
+{
+  "app_id": "reipan-psvita",
+  "identifier": "psvitaalive-reipan-psvita-pzero3001",
+  "source_url": "https://github.com/Anezium/ReiPan-PSVita/releases/download/v0.1.0-beta/Project-Zero-3-EU-v0.1.0-beta.vpk",
+  "files": {
+    "reipan-psvita v0.1.0-beta.vpk": {
+      "size": 4650321,
+      "md5": "e37a5db6673b974f0e43235ba11e999c",
+      "sha256": "270aca98809e451b3e66215daa55d539b052f84e407560e96c25c76db50f4614"
+    },
+    "icon0.png": {
+      "size": 10336,
+      "md5": "402f65665677d43330f398318b69cb9d",
+      "sha256": "7934186907ab66e8fc8e6c3da416e3bbabed134a2856279cde2673b032cc4b46"
+    },
+    "shot_01.png": {
+      "size": 308990,
+      "md5": "88396e7e9319c7549e45d45d01d6bc3b",
+      "sha256": "6d64c0ce531f09f432f6d546abbaefba023a47303dc6b967e118891384d2a69c"
+    },
+    "SOURCES.txt": {
+      "size": 687,
+      "md5": "4164a6902d716aab0c9d68fcb9c27005",
+      "sha256": "e91e311e8f9c571d72ca063e1e5c4da719775a2bd0cea67cf7bdcd008e9532bc"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reipan-psvita/7934186907ab66e8fc8e6c3da416e3bbabed134a2856279cde2673b032cc4b46.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reipan-psvita/6d64c0ce531f09f432f6d546abbaefba023a47303dc6b967e118891384d2a69c.png": "shot_01.png"
+  },
+  "attempted": [
+    "reipan-psvita v0.1.0-beta.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2027-01-02T16:26:48+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PZERO3001",
+    "name": "Project Zero 3",
+    "search_title": "Project Zero 3",
+    "version": "0.1.0-beta",
+    "repo": "Anezium/ReiPan-PSVita",
+    "tag": "v0.1.0-beta",
+    "asset": "Project-Zero-3-EU-v0.1.0-beta.vpk",
+    "url": "https://github.com/Anezium/ReiPan-PSVita/releases/download/v0.1.0-beta/Project-Zero-3-EU-v0.1.0-beta.vpk",
+    "size": 4650321,
+    "sha256": "270aca98809e451b3e66215daa55d539b052f84e407560e96c25c76db50f4614",
+    "creator": "Anezium"
+  }
+}
