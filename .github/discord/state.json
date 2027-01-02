@@ -367,7 +367,7 @@
       "version": "v.1.03"
     },
     "AVWA00001": {
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     "AZAHARPSV": {
       "version": "beta-1"
@@ -2794,7 +2794,7 @@
       "version": "1.7.3-beta1"
     },
     "NFSPU0001": {
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     "NFSR00001": {
       "version": "1.00"
@@ -3130,7 +3130,7 @@
       "version": "0.89"
     },
     "PKCH00001": {
-      "version": "1.0"
+      "version": "1.0.1"
     },
     "PKEM00001": {
       "version": "0.7"
@@ -3481,7 +3481,7 @@
       "version": "1.10"
     },
     "PSZD00001": {
-      "version": "0.10.0"
+      "version": "0.10.1"
     },
     "PTNHW0001": {
       "version": "0.41"
@@ -3655,7 +3655,7 @@
       "version": "Nightly"
     },
     "RETROVLT1": {
-      "version": "2.24"
+      "version": "2.25"
     },
     "REVOLTGLV": {
       "version": "v.1.2"
@@ -4126,7 +4126,7 @@
       "version": "v.1.0"
     },
     "SMTV00004": {
-      "version": "00.37"
+      "version": "00.38"
     },
     "SMUM30622": {
       "version": "v.1.2.3.4"
@@ -4357,7 +4357,7 @@
       "version": "1.0.4"
     },
     "STSW00001": {
-      "version": "2.03"
+      "version": "2.04"
     },
     "STTV00001": {
       "version": "0.0.1"
