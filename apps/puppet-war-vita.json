@@ -1,0 +1,42 @@
+{
+  "id": "puppet-war-vita",
+  "tid": "PWAR00001",
+  "n": "Puppet War Collection",
+  "d": "Unofficial PS Vita port of Puppet War FPS Episodes 1 and 2 in one app. Game files not included.",
+  "ld": "Unofficial fan port of Puppet War FPS Episode 1 and Episode 2 (Android 2.0.2) to the PS Vita, in one app. It sets itself up from your own two APKs on the first launch, no computer needed. It runs on a new C++ engine written for this port, with menus rebuilt for buttons, aim settings, optional gyro aim, button mapping, rear touch and autosave. The code was written with a lot of help from AI and tested on a real Vita. Puppet War belongs to its creators, Twindigo, Alon Bentov and Oren Bentov.",
+  "aids": [
+    "wokkeen"
+  ],
+  "cid": "ports",
+  "sids": [
+    "fps",
+    "shooter",
+    "game-collection"
+  ],
+  "req": "- libshacccg.suprx. If you never set it up, install ShaRKBR33D and open it once.\n- Your own APKs of Puppet War Episode 1 and Episode 2, version 2.0.2. Copy both to ux0:data/puppetwar/ (any file name works), then open the game. It sets itself up once.\n- About 270 MB free during the setup. You can delete the APKs afterwards.\n- Restart the Vita after the setup to get the original bubble art.",
+  "st": "Verified",
+  "v": "1.0",
+  "vd": "2027-01-02",
+  "sz": 1845797,
+  "ic": "https://raw.githubusercontent.com/wokkeen/puppet-war-vita/main/sce_sys/icon0.png",
+  "ss": [
+    "https://raw.githubusercontent.com/wokkeen/puppet-war-vita/main/screenshots/1-lobby.jpg",
+    "https://raw.githubusercontent.com/wokkeen/puppet-war-vita/main/screenshots/2-killer-clown.jpg",
+    "https://raw.githubusercontent.com/wokkeen/puppet-war-vita/main/screenshots/3-studio.jpg",
+    "https://raw.githubusercontent.com/wokkeen/puppet-war-vita/main/screenshots/4-corridor.jpg",
+    "https://raw.githubusercontent.com/wokkeen/puppet-war-vita/main/screenshots/6-setup.jpg"
+  ],
+  "l": [
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/wokkeen/puppet-war-vita/releases/download/v1.0/PuppetWarCollection.vpk",
+      "rec": true
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/wokkeen/puppet-war-vita"
+    }
+  ]
+}
