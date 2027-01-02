@@ -61,21 +61,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
-    "retrovault-vita": {
-      "version": "2.25",
-      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.25/RetroVault.vpk",
-      "archive_identifier": "psvitaalive-retrovault-vita",
-      "filename": "retrovault-vita v2.25.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-02T06:15:31+00:00",
-      "size_bytes": 107795763,
-      "title_id": "RETROVLT1",
-      "sha256": "afed8849a3367247cf8327ece43d6209e68e8ef038f934bb918bca909b3d1623",
-      "md5": "b1b0de6159ce824503189a069aad0df6",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2027-01-02T06:17:38+00:00"
-    },
     "nfspu": {
       "version": "1.0.6",
       "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.6/NFSPU-v1.0.6-PSVita-nodata.vpk",
@@ -133,7 +118,8 @@
       "sha256": "e320c08326d2d33fddb4d0deb12f8de82c0295ce4804b7222b62b1b190006fa6",
       "md5": "9a46be985bf7ce3fe8b8f75aad8995df",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2027-01-02T15:05:35+00:00"
     }
   },
   "superseded": {
@@ -617,36 +603,20 @@
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
     },
     {
-      "app_id": "aniwatch-vita",
-      "version": "0.2.2",
-      "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.2/Aniwatch-0.2.2.vpk",
-      "queued_at": "2027-01-02T13:45:27+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "shin-megami-tensei-digital-devil-saga-1",
-      "version": "r423",
-      "source_url": "https://github.com/zilla416/DDS-port-releases/releases/download/rp423/dds1_rp423.vpk",
-      "queued_at": "2027-01-02T13:45:27+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
-      "app_id": "fear-and-hunger",
-      "version": "0.8.5",
-      "source_url": "https://github.com/sweetpalma/fear-and-hunger-vita/releases/download/v0.8.5/funger.vpk",
-      "queued_at": "2027-01-02T13:45:27+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "vitatrophy",
       "version": "0.3.0",
       "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2027-01-02T14:57:03+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "aniwatch-vita",
+      "version": "0.2.2",
+      "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.2/Aniwatch-0.2.2.vpk",
+      "queued_at": "2027-01-02T13:45:27+00:00",
+      "last_deferred_at": "2027-01-02T15:05:35+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
