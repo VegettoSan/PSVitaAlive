@@ -29,7 +29,8 @@
     "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pyra-launcher/979891dc91eb282e5031d28f16c1d3e57375e8ac4bf40fa916b390b9531acdd9.png": "shot_01.png"
   },
   "attempted": [
-    "pyra-launcher v1.0.0.vpk"
+    "pyra-launcher v1.0.0.vpk",
+    "icon0.png"
   ],
   "status": "CREATING",
   "created_at": "2027-01-02T16:24:25+00:00",
