@@ -120,6 +120,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2027-01-02T13:45:27+00:00"
+    },
+    "modernflow": {
+      "version": "0.6.9",
+      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.9/modernflow_v0.6.9.vpk",
+      "archive_identifier": "psvitaalive-modernflow",
+      "filename": "modernflow v0.6.9.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-02T15:00:14+00:00",
+      "size_bytes": 15063966,
+      "title_id": "MODFLWC01",
+      "sha256": "f1bf088ded602487a8e380ff2c5195a463e5bb16386cd589f5163bdcfe6cfda6",
+      "md5": "6168a0dba2b6a9fa68632448dd39c401",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -601,14 +615,6 @@
       "queued_at": "2027-01-02T13:45:27+00:00",
       "last_deferred_at": "2027-01-02T13:45:27+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "project-zero",
-      "version": "2.5.0",
-      "source_url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.5.0/Project-Zero-EU-25th.vpk",
-      "queued_at": "2027-01-02T13:45:27+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "modernflow",
