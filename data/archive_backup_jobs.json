@@ -44,23 +44,6 @@
       "retry_uploads": 0,
       "last_checked_at": "2026-12-21T15:18:19+00:00"
     },
-    "void-trader": {
-      "version": "1.9.1",
-      "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
-      "archive_identifier": "psvitaalive-void-trader",
-      "filename": "void-trader v1.9.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-01T17:24:36+00:00",
-      "size_bytes": 3955538,
-      "title_id": "VTRD00001",
-      "sha256": "e6ba5908a88f65532030ddb311f973177ec25abf33b7d01ee514afee8985581b",
-      "md5": "789759a250e9371176f1ab4396767ffd",
-      "reconcile_checks": 0,
-      "retry_uploads": 1,
-      "last_checked_at": "2027-01-02T07:10:53+00:00",
-      "recovery_status": "VERIFYING",
-      "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
-    },
     "kingdom-hearts-vita-remix": {
       "version": "0.4.7",
       "source_url": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.7/KH_VITA_REMIX_v0.4.7.vpk",
@@ -547,14 +530,6 @@
     }
   },
   "deferred": [
-    {
-      "app_id": "nfspu",
-      "version": "1.0.6",
-      "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.6/NFSPU-v1.0.6-PSVita-nodata.vpk",
-      "queued_at": "2027-01-02T06:19:05+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
     {
       "app_id": "void-trader",
       "version": "1.9.1",
