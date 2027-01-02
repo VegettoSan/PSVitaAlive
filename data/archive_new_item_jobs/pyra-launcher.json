@@ -1,0 +1,50 @@
+{
+  "app_id": "pyra-launcher",
+  "identifier": "psvitaalive-pyra-launcher-pyrl00001",
+  "source_url": "https://github.com/ziemnakPCD/Pyra-Launcher/releases/download/v1.0.0/PyraLauncher.vpk",
+  "files": {
+    "pyra-launcher v1.0.0.vpk": {
+      "size": 3612345,
+      "md5": "38cdfab92bede6f315d4250480300eec",
+      "sha256": "5125fdd74f4e9dd9a5ba2c721e2194e40cbfc0cb442548aeac7305a49dd8ec82"
+    },
+    "icon0.png": {
+      "size": 8803,
+      "md5": "52b8c32fa0e1d1046feda7cb3fc44f9f",
+      "sha256": "fa15fa0175827d51ec6596c1f0f153113b7005fdcdb41eeae1653887921472ff"
+    },
+    "shot_01.png": {
+      "size": 48752,
+      "md5": "11f72b6556ebaf921e48388374d74b95",
+      "sha256": "979891dc91eb282e5031d28f16c1d3e57375e8ac4bf40fa916b390b9531acdd9"
+    },
+    "SOURCES.txt": {
+      "size": 666,
+      "md5": "4cb27b8d06e2f323a3014c9a267db008",
+      "sha256": "7f58a44e44d816088154992197660bf8b62c07e6d73f88d3d277de6a73471468"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pyra-launcher/fa15fa0175827d51ec6596c1f0f153113b7005fdcdb41eeae1653887921472ff.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pyra-launcher/979891dc91eb282e5031d28f16c1d3e57375e8ac4bf40fa916b390b9531acdd9.png": "shot_01.png"
+  },
+  "attempted": [
+    "pyra-launcher v1.0.0.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2027-01-02T16:24:25+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "PYRL00001",
+    "name": "Pyra Launcher",
+    "search_title": "Pyra Launcher",
+    "version": "1.0.0",
+    "repo": "ziemnakPCD/Pyra-Launcher",
+    "tag": "v1.0.0",
+    "asset": "PyraLauncher.vpk",
+    "url": "https://github.com/ziemnakPCD/Pyra-Launcher/releases/download/v1.0.0/PyraLauncher.vpk",
+    "size": 3612345,
+    "sha256": "5125fdd74f4e9dd9a5ba2c721e2194e40cbfc0cb442548aeac7305a49dd8ec82",
+    "creator": "ziemnakPCD"
+  }
+}
