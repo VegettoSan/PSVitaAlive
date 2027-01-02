@@ -531,14 +531,6 @@
   },
   "deferred": [
     {
-      "app_id": "void-trader",
-      "version": "1.9.1",
-      "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
-      "queued_at": "2027-01-01T17:24:41+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "BATCH_INTERRUPTED"
-    },
-    {
       "app_id": "kingdom-hearts-vita-remix",
       "version": "0.4.7",
       "source_url": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.7/KH_VITA_REMIX_v0.4.7.vpk",
@@ -551,8 +543,8 @@
       "version": "1.07",
       "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.07/AmigaNexus.vpk",
       "queued_at": "2027-01-02T13:45:27+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "UPLOAD_RESULT_UNCERTAIN"
+      "last_deferred_at": "2027-01-02T15:08:48+00:00",
+      "last_status": "VERIFYING"
     },
     {
       "app_id": "vitatrophy",
