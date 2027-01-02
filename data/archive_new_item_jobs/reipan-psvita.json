@@ -30,7 +30,8 @@
   },
   "attempted": [
     "reipan-psvita v0.1.0-beta.vpk",
-    "icon0.png"
+    "icon0.png",
+    "shot_01.png"
   ],
   "status": "CREATING",
   "created_at": "2027-01-02T16:26:48+00:00",
