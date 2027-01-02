@@ -76,21 +76,6 @@
       "recovery_status": "VERIFYING",
       "recovery_detail": "Archive.org VPK public download unavailable"
     },
-    "broforce-vita": {
-      "version": "1.0.2",
-      "source_url": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.2/broforce.vpk",
-      "archive_identifier": "psvitaalive-broforce-vita-brof00001",
-      "filename": "broforce-vita v1.0.2.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-01T23:37:04+00:00",
-      "size_bytes": 4126040,
-      "title_id": "BROF00001",
-      "sha256": "4f77422cf7e83a4113791bb11ab9f816dc9155b213259475dce873fd7c688e49",
-      "md5": "ace61a580ec0d97568388f5871b8b97e",
-      "reconcile_checks": 0,
-      "retry_uploads": 0,
-      "last_checked_at": "2027-01-01T23:39:24+00:00"
-    },
     "retrovault-vita": {
       "version": "2.25",
       "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.25/RetroVault.vpk",
@@ -118,7 +103,8 @@
       "sha256": "d80240d7c231a752b708e60527ff9ef2d55561c2f4b5566bc5e70b06dcc8224e",
       "md5": "61fddc6b331ed3de9368f5573ba569fc",
       "reconcile_checks": 0,
-      "retry_uploads": 0
+      "retry_uploads": 0,
+      "last_checked_at": "2027-01-02T06:19:05+00:00"
     }
   },
   "superseded": {
@@ -556,20 +542,28 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2027-01-02T00:12:33+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "retrovault-vita",
       "version": "2.25",
       "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.25/RetroVault.vpk",
       "queued_at": "2027-01-02T06:17:38+00:00",
       "last_deferred_at": "2027-01-02T06:17:38+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "nfspu",
+      "version": "1.0.6",
+      "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.6/NFSPU-v1.0.6-PSVita-nodata.vpk",
+      "queued_at": "2027-01-02T06:19:05+00:00",
+      "last_deferred_at": "2027-01-02T06:19:05+00:00",
+      "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2027-01-02T06:19:31+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
