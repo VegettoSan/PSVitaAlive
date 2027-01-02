@@ -1,0 +1,44 @@
+{
+  "id": "dan-the-man",
+  "tid": "DANTHEMAN",
+  "n": "Dan the man",
+  "d": "A retro 2D action platformer where you fight through 12 levels of soldiers, robots, and bosses using punches, kicks, and weapons.",
+  "ld": "Dan the Man is a 2D action platformer by Halfbrick Studios based on the Studio JOHO web series. You play as Dan, Josie, Barry Steakfries, or a custom character as you fight through villages, sewers, and castles to stop the corrupt Advisor. Along the way you collect coins to upgrade your fighting moves and buy weapons like knives, guns, and rocket launchers. Besides the 12-level story mode, it includes survival mode and battle arenas. Runs with PS Vita button controls and local saves (requires your own game data files).",
+  "aids": [
+    "valentinsaintmichel"
+  ],
+  "cid": "ports",
+  "sids": [
+    "arcade"
+  ],
+  "v": "1.0.0",
+  "vd": "2026-12-21",
+  "req": "Data files",
+  "sz": 1153434,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "Vpk",
+      "u": "https://www.mediafire.com/file/x44bcwlxc28ewcn/dantheman.vpk/file",
+      "sz": 1132462
+    },
+    {
+      "t": "Data Files",
+      "n": "Data files",
+      "u": "https://www.mediafire.com/folder/lvyzgdg92yhh3/dantheman",
+      "sz": 84934656,
+      "xp": "ux0:data/",
+      "rec": true
+    }
+  ],
+  "ic": "https://imgur.com/a/a75Juum",
+  "sn": "ValentinSaintMichel",
+  "si": "valentinsaintmichel",
+  "su": "https://github.com/valentinsaintmichel",
+  "rp": "https://avatars.githubusercontent.com/u/80911715?v=4",
+  "cl": "Small projects",
+  "du": "https://github.com/valentinsaintmichel/Dan-the-man/commit/78a79335fd3ad93251b86ab48d8016706b2fbf7a",
+  "dl": 1.1,
+  "dsz": 85.2
+}
