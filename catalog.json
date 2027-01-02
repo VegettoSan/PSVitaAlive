@@ -29,7 +29,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.9/modernflow_v0.6.9.vpk",
+        "u": "https://archive.org/download/psvitaalive-modernflow/modernflow%20v0.6.9.vpk",
         "rec": true
       },
       {
@@ -349,7 +349,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.5.0/Project-Zero-EU-25th.vpk",
+        "u": "https://archive.org/download/psvitaalive-project-zero/project-zero%20v2.5.0.vpk",
         "sz": 11950342,
         "rec": true
       },
@@ -487,7 +487,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.25/RetroVault.vpk",
+        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.25.vpk",
         "sz": 107795763,
         "rec": true
       }
@@ -884,7 +884,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.6/NFSPU-v1.0.6-PSVita-nodata.vpk",
+        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.6.vpk",
         "rec": true
       }
     ]
@@ -1162,7 +1162,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-void-trader/void-trader%20v1.9.1.vpk",
         "rec": true
       }
     ]
@@ -4115,10 +4115,10 @@
     "v": "1.0",
     "vd": "2026-12-28",
     "sz": 3081339,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/915acd775001bf097d4a6e530a95fb86244b3d57e152fb20ed02c9f267e956d2.png",
+    "ic": "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/64c50226a80286713bda2cc262cc5dd1ef6054d8ba27a860dea502aa1f6f6c96.png",
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/7466456ff8fa517520edf0450b430377131c273cc0b0a23e95940a5279ba91fd.png"
+      "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/shot_01.png",
+      "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/shot_02.png"
     ],
     "sn": "Orbit",
     "si": "gh:1350600309",
@@ -4133,7 +4133,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Zeusthenen/AVPE-Vita/releases/download/v1.0/AVPEE_By_Zeus_v1.0.vpk",
+        "u": "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/avpe-vita%20v1.0.vpk",
         "rec": true
       }
     ]
