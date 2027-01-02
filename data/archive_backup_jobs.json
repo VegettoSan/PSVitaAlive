@@ -103,6 +103,21 @@
       "sha256": "afed8849a3367247cf8327ece43d6209e68e8ef038f934bb918bca909b3d1623",
       "md5": "b1b0de6159ce824503189a069aad0df6",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2027-01-02T06:17:38+00:00"
+    },
+    "nfspu": {
+      "version": "1.0.6",
+      "source_url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.6/NFSPU-v1.0.6-PSVita-nodata.vpk",
+      "archive_identifier": "psvitaalive-nfspu-nfspu0001",
+      "filename": "nfspu v1.0.6.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-02T06:17:48+00:00",
+      "size_bytes": 5954815,
+      "title_id": "NFSPU0001",
+      "sha256": "d80240d7c231a752b708e60527ff9ef2d55561c2f4b5566bc5e70b06dcc8224e",
+      "md5": "61fddc6b331ed3de9368f5573ba569fc",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -547,6 +562,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2027-01-02T00:12:33+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "retrovault-vita",
+      "version": "2.25",
+      "source_url": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.25/RetroVault.vpk",
+      "queued_at": "2027-01-02T06:17:38+00:00",
+      "last_deferred_at": "2027-01-02T06:17:38+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
