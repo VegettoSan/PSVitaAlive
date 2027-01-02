@@ -84,6 +84,18 @@
         "sha256": "0911a3dd765f57091ba9fd7d18e5af58ca5ca79dac60862d16c4721f032f6d07"
       },
       "created_at": "2027-01-02T06:24:51+00:00"
+    },
+    "ded50e109d02185e414473e7d7c5ca9063c6ca94590c3d9012ccfa36e6bc52b8": {
+      "app_id": "extreme-racers-vita",
+      "identifier": "psvitaalive-extreme-racers-vita-eracers01",
+      "filename": "media_c4f0fe2b31526b6c3c1bb794efcc10a28cf3682a3c4c1f251a4847d01856244f.jpg",
+      "source_url": "https://raw.githubusercontent.com/mctery/extreme-racers-vita/main/docs/images/mirror.jpg",
+      "info": {
+        "size": 75007,
+        "md5": "072bf29cb9e88dace24b321141cc22bb",
+        "sha256": "c4f0fe2b31526b6c3c1bb794efcc10a28cf3682a3c4c1f251a4847d01856244f"
+      },
+      "created_at": "2027-01-02T07:14:27+00:00"
     }
   },
   "completed": {
