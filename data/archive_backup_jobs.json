@@ -90,20 +90,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2027-01-01T23:39:24+00:00"
-    },
-    "star-swarm-vita": {
-      "version": "2.04",
-      "source_url": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.04/StarSwarm.vpk",
-      "archive_identifier": "psvitaalive-star-swarm-vita",
-      "filename": "star-swarm-vita v2.04.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-02T06:11:19+00:00",
-      "size_bytes": 78810383,
-      "title_id": "STSW00001",
-      "sha256": "ca259cd7ed2a19ed5b7ef89f156cd2871d9ac73b850eb48f37a71544658c1176",
-      "md5": "c1b48636fd8b9700cb33818652e3c38b",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
