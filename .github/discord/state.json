@@ -208,7 +208,7 @@
       "version": "0.1.0-beta.1"
     },
     "AMGNXS001": {
-      "version": "1.06"
+      "version": "1.07"
     },
     "AMNE00001": {
       "version": "01.50"
@@ -367,7 +367,7 @@
       "version": "v.1.03"
     },
     "AVWA00001": {
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     "AZAHARPSV": {
       "version": "beta-1"
@@ -628,7 +628,7 @@
       "version": "0.9.5"
     },
     "BROF00001": {
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     "BROS00001": {
       "version": "1.03"
@@ -2221,7 +2221,7 @@
       "version": "1.0"
     },
     "KHDC00001": {
-      "version": "0.4.6"
+      "version": "0.4.7"
     },
     "KHDD00358": {
       "version": "1.4.0"
@@ -2638,7 +2638,7 @@
       "version": "1.1"
     },
     "MODFLWC01": {
-      "version": "0.6.8"
+      "version": "0.6.9"
     },
     "MODORU000": {
       "version": "v2.3"
@@ -3130,7 +3130,7 @@
       "version": "0.89"
     },
     "PKCH00001": {
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     "PKEM00001": {
       "version": "0.7"
@@ -3151,7 +3151,7 @@
       "version": "0.61-test0"
     },
     "PKGV00001": {
-      "version": "1.07"
+      "version": "1.08"
     },
     "PKMNHG001": {
       "version": "2.0.0"
@@ -3508,7 +3508,7 @@
       "version": "v.0.01"
     },
     "PZEROEU01": {
-      "version": "2.4.1"
+      "version": "2.5.0"
     },
     "QKSPMSPKD": {
       "version": "v.1.6"
