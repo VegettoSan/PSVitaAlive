@@ -1,0 +1,41 @@
+{
+  "id": "jet2-vita",
+  "tid": "VJET2VITA",
+  "n": "JSRF",
+  "d": "Jet Set Radio: Future ported to the PS Vita, based on Jet2",
+  "ld": "A native PS Vita port of the Xbox game, built from its decompiled source. Bring your own copy of the game.",
+  "aids": [
+    "angelogalav"
+  ],
+  "cid": "ports",
+  "sids": [
+    "source-port"
+  ],
+  "req": "- This download contains no game data. You need your own copy of the Xbox disc.\n- You need a Vita with HENkaku or Ensō and unsafe homebrew enabled, ur0:data/libshacccg.suprx, and about 2.4 GB free on ux0:.\n- Copy default.xbe and the Media folder from out/ to ux0:data/jet2/ on the Vita.\n- jet2-vita contains no game data. You need your own copy of the game's disc.\n- Copy default.xbe and the Media folder from out/ to ux0:data/jet2/ on the Vita (VitaShell's USB or FTP mode; about 2.4 GB).",
+  "st": "Archive",
+  "v": "0.1.0",
+  "vd": "2026-12-24",
+  "sz": 3312423,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jet2-vita/d16bf45e52242ddf380e97d2b8c7265e27fc8399449a31d342be7413aabdf75d.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jet2-vita/570a2307ab68ade1855970f4453918bee766167281665f5f92e80a9bbcf9f8f4.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/jet2-vita/63f6e5035f8f71cdcf8efe88e5d6930aa8f8835d9aeeef05bfc78105b045e7e5.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1506990746",
+  "su": "https://github.com/AngeloGalav/jet2-vita",
+  "rp": "https://github.com/AngeloGalav/jet2-vita/releases/tag/v0.1.0",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/AngeloGalav/jet2-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/AngeloGalav/jet2-vita/releases/download/v0.1.0/Jet2-vita.vpk",
+      "rec": true
+    }
+  ]
+}

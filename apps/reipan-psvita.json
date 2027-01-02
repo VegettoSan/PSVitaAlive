@@ -1,0 +1,40 @@
+{
+  "id": "reipan-psvita",
+  "tid": "PZERO3001",
+  "n": "Project Zero 3",
+  "d": "PlayStation Vita native port of Project Zero 3 / Fatal Frame III (based on Mikompilation/ReiPan)",
+  "ld": "Follow Rei Kurosawa into the Manor of Sleep with the Camera Obscura on **PlayStation Vita**. This unofficial native port by Anezium builds on ReiPan by the Mikompilation team, with work adapted from FF2Vita and MikuPan-PSVita.",
+  "aids": [
+    "anezium"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- Explore the Manor of Sleep on PS Vita in the first public beta of Project Zero 3: The Tormented (Fatal Frame III). You need the European PS2 disc, SLES-53825. Game data is not included.\n- Copy ZERO3.FHD and IMG_BD.BIN directly into ux0:data/PZERO3001/. Install the VPK with VitaShell and launch Project Zero 3.\n- Startup and error diagnostics in ux0:data/PZERO3001/reipan.log. Save a copy before relaunching if you encounter a problem.\n- You need your own European PS2 disc of Project Zero 3: The Tormented (SLES-53825). No game data is included.\n- When reporting a problem, include the chapter, room, language, the last few actions and a copy of ux0:data/PZERO3001/reipan.log before restarting. Please keep disc files out of reports.\n- Copy only ZERO3.FHD and IMG_BD.BIN into ux0:data/PZERO3001/. Install the VPK with VitaShell and launch Project Zero 3.",
+  "st": "Archive",
+  "v": "0.1.0-beta",
+  "vd": "2027-01-02",
+  "sz": 4650321,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reipan-psvita/7934186907ab66e8fc8e6c3da416e3bbabed134a2856279cde2673b032cc4b46.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reipan-psvita/6d64c0ce531f09f432f6d546abbaefba023a47303dc6b967e118891384d2a69c.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1521801970",
+  "su": "https://github.com/Anezium/ReiPan-PSVita",
+  "rp": "https://github.com/Anezium/ReiPan-PSVita/releases/tag/v0.1.0-beta",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/Anezium/ReiPan-PSVita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/Anezium/ReiPan-PSVita/releases/download/v0.1.0-beta/Project-Zero-3-EU-v0.1.0-beta.vpk",
+      "rec": true
+    }
+  ]
+}

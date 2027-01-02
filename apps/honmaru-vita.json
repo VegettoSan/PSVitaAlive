@@ -1,0 +1,43 @@
+{
+  "id": "honmaru-vita",
+  "tid": "HNMR00004",
+  "n": "Tekken 4",
+  "d": "Honmaru (Tekken 4 reimplementation) built and optimized for the PS Vita",
+  "ld": "The PS Vita port of honmaru, the open-source reimplementation of the Tekken 4 engine. It is native code, not an emulator. **Nothing of the game is in here**: you pack your own disc (NTSC-U, SLUS-20328) on a PC, and the console reads the result: some 730 MB, where the disc is 2.7 GB.",
+  "aids": [
+    "angelogalav"
+  ],
+  "cid": "ports",
+  "sids": [
+    "other"
+  ],
+  "req": "- For that speed, install the CapUnlocker plugin. It opens the Vita's fourth processor core to the game, which gives it part of its\n- Have 1 GB free on the memory card (ux0:). The game's data takes about 730 MB of it:\n- 2. Copy it to the console. With VitaShell, over USB or FTP, copy the folder to ux0:data/, so that",
+  "st": "Archive",
+  "v": "1.0.1",
+  "vd": "2027-01-02",
+  "sz": 3209865,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/e64894fecc4d572fc6a436676e80603019e30fc02758745372ee2c7faa6a1767.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/de6b6739ee9fce64606bc2be810e0f05ac396cbfc94b481a6b7eceee58d5a85c.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/6fd75bd1860af0cb9bf878e4ab2ae9f59a67edec23457a1e68245c8e456a473b.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/3cf82fcadf7f140dd221cd6dad45e886121cacc93ef14bf7dbb26c518cf188dd.jpg",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/honmaru-vita/6fabb24cdc301531cc287d520b3a719a68003cda9507231ac96327e2530426b0.jpg"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1508777686",
+  "su": "https://github.com/AngeloGalav/honmaru-vita",
+  "rp": "https://github.com/AngeloGalav/honmaru-vita/releases/tag/v1.0.1",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/AngeloGalav/honmaru-vita"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/AngeloGalav/honmaru-vita/releases/download/v1.0.1/honmaru.vpk",
+      "rec": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "pyra-launcher",
+  "candidate_key": "gh:1519635764",
+  "repo": "ziemnakPCD/Pyra-Launcher",
+  "tag": "v1.0.0",
+  "sha256": "5125fdd74f4e9dd9a5ba2c721e2194e40cbfc0cb442548aeac7305a49dd8ec82"
+}

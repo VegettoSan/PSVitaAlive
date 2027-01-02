@@ -1,0 +1,43 @@
+{
+  "id": "vicenexus",
+  "tid": "VNEX00001",
+  "n": "ViceNexus",
+  "d": "Standalone Multi-System Commodore Emulator for PlayStation Vita Commodore 64 ( x64 / x64sc ) • Commodore 128 ( x128 ) • VIC-20 ( xvic ) • Plus/4 ( xplus4 )",
+  "ld": "Standalone Multi-System Commodore Emulator for PlayStation Vita Commodore 64 ( x64 / x64sc ) • Commodore 128 ( x128 ) • VIC-20 ( xvic ) • Plus/4 ( xplus4 )",
+  "aids": [
+    "theherogac"
+  ],
+  "cid": "emulators",
+  "sids": [
+    "multi-system",
+    "commodore-64",
+    "commodore-128",
+    "commodore"
+  ],
+  "req": "- Transfer ViceNexus.vpk to your PS Vita (ux0:) and install it with VitaShell.\n- Copy your Commodore ROMs/disk images into:\n- You can place files directly inside ux0:data/ViceNexus/roms/ or organize them in system subfolders for automatic machine assignment:",
+  "st": "Archive",
+  "v": "1.00",
+  "vd": "2027-01-01",
+  "sz": 15510197,
+  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vicenexus/9014cfe466b0b9fffd4a2354e0cf3776eaf8f76de13f648d6ef458bd18b96d0c.png",
+  "ss": [
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vicenexus/e7b3d95fbb552ead8577a714f2e701000629485e996fd8c772e16aa17721ea72.png"
+  ],
+  "sn": "Orbit",
+  "si": "gh:1520500039",
+  "su": "https://github.com/theheroGAC/ViceNexus",
+  "rp": "https://github.com/theheroGAC/ViceNexus/releases/tag/1.00",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/theheroGAC/ViceNexus"
+    },
+    {
+      "t": "Download",
+      "n": "VPK",
+      "u": "https://github.com/theheroGAC/ViceNexus/releases/download/1.00/ViceNexus.vpk",
+      "rec": true
+    }
+  ]
+}

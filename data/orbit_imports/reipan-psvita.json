@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "app_id": "reipan-psvita",
+  "candidate_key": "gh:1521801970",
+  "repo": "Anezium/ReiPan-PSVita",
+  "tag": "v0.1.0-beta",
+  "sha256": "270aca98809e451b3e66215daa55d539b052f84e407560e96c25c76db50f4614"
+}
