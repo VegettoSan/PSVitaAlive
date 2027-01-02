@@ -103,6 +103,21 @@
       "sha256": "87894efa21a6c5e2436d4d7ae20a1cafd13e20542efd5e52aa12a8fb3541092d",
       "md5": "a955c8e5b7a3c8e011580494a0dbc0ed",
       "reconcile_checks": 0,
+      "retry_uploads": 0,
+      "last_checked_at": "2027-01-02T13:45:04+00:00"
+    },
+    "amiganexus": {
+      "version": "1.07",
+      "source_url": "https://github.com/theheroGAC/AmigaNexus/releases/download/1.07/AmigaNexus.vpk",
+      "archive_identifier": "psvitaalive-amiganexus-amgnxs001",
+      "filename": "amiganexus v1.07.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-02T13:45:22+00:00",
+      "size_bytes": 7577064,
+      "title_id": "AMGNXS001",
+      "sha256": "4660021e35aa542f03944201490b3498c45d4e809b3c3528538ea48532492471",
+      "md5": "04d4c7b7d5ca8250d1e778be17436852",
+      "reconcile_checks": 0,
       "retry_uploads": 0
     }
   },
@@ -577,6 +592,14 @@
       "queued_at": "2026-12-15T17:26:02+00:00",
       "last_deferred_at": "2027-01-02T07:11:01+00:00",
       "last_status": "WAITING_SOURCE"
+    },
+    {
+      "app_id": "kingdom-hearts-vita-remix",
+      "version": "0.4.7",
+      "source_url": "https://github.com/ShayVD/kh1-vita/releases/download/v0.4.7/KH_VITA_REMIX_v0.4.7.vpk",
+      "queued_at": "2027-01-02T13:45:04+00:00",
+      "last_deferred_at": "2027-01-02T13:45:04+00:00",
+      "last_status": "VERIFYING"
     }
   ]
 }
