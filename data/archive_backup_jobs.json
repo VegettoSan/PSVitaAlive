@@ -120,6 +120,20 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2027-01-02T13:45:27+00:00"
+    },
+    "aniwatch-vita": {
+      "version": "0.2.2",
+      "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.2/Aniwatch-0.2.2.vpk",
+      "archive_identifier": "psvitaalive-aniwatch-vita",
+      "filename": "aniwatch-vita v0.2.2.vpk",
+      "status": "TRANSFER_PREPARED",
+      "created_at": "2027-01-02T15:03:25+00:00",
+      "size_bytes": 21418434,
+      "title_id": "AVWA00001",
+      "sha256": "e320c08326d2d33fddb4d0deb12f8de82c0295ce4804b7222b62b1b190006fa6",
+      "md5": "9a46be985bf7ce3fe8b8f75aad8995df",
+      "reconcile_checks": 0,
+      "retry_uploads": 0
     }
   },
   "superseded": {
@@ -601,14 +615,6 @@
       "queued_at": "2027-01-02T13:45:27+00:00",
       "last_deferred_at": "2027-01-02T13:45:27+00:00",
       "last_status": "UPLOAD_RESULT_UNCERTAIN"
-    },
-    {
-      "app_id": "modernflow",
-      "version": "0.6.9",
-      "source_url": "https://github.com/Eurycake/Modernflow/releases/download/v0.6.9/modernflow_v0.6.9.vpk",
-      "queued_at": "2027-01-02T13:45:27+00:00",
-      "last_deferred_at": "2027-01-02T13:45:27+00:00",
-      "last_status": "BATCH_INTERRUPTED"
     },
     {
       "app_id": "aniwatch-vita",
