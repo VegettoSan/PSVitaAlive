@@ -508,9 +508,9 @@
     "v": "0.1.0-beta",
     "vd": "2027-01-02",
     "sz": 4650321,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reipan-psvita/7934186907ab66e8fc8e6c3da416e3bbabed134a2856279cde2673b032cc4b46.png",
+    "ic": "https://archive.org/download/psvitaalive-reipan-psvita-pzero3001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/reipan-psvita/6d64c0ce531f09f432f6d546abbaefba023a47303dc6b967e118891384d2a69c.png"
+      "https://archive.org/download/psvitaalive-reipan-psvita-pzero3001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1521801970",
@@ -525,7 +525,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/Anezium/ReiPan-PSVita/releases/download/v0.1.0-beta/Project-Zero-3-EU-v0.1.0-beta.vpk",
+        "u": "https://archive.org/download/psvitaalive-reipan-psvita-pzero3001/reipan-psvita%20v0.1.0-beta.vpk",
         "rec": true
       }
     ]
@@ -2033,9 +2033,9 @@
     "v": "1.0.0",
     "vd": "2026-12-31",
     "sz": 3612345,
-    "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pyra-launcher/fa15fa0175827d51ec6596c1f0f153113b7005fdcdb41eeae1653887921472ff.png",
+    "ic": "https://archive.org/download/psvitaalive-pyra-launcher-pyrl00001/icon0.png",
     "ss": [
-      "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/pyra-launcher/979891dc91eb282e5031d28f16c1d3e57375e8ac4bf40fa916b390b9531acdd9.png"
+      "https://archive.org/download/psvitaalive-pyra-launcher-pyrl00001/shot_01.png"
     ],
     "sn": "Orbit",
     "si": "gh:1519635764",
@@ -2050,7 +2050,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/ziemnakPCD/Pyra-Launcher/releases/download/v1.0.0/PyraLauncher.vpk",
+        "u": "https://archive.org/download/psvitaalive-pyra-launcher-pyrl00001/pyra-launcher%20v1.0.0.vpk",
         "rec": true
       }
     ]
