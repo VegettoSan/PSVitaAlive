@@ -1,0 +1,50 @@
+{
+  "app_id": "vicenexus",
+  "identifier": "psvitaalive-vicenexus-vnex00001",
+  "source_url": "https://github.com/theheroGAC/ViceNexus/releases/download/1.00/ViceNexus.vpk",
+  "files": {
+    "vicenexus v1.00.vpk": {
+      "size": 15510197,
+      "md5": "27373b25d7ec2e28f81bba27ff1b6884",
+      "sha256": "a830b7d187f28561f9b9b243fc119d9679f6d2134d439883579405ed81ddecd4"
+    },
+    "icon0.png": {
+      "size": 6917,
+      "md5": "61ce7b72cb83b129f54219ca037593ab",
+      "sha256": "9014cfe466b0b9fffd4a2354e0cf3776eaf8f76de13f648d6ef458bd18b96d0c"
+    },
+    "shot_01.png": {
+      "size": 98857,
+      "md5": "219b189160cf4fff49d264189d0513b4",
+      "sha256": "e7b3d95fbb552ead8577a714f2e701000629485e996fd8c772e16aa17721ea72"
+    },
+    "SOURCES.txt": {
+      "size": 633,
+      "md5": "79cf27154a6f2621a93e18e104c00503",
+      "sha256": "a1c86ac59d97f9b4c6e17dce86eef8fb8143c81444b8eeec73a997ba5ee3ece9"
+    }
+  },
+  "media": {
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vicenexus/9014cfe466b0b9fffd4a2354e0cf3776eaf8f76de13f648d6ef458bd18b96d0c.png": "icon0.png",
+    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/vicenexus/e7b3d95fbb552ead8577a714f2e701000629485e996fd8c772e16aa17721ea72.png": "shot_01.png"
+  },
+  "attempted": [
+    "vicenexus v1.00.vpk"
+  ],
+  "status": "CREATING",
+  "created_at": "2027-01-02T16:29:04+00:00",
+  "source_spec": {
+    "automatic": true,
+    "title_id": "VNEX00001",
+    "name": "ViceNexus",
+    "search_title": "ViceNexus",
+    "version": "1.00",
+    "repo": "theheroGAC/ViceNexus",
+    "tag": "1.00",
+    "asset": "ViceNexus.vpk",
+    "url": "https://github.com/theheroGAC/ViceNexus/releases/download/1.00/ViceNexus.vpk",
+    "size": 15510197,
+    "sha256": "a830b7d187f28561f9b9b243fc119d9679f6d2134d439883579405ed81ddecd4",
+    "creator": "theheroGAC"
+  }
+}
