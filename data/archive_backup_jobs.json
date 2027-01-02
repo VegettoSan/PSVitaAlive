@@ -72,7 +72,7 @@
       "md5": "789759a250e9371176f1ab4396767ffd",
       "reconcile_checks": 0,
       "retry_uploads": 1,
-      "last_checked_at": "2027-01-02T07:09:44+00:00",
+      "last_checked_at": "2027-01-02T07:10:53+00:00",
       "recovery_status": "VERIFYING",
       "recovery_detail": "Identical checkpoint bytes re-uploaded after spaced absence checks"
     },
@@ -542,20 +542,20 @@
       "last_status": "VERIFYING"
     },
     {
-      "app_id": "vitatrophy",
-      "version": "0.3.0",
-      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
-      "queued_at": "2026-12-15T17:26:02+00:00",
-      "last_deferred_at": "2027-01-02T06:19:31+00:00",
-      "last_status": "WAITING_SOURCE"
-    },
-    {
       "app_id": "void-trader",
       "version": "1.9.1",
       "source_url": "https://github.com/Syncriel/void-trader/releases/download/v1.9.1/voidtrader-v1.9.1.vpk",
       "queued_at": "2027-01-01T17:24:41+00:00",
-      "last_deferred_at": "2027-01-02T06:21:28+00:00",
+      "last_deferred_at": "2027-01-02T07:10:53+00:00",
       "last_status": "VERIFYING"
+    },
+    {
+      "app_id": "vitatrophy",
+      "version": "0.3.0",
+      "source_url": "https://github.com/mgdldev-droid/VitaTrophy/releases/download/v0.3.0/VitaTrophy.vpk",
+      "queued_at": "2026-12-15T17:26:02+00:00",
+      "last_deferred_at": "2027-01-02T07:11:01+00:00",
+      "last_status": "WAITING_SOURCE"
     }
   ]
 }
