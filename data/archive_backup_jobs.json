@@ -90,20 +90,6 @@
       "reconcile_checks": 0,
       "retry_uploads": 0,
       "last_checked_at": "2027-01-01T23:39:24+00:00"
-    },
-    "aniwatch-vita": {
-      "version": "0.2.1",
-      "source_url": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.1/Aniwatch-0.2.1.vpk",
-      "archive_identifier": "psvitaalive-aniwatch-vita",
-      "filename": "aniwatch-vita v0.2.1.vpk",
-      "status": "TRANSFER_PREPARED",
-      "created_at": "2027-01-02T06:09:09+00:00",
-      "size_bytes": 21384133,
-      "title_id": "AVWA00001",
-      "sha256": "0d186d593b479964b692206e7dfe3b4ed30144b2083d148ff2f4c852d4ba944f",
-      "md5": "501b58f5c28a09e026a9f784cd608b54",
-      "reconcile_checks": 0,
-      "retry_uploads": 0
     }
   },
   "superseded": {
