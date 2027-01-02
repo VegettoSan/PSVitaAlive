@@ -16,10 +16,10 @@
   "v": "1.0",
   "vd": "2026-12-28",
   "sz": 3081339,
-  "ic": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/915acd775001bf097d4a6e530a95fb86244b3d57e152fb20ed02c9f267e956d2.png",
+  "ic": "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/64c50226a80286713bda2cc262cc5dd1ef6054d8ba27a860dea502aa1f6f6c96.png",
-    "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/apps/media/avpe-vita/7466456ff8fa517520edf0450b430377131c273cc0b0a23e95940a5279ba91fd.png"
+    "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/shot_01.png",
+    "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/shot_02.png"
   ],
   "sn": "Orbit",
   "si": "gh:1350600309",
@@ -34,7 +34,7 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/Zeusthenen/AVPE-Vita/releases/download/v1.0/AVPEE_By_Zeus_v1.0.vpk",
+      "u": "https://archive.org/download/psvitaalive-avpe-vita-sldr00773/avpe-vita%20v1.0.vpk",
       "rec": true
     }
   ]
