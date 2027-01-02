@@ -31,7 +31,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.1/Aniwatch-0.2.1.vpk",
+        "u": "https://archive.org/download/psvitaalive-aniwatch-vita/aniwatch-vita%20v0.2.1.vpk",
         "sz": 21384133,
         "rec": true
       }
@@ -67,7 +67,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.1/psz-decomp-v0.10.1-vita.vpk",
+        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.10.1.vpk",
         "sz": 4631882,
         "rec": true
       }
@@ -261,7 +261,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.04/StarSwarm.vpk",
+        "u": "https://archive.org/download/psvitaalive-star-swarm-vita/star-swarm-vita%20v2.04.vpk",
         "sz": 78810383,
         "rec": true
       }
@@ -417,7 +417,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://github.com/kygol304/broforce-vita/releases/download/v1.0.2/broforce.vpk",
+        "u": "https://archive.org/download/psvitaalive-broforce-vita-brof00001/broforce-vita%20v1.0.2.vpk",
         "rec": true
       }
     ]
