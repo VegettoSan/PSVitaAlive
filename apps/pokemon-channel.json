@@ -14,10 +14,10 @@
     "casual",
     "source-port"
   ],
-  "v": "1.0",
-  "vd": "2026-12-27",
+  "v": "1.0.1",
+  "vd": "2027-01-02",
   "st": "Verified",
-  "sz": 3959594,
+  "sz": 3972950,
   "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and your legally dumped USA (NTSC-U) Pokemon Channel GameCube disc image (GPAE01; main.dol SHA-1 3523501ee45ea3d84e12096616cb05c1b9733c21) placed at ux0:data/pokechan/GPAE01.iso (also accepts GPAE01.ciso, game.iso, or game.ciso). Runs at stock 444 MHz; no overclock plugin required.",
   "cl": "v1.0 initial release: Full static recompilation port of Pokemon Channel (USA GPAE01) running at 60 FPS at stock 444 MHz, native 16:9 Hor+ widescreen, full Pichu Bros. HVQM4 anime playback (30 FPS fullscreen / 60 FPS zoomed-out room), playable S1C88 Pokemon Mini HLE, native PS Vita button glyphs and touchscreen cursor, L+R+SELECT Settings Menu, Vita RTC + Memory Card A saving, and 203 precompiled GXP shaders bundled in the VPK.",
   "ic": "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/packaging/sce_sys/icon0.png",
@@ -32,8 +32,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/download/v1.0/Pokemon.Channel.vpk",
-      "sz": 3959594,
+      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/download/v1.0.1/Pokemon.Channel.vpk",
+      "sz": 3972950,
       "rec": true
     },
     {

@@ -13,9 +13,9 @@
   ],
   "req": "- Back up ux0:data/aniwatch/ and any Aniwatch savedata before updating. Allow the first-launch migration to finish before importing or moving files.\n- H.264 8-bit MP4 with AAC is recommended. Online features require Wi-Fi and depend on external services. Use media and services you have permission to access.",
   "st": "Verified",
-  "v": "0.2.0",
-  "vd": "2026-12-07",
-  "sz": 21592148,
+  "v": "0.2.1",
+  "vd": "2027-01-02",
+  "sz": 21384133,
   "ic": "https://archive.org/download/psvitaalive-aniwatch-vita/media_b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1.png",
   "ss": [
     "https://archive.org/download/psvitaalive-aniwatch-vita/media_1b2bacdbdf3eefe7a99f76a411be9010c77644700a58e8dc681176d998166435.png",
@@ -30,8 +30,8 @@
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://archive.org/download/psvitaalive-aniwatch-vita/aniwatch-vita%20v0.2.0.vpk",
-      "sz": 21592148,
+      "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.1/Aniwatch-0.2.1.vpk",
+      "sz": 21384133,
       "rec": true
     }
   ]

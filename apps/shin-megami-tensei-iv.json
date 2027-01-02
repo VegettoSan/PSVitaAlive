@@ -11,17 +11,17 @@
   "sids": [
     "rpg"
   ],
-  "v": "00.37",
-  "vd": "2027-01-01",
+  "v": "00.38",
+  "vd": "2027-01-02",
   "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Shin Megami Tensei IV (USA) and its v1.2.0 update, both as decrypted dumps.\n- Four files made from them with the included script (needs Python 3.8+ on a PC): romfs.bin, romfs_update.bin, icon.bin and ngword.bin. Put them in ux0:data/smt4.\n- Optional: the movies folder (needs ffmpeg on the PC) and the textures folder (HD pack), in ux0:data/smt4 too.\n- Free space on ux0: about 2 GB, and about 1 GB more with the HD textures.\n- No game files are included in the VPK.",
-  "sz": 6544573,
+  "sz": 6544615,
   "st": "Verified",
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.37/smt4_iv_00.37.vpk",
-      "sz": 6544573,
+      "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.38/smt4_iv_00.38.vpk",
+      "sz": 6544615,
       "rec": true
     },
     {
