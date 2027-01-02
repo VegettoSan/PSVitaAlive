@@ -72,6 +72,18 @@
         "sha256": "22ecddfe13eee0e6d3b4c5a98eb2a69ac9bfa7b1e928aac300cca6057d9a3b93"
       },
       "created_at": "2026-12-31T14:55:43+00:00"
+    },
+    "b3581e974489b1daea4479cf6fb67f5e09624724c4b7e25096ffe0cc3bc58df6": {
+      "app_id": "retrovault-vita",
+      "identifier": "psvitaalive-retrovault-vita",
+      "filename": "media_0911a3dd765f57091ba9fd7d18e5af58ca5ca79dac60862d16c4721f032f6d07.png",
+      "source_url": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
+      "info": {
+        "size": 38393,
+        "md5": "d55b9b9918d56eca68205bd8a75c4bb4",
+        "sha256": "0911a3dd765f57091ba9fd7d18e5af58ca5ca79dac60862d16c4721f032f6d07"
+      },
+      "created_at": "2027-01-02T06:24:51+00:00"
     }
   },
   "completed": {
