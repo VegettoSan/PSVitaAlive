@@ -14,26 +14,26 @@
     "casual",
     "source-port"
   ],
-  "v": "1.0.1",
+  "v": "1.0.2",
   "vd": "2027-01-02",
   "st": "Verified",
-  "sz": 3972950,
+  "sz": 3974613,
   "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and your legally dumped USA (NTSC-U) Pokemon Channel GameCube disc image (GPAE01; main.dol SHA-1 3523501ee45ea3d84e12096616cb05c1b9733c21) placed at ux0:data/pokechan/GPAE01.iso (also accepts GPAE01.ciso, game.iso, or game.ciso). Runs at stock 444 MHz; no overclock plugin required.",
-  "cl": "v1.0.1: Fixed Smeargle Paint (Smeargle 2) lockup and crash caused by an oversized HSD_PObjClearMtxMark clear zeroing zlist_alloc_data, implemented GXCopyTex GPU-to-RAM CPU writeback with centered 4:3 capture cropping for black-and-white outlines, enabled real-time 60 FPS live drawing updates, added native C++ Sobel outline HLE for instant canvas loading (~15 ms), and bundled the Smeargle Paint GXP shader (204 shaders total).",
-  "ic": "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.1/packaging/sce_sys/icon0.png",
+  "cl": "v1.0.2: Fixed Smeargle Paint saved wall painting colors (synchronous GXCopyTex writeback drain on GXDrawDone), extended Nice Card Binder panel and selection bar cleanly to true 16:9 widescreen, and added a native C++ HLE for Nice Card lenticular hover updates. Also includes v1.0.1 Smeargle Paint crash/outline/live-drawing fixes and 204 bundled GXP shaders.",
+  "ic": "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.2/packaging/sce_sys/icon0.png",
   "ss": [
-    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.1/docs/screenshots/bedroom-tv.png",
-    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.1/docs/screenshots/cobalt-coast.png",
-    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.1/docs/screenshots/mt-snowfall.png",
-    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.1/docs/screenshots/pokemon-mini.png",
-    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.1/docs/screenshots/nice-cards.png"
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.2/docs/screenshots/bedroom-tv.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.2/docs/screenshots/cobalt-coast.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.2/docs/screenshots/mt-snowfall.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.2/docs/screenshots/pokemon-mini.png",
+    "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0.2/docs/screenshots/nice-cards.png"
   ],
   "l": [
     {
       "t": "Download",
       "n": "VPK",
-      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/download/v1.0.1/Pokemon.Channel.vpk",
-      "sz": 3972950,
+      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/download/v1.0.2/Pokemon.Channel.vpk",
+      "sz": 3974613,
       "rec": true
     },
     {
@@ -54,7 +54,7 @@
     {
       "t": "Documentation",
       "n": "Installation guide",
-      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/blob/v1.0.1/README.md#installation-v101"
+      "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/blob/v1.0.2/README.md#installation-v102"
     },
     {
       "t": "Issues",
@@ -64,5 +64,5 @@
   ],
   "sn": "GitHub",
   "su": "https://github.com/hypnomalice/Pokemon-Channel-Vita",
-  "rp": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/tag/v1.0.1"
+  "rp": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/tag/v1.0.2"
 }
