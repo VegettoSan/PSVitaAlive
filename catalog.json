@@ -1,5 +1,278 @@
 [
   {
+    "id": "aniwatch-vita",
+    "tid": "AVWA00001",
+    "n": "Aniwatch",
+    "d": "Video player for watching anime, TV and movies on PS Vita.",
+    "ld": "Play your local video library with subtitles, resume, intro and outro skipping, and automatic next episode. This version adds improved H.264 playback, expanded subtitle support and online viewing through supported services.",
+    "aids": [
+      "sadports102"
+    ],
+    "cid": "media",
+    "sids": [
+      "video-player"
+    ],
+    "req": "- Back up ux0:data/aniwatch/ and any Aniwatch savedata before updating. Allow the first-launch migration to finish before importing or moving files.\n- H.264 8-bit MP4 with AAC is recommended. Online features require Wi-Fi and depend on external services. Use media and services you have permission to access.",
+    "st": "Verified",
+    "v": "0.2.1",
+    "vd": "2027-01-02",
+    "sz": 21384133,
+    "ic": "https://archive.org/download/psvitaalive-aniwatch-vita/media_b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-aniwatch-vita/media_1b2bacdbdf3eefe7a99f76a411be9010c77644700a58e8dc681176d998166435.png",
+      "https://archive.org/download/psvitaalive-aniwatch-vita/media_6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f.png",
+      "https://archive.org/download/psvitaalive-aniwatch-vita/media_f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea.png"
+    ],
+    "sn": "Orbit",
+    "si": "gh:1466243025",
+    "su": "https://github.com/sadports102/aniwatch-vita",
+    "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.2.0",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.1/Aniwatch-0.2.1.vpk",
+        "sz": 21384133,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "phantasy-star-zero",
+    "tid": "PSZD00001",
+    "n": "Phantasy Star Zero",
+    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
+    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
+    "aids": [
+      "kion-dgl"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "0.10.1",
+    "vd": "2027-01-02",
+    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
+    "sz": 4631882,
+    "st": "Verified",
+    "su": "https://github.com/kion-dgl/psz-decomp",
+    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
+    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
+      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/kion-dgl/psz-decomp/releases/download/v0.10.1/psz-decomp-v0.10.1-vita.vpk",
+        "sz": 4631882,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "pokemon-channel",
+    "tid": "PKCH00001",
+    "n": "Pokemon Channel",
+    "d": "Unofficial native PS Vita static recompilation port of Pokemon Channel (GameCube) with 16:9 widescreen, 60 FPS gameplay, Pichu Bros. anime, and playable Pokemon Mini.",
+    "ld": "Unofficial native ARMv7 PS Vita static recompilation port of Pokemon Channel (GameCube, USA GPAE01), built on gcn-recomp with a custom VitaGXM (sceGxm + vitaShaRK) renderer, VitaInput, and freestanding GCC 15.2 Vita PGO.\n\nRuns at locked 60 FPS at stock 444 MHz across the Bedroom (including live zoomed-out TV channels), all 6 outdoor stages (including Cobalt Coast), Nice Cards Album, and Pokemon Mini. Features native 16:9 Hor+ widescreen (960 x 544) with proper 4:3 UI/TV framing, custom NEON HVQM4 playback for the full Pichu Bros. anime (locked 30 FPS fullscreen and 60 FPS bedroom with synced 30 FPS TV when zoomed out), and a full-speed C++ S1C88 Pokemon Mini HLE with ergonomic Vita controls.\n\nIncludes custom anti-aliased PS Vita button glyphs across HUD and dialogue text, front touchscreen cursor and tap/two-finger tap support, an in-game Vita Settings Menu (L + R + SELECT) for cursor sensitivity (40%-150%) and optional Performance HUD, Vita RTC clock sync, persistent Memory Card A saves (ux0:data/pokechan/memcard_a.raw), and 203 precompiled GXP shaders bundled in the VPK.\n\nGBA Link Cable / Jirachi transfer is not implemented. Heavy Cobalt Coast fishing camera angles can briefly dip to ~56-59 FPS at stock 444 MHz.\n\nCredits to Ethan Nicholas (gcn-recomp), Pokemon-Channel-Decomp, PokemonChannelGCNRecomp, Rinnegatamante (vitaShaRK, math-neon), bythos14 (SceShaccCgExt), VitaSDK, and Dolphin Emulator.",
+    "aids": [
+      "hypnomalice"
+    ],
+    "cid": "ports",
+    "sids": [
+      "simulation",
+      "adventure",
+      "casual",
+      "source-port"
+    ],
+    "v": "1.0.1",
+    "vd": "2027-01-02",
+    "st": "Verified",
+    "sz": 3972950,
+    "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and your legally dumped USA (NTSC-U) Pokemon Channel GameCube disc image (GPAE01; main.dol SHA-1 3523501ee45ea3d84e12096616cb05c1b9733c21) placed at ux0:data/pokechan/GPAE01.iso (also accepts GPAE01.ciso, game.iso, or game.ciso). Runs at stock 444 MHz; no overclock plugin required.",
+    "cl": "v1.0 initial release: Full static recompilation port of Pokemon Channel (USA GPAE01) running at 60 FPS at stock 444 MHz, native 16:9 Hor+ widescreen, full Pichu Bros. HVQM4 anime playback (30 FPS fullscreen / 60 FPS zoomed-out room), playable S1C88 Pokemon Mini HLE, native PS Vita button glyphs and touchscreen cursor, L+R+SELECT Settings Menu, Vita RTC + Memory Card A saving, and 203 precompiled GXP shaders bundled in the VPK.",
+    "ic": "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/packaging/sce_sys/icon0.png",
+    "ss": [
+      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/bedroom-tv.png",
+      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/cobalt-coast.png",
+      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/mt-snowfall.png",
+      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/pokemon-mini.png",
+      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/nice-cards.png"
+    ],
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/download/v1.0.1/Pokemon.Channel.vpk",
+        "sz": 3972950,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Data Files",
+        "u": "https://archive.org/download/pkch00001/pokechan.zip",
+        "sz": 918214253,
+        "xp": "ux0:data/",
+        "ips": [
+          "pokechan"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita"
+      },
+      {
+        "t": "Documentation",
+        "n": "Installation guide",
+        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/blob/v1.0/README.md#installation-v10"
+      },
+      {
+        "t": "Issues",
+        "n": "Report a bug",
+        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/issues"
+      }
+    ],
+    "sn": "GitHub",
+    "su": "https://github.com/hypnomalice/Pokemon-Channel-Vita",
+    "rp": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/tag/v1.0"
+  },
+  {
+    "id": "retrovault-vita",
+    "tid": "RETROVLT1",
+    "n": "RetroVault",
+    "d": "Open-source retro gaming frontend for PS Vita supporting 15 systems, with Retro Arena, Special Challenges, global leaderboards and customizable profiles.",
+    "ld": "Project Eclipse 2.24 adds ten ranked SNES Arena challenges, corrected NES score tracking, enhanced Eclipse-style run notifications and background score submission. Profiles now feature 44 regular achievements and separate Arena podium statistics. World Chat adds full-color emojis, on-demand private-to-your-screen translations and faster participant refresh. Menu and library performance, Quick Menu return behavior, PlayStation disc-size reporting, icons and multilingual tutorials are improved. No ROMs or BIOS files are included.",
+    "aids": [
+      "humpelfunftel"
+    ],
+    "cid": "emulators",
+    "sids": [
+      "multi-system"
+    ],
+    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
+    "st": "Verified",
+    "v": "2.25",
+    "vd": "2027-01-02",
+    "sz": 107795763,
+    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
+    "ss": [
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
+      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
+    ],
+    "cl": "RetroVault 2.24 — Project Eclipse\n\nRETRO ARENA\n10 verified SNES challenges are now ranked: Axelay, Contra III, Super Ghouls 'n Ghosts, Gradius III, Parodius, Super R-Type, Super Turrican, Super Turrican 2, Wild Guns and Zombies Ate My Neighbors.\nContra III: single player, default settings, no Continue; finish Stage 1 and wait until Stage 2 is playable.\nCorrected NES score detection and validation, including Gradius, Yoshi's Cookie, Space Invaders and Dr. Mario.\nGold trophies identify active Arena games. Regions and rules are displayed in Arena. Press X for rankings and Square for rules.\nLarger Eclipse-style start, capture and rejection notifications stay visible for eight seconds. Wait for score capture before returning via Quick Menu.\nScore submission runs in the background with a persistent retry queue. Captured scores are not confirmed until the server accepts them.\nFuture compatible SNES definitions can be added through the Update Center after verification.\n\nCOMMUNITY\nFull-color emojis; SELECT or tap a message to translate it into your interface language. The original remains visible; translations are local to the requesting player's screen.\nSTART opens the participant list with automatic refresh. Anonymous Now Playing totals show shared game titles. Privacy controls remain available.\nImproved chat entry, sending, roster refresh and cached translations.\n\nPROFILES\n12 new regular achievements (44 total), existing XP and progress preserved, plus separate gold/silver/bronze Arena podium statistics.\n\nINTERFACE AND PERFORMANCE\nImproved menu and library responsiveness, score-submission and Quick Menu return behavior. Consistent Help Center and community icons, calendar icon for release year, corrected PlayStation disc-size reporting, updated EN/DE/ES help and tutorials.\nMega Drive Columns and Puyo Puyo remain planned rather than publicly ranked.\n\nInstall this update over RetroVault 2.23. Keep your existing user data. No ROMs or BIOS files are included.",
+    "sn": "Orbit",
+    "si": "gh:1480403266",
+    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
+    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.24",
+    "l": [
+      {
+        "t": "Repository",
+        "n": "GitHub",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
+      },
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/download/v2.25/RetroVault.vpk",
+        "sz": 107795763,
+        "rec": true
+      }
+    ]
+  },
+  {
+    "id": "shin-megami-tensei-iv",
+    "tid": "SMTV00004",
+    "n": "Shin Megami Tensei IV",
+    "d": "Native PS Vita port of Shin Megami Tensei IV (3DS, USA), built from the game's decompiled code. Bring your own copy. Test build with both 3DS screens on one, HD textures and 2x upscaling.",
+    "ld": "A native PS Vita port of Shin Megami Tensei IV (3DS, USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nWhat it does\n- Both 3DS screens on the Vita's one screen: the menus of the bottom screen are laid out anew.\n- PlayStation button signs, or the Nintendo layout (settings menu, tab Controls).\n- Upscaling at 1.5x or 2x, a Glow switch and an FPS counter.\n- Can use the Citra/Azahar HD texture pack (optional, not included).\n- The right stick turns the camera.\n\nHold L + R and press Select for the settings menu.\n\nThis is a test build. Bugs are expected; known problems are listed with each release. Upscaling 2x can still be slow in some places.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own copy of Shin Megami Tensei IV (USA) with its v1.2.0 update, as decrypted dumps. The included script makes the port's four files from them on a PC (Python 3.8 or newer).\n- For the movies: ffmpeg on the PC. Without them the game skips its animated movies.\n\nThe first start builds the graphics once and takes about 7 minutes. A bar shows how far it is.\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the scripts are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (00.34), and send ux0:data/smt4/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Shin Megami Tensei IV decompilation, Masakado and Dagda for the one-screen interface, vitaGL by Rinnegatamante, and VitaSDK.",
+    "aids": [
+      "zilla416"
+    ],
+    "cid": "ports",
+    "sids": [
+      "rpg"
+    ],
+    "v": "00.38",
+    "vd": "2027-01-02",
+    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Shin Megami Tensei IV (USA) and its v1.2.0 update, both as decrypted dumps.\n- Four files made from them with the included script (needs Python 3.8+ on a PC): romfs.bin, romfs_update.bin, icon.bin and ngword.bin. Put them in ux0:data/smt4.\n- Optional: the movies folder (needs ffmpeg on the PC) and the textures folder (HD pack), in ux0:data/smt4 too.\n- Free space on ux0: about 2 GB, and about 1 GB more with the HD textures.\n- No game files are included in the VPK.",
+    "sz": 6544615,
+    "st": "Verified",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.38/smt4_iv_00.38.vpk",
+        "sz": 6544615,
+        "rec": true
+      },
+      {
+        "t": "Game Files",
+        "n": "Game Files",
+        "u": "https://archive.org/download/megatenfourzip2/smt4.zip",
+        "sz": 1503238554,
+        "xp": "ux0:data/",
+        "ips": [
+          "smt4"
+        ]
+      },
+      {
+        "t": "Repository",
+        "n": "Releases and setup",
+        "u": "https://github.com/zilla416/SMT4-port-releases"
+      }
+    ],
+    "ic": "https://archive.org/download/smt4_vita_port/smt4_icon.png",
+    "ss": [
+      "https://archive.org/download/smt4_vita_port/smt4_kagome_tower.png"
+    ],
+    "rp": "https://github.com/zilla416/SMT4-port-releases/releases"
+  },
+  {
+    "id": "star-swarm-vita",
+    "tid": "STSW00001",
+    "n": "Star Swarm",
+    "d": "An arcade space shooter inspired by Galaga.",
+    "ld": "Fly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
+    "aids": [
+      "antaica"
+    ],
+    "cid": "games",
+    "sids": [
+      "shooter",
+      "arcade"
+    ],
+    "req": "No additional files or plugins required. Online features require Wi-Fi.",
+    "st": "Verified",
+    "v": "2.04",
+    "vd": "2027-01-02",
+    "sz": 78810383,
+    "ic": "https://archive.org/download/psvitaalive-star-swarm-vita/icon0.png",
+    "su": "https://github.com/AnTaiCa/starswarm-vita",
+    "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
+    "l": [
+      {
+        "t": "Download",
+        "n": "VPK",
+        "u": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.04/StarSwarm.vpk",
+        "sz": 78810383,
+        "rec": true
+      }
+    ],
+    "ss": [
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_01.png",
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_02.png",
+      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_03.png"
+    ]
+  },
+  {
     "id": "emu4vita",
     "tid": "EMU4VPLUS",
     "n": "Emu4Vita++",
@@ -326,9 +599,9 @@
     ],
     "req": "- The release files contain no game data and none of the patch's files: you need your own copy of the game\n- The downloads contain no game data. You need your own copy of the game (a PC disc) and\n- PS Vita: copy the same six to ux0:data/NFSPU/GAME/.\n- NEEDS: a PS Vita or PlayStation TV with HENkaku/Enso and VitaShell, about 600 MB free on ux0:.\n- COPY THE GAME FILES (once)\n- nfs5verok106.zip unpacked over them, replacing files. Copy these from it to ux0:data/NFSPU/GAME/ :",
     "st": "Archive",
-    "v": "1.0.5",
+    "v": "1.0.6",
     "vd": "2027-01-01",
-    "sz": 5953702,
+    "sz": 5954815,
     "ic": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/icon0.png",
     "ss": [
       "https://archive.org/download/psvitaalive-nfspu-nfspu0001/shot_01.jpg",
@@ -349,7 +622,7 @@
       {
         "t": "Download",
         "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-nfspu-nfspu0001/nfspu%20v1.0.5.vpk",
+        "u": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0.6/NFSPU-v1.0.6-PSVita-nodata.vpk",
         "rec": true
       }
     ]
@@ -583,54 +856,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "shin-megami-tensei-iv",
-    "tid": "SMTV00004",
-    "n": "Shin Megami Tensei IV",
-    "d": "Native PS Vita port of Shin Megami Tensei IV (3DS, USA), built from the game's decompiled code. Bring your own copy. Test build with both 3DS screens on one, HD textures and 2x upscaling.",
-    "ld": "A native PS Vita port of Shin Megami Tensei IV (3DS, USA). It does not run an emulator. The game's own code, rebuilt from the community decompilation, is compiled for the Vita and draws with the Vita's GPU.\n\nWhat it does\n- Both 3DS screens on the Vita's one screen: the menus of the bottom screen are laid out anew.\n- PlayStation button signs, or the Nintendo layout (settings menu, tab Controls).\n- Upscaling at 1.5x or 2x, a Glow switch and an FPS counter.\n- Can use the Citra/Azahar HD texture pack (optional, not included).\n- The right stick turns the camera.\n\nHold L + R and press Select for the settings menu.\n\nThis is a test build. Bugs are expected; known problems are listed with each release. Upscaling 2x can still be slow in some places.\n\nYou need\n- HENkaku with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita.\n- Your own copy of Shin Megami Tensei IV (USA) with its v1.2.0 update, as decrypted dumps. The included script makes the port's four files from them on a PC (Python 3.8 or newer).\n- For the movies: ffmpeg on the PC. Without them the game skips its animated movies.\n\nThe first start builds the graphics once and takes about 7 minutes. A bar shows how far it is.\n\nNo game files are included. The VPK contains only the app.\n\nSetup steps, updates and the scripts are in the README of the releases page. To report a problem, say what happened, where in the game, and which build (00.34), and send ux0:data/smt4/log.txt from right after it happens.\n\nCredits: the Megami-Decomps Shin Megami Tensei IV decompilation, Masakado and Dagda for the one-screen interface, vitaGL by Rinnegatamante, and VitaSDK.",
-    "aids": [
-      "zilla416"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "00.37",
-    "vd": "2027-01-01",
-    "req": "- HENkaku (or similar) with \"Enable Unsafe Homebrew\" turned on.\n- libshacccg.suprx extracted once on your Vita (the shader compiler).\n- Your own Shin Megami Tensei IV (USA) and its v1.2.0 update, both as decrypted dumps.\n- Four files made from them with the included script (needs Python 3.8+ on a PC): romfs.bin, romfs_update.bin, icon.bin and ngword.bin. Put them in ux0:data/smt4.\n- Optional: the movies folder (needs ffmpeg on the PC) and the textures folder (HD pack), in ux0:data/smt4 too.\n- Free space on ux0: about 2 GB, and about 1 GB more with the HD textures.\n- No game files are included in the VPK.",
-    "sz": 6544573,
-    "st": "Verified",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/zilla416/SMT4-port-releases/releases/download/00.37/smt4_iv_00.37.vpk",
-        "sz": 6544573,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Game Files",
-        "u": "https://archive.org/download/megatenfourzip2/smt4.zip",
-        "sz": 1503238554,
-        "xp": "ux0:data/",
-        "ips": [
-          "smt4"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "Releases and setup",
-        "u": "https://github.com/zilla416/SMT4-port-releases"
-      }
-    ],
-    "ic": "https://archive.org/download/smt4_vita_port/smt4_icon.png",
-    "ss": [
-      "https://archive.org/download/smt4_vita_port/smt4_kagome_tower.png"
-    ],
-    "rp": "https://github.com/zilla416/SMT4-port-releases/releases"
   },
   {
     "id": "umao",
@@ -2538,42 +2763,6 @@
     ]
   },
   {
-    "id": "phantasy-star-zero",
-    "tid": "PSZD00001",
-    "n": "Phantasy Star Zero",
-    "d": "Native PS Vita port of the Nintendo DS action RPG Phantasy Star Zero.",
-    "ld": "A native port with a redesigned single-screen interface, analog movement and camera controls, a live field map, and cross-platform cooperative play. Built on the decompilation project by Kion, with thanks to rozaline for the project's foundation.",
-    "aids": [
-      "kion-dgl"
-    ],
-    "cid": "ports",
-    "sids": [
-      "rpg"
-    ],
-    "v": "0.10.0",
-    "vd": "2026-12-30",
-    "req": "Install the VPK with VitaShell. Copy your own North American Phantasy Star 0 (USA) Nintendo DS ROM (game code C24E) to ux0:data/psz/psz-us.nds. European and Japanese ROMs are not supported. No Nintendo DS BIOS or libshacccg.suprx is required.",
-    "sz": 4628671,
-    "st": "Verified",
-    "su": "https://github.com/kion-dgl/psz-decomp",
-    "rp": "https://github.com/kion-dgl/psz-decomp/releases/tag/v0.8.0",
-    "ic": "https://archive.org/download/psvitaalive-phantasy-star-zero/icon0.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_01.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_02.png",
-      "https://archive.org/download/psvitaalive-phantasy-star-zero/shot_03.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-phantasy-star-zero/phantasy-star-zero%20v0.10.0.vpk",
-        "sz": 4628671,
-        "rec": true
-      }
-    ]
-  },
-  {
     "id": "punisher-vita",
     "tid": "PUNR00001",
     "n": "The Punisher",
@@ -2673,52 +2862,6 @@
     "sn": "GitHub",
     "su": "https://github.com/Tolstovku/recettear-vita",
     "rp": "https://github.com/Tolstovku/recettear-vita/releases/tag/v1.1"
-  },
-  {
-    "id": "retrovault-vita",
-    "tid": "RETROVLT1",
-    "n": "RetroVault",
-    "d": "Open-source retro gaming frontend for PS Vita supporting 15 systems, with Retro Arena, Special Challenges, global leaderboards and customizable profiles.",
-    "ld": "Project Eclipse 2.24 adds ten ranked SNES Arena challenges, corrected NES score tracking, enhanced Eclipse-style run notifications and background score submission. Profiles now feature 44 regular achievements and separate Arena podium statistics. World Chat adds full-color emojis, on-demand private-to-your-screen translations and faster participant refresh. Menu and library performance, Quick Menu return behavior, PlayStation disc-size reporting, icons and multilingual tutorials are improved. No ROMs or BIOS files are included.",
-    "aids": [
-      "humpelfunftel"
-    ],
-    "cid": "emulators",
-    "sids": [
-      "multi-system"
-    ],
-    "req": "Homebrew-enabled PS Vita. Use your own legally obtained game files. Back up ux0:data/RetroVault/ before updating. Nintendo DS support remains experimental and requires kubridge 0.3.1 or newer and libshacccg.suprx.",
-    "st": "Verified",
-    "v": "2.24",
-    "vd": "2026-12-30",
-    "sz": 110495605,
-    "ic": "https://raw.githubusercontent.com/Humpelfunftel/RetroVault-Vita/main/release-media/v2.18/RetroVault-Eclipse-Icon-HD.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_9d0b54b2d558d95f3b173c691fb374f86351a918c774ebc3bdbd46dd1a809e2a.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_362451a615a6edd96f71761b8a74fe4d9ac69876c4a17a6e08a0882f3cb6ceac.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_acb440bb743807654df40774b820d8528f5da48caf2decaf16f403a2a1663757.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_18747402380817d1a21041c1108f611a291d89a6e050d88d96af168d1415a927.png",
-      "https://archive.org/download/psvitaalive-retrovault-vita/media_74184cbecea9ca8fe780e99225be143690d340bd8b4921ec82c1369cd32013fb.png"
-    ],
-    "cl": "RetroVault 2.24 — Project Eclipse\n\nRETRO ARENA\n10 verified SNES challenges are now ranked: Axelay, Contra III, Super Ghouls 'n Ghosts, Gradius III, Parodius, Super R-Type, Super Turrican, Super Turrican 2, Wild Guns and Zombies Ate My Neighbors.\nContra III: single player, default settings, no Continue; finish Stage 1 and wait until Stage 2 is playable.\nCorrected NES score detection and validation, including Gradius, Yoshi's Cookie, Space Invaders and Dr. Mario.\nGold trophies identify active Arena games. Regions and rules are displayed in Arena. Press X for rankings and Square for rules.\nLarger Eclipse-style start, capture and rejection notifications stay visible for eight seconds. Wait for score capture before returning via Quick Menu.\nScore submission runs in the background with a persistent retry queue. Captured scores are not confirmed until the server accepts them.\nFuture compatible SNES definitions can be added through the Update Center after verification.\n\nCOMMUNITY\nFull-color emojis; SELECT or tap a message to translate it into your interface language. The original remains visible; translations are local to the requesting player's screen.\nSTART opens the participant list with automatic refresh. Anonymous Now Playing totals show shared game titles. Privacy controls remain available.\nImproved chat entry, sending, roster refresh and cached translations.\n\nPROFILES\n12 new regular achievements (44 total), existing XP and progress preserved, plus separate gold/silver/bronze Arena podium statistics.\n\nINTERFACE AND PERFORMANCE\nImproved menu and library responsiveness, score-submission and Quick Menu return behavior. Consistent Help Center and community icons, calendar icon for release year, corrected PlayStation disc-size reporting, updated EN/DE/ES help and tutorials.\nMega Drive Columns and Puyo Puyo remain planned rather than publicly ranked.\n\nInstall this update over RetroVault 2.23. Keep your existing user data. No ROMs or BIOS files are included.",
-    "sn": "Orbit",
-    "si": "gh:1480403266",
-    "su": "https://github.com/Humpelfunftel/RetroVault-Vita",
-    "rp": "https://github.com/Humpelfunftel/RetroVault-Vita/releases/tag/v2.24",
-    "l": [
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/Humpelfunftel/RetroVault-Vita"
-      },
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-retrovault-vita/retrovault-vita%20v2.24.vpk",
-        "sz": 110495605,
-        "rec": true
-      }
-    ]
   },
   {
     "id": "ridge-racer-slipstream",
@@ -5347,74 +5490,6 @@
         "rec": true
       }
     ]
-  },
-  {
-    "id": "pokemon-channel",
-    "tid": "PKCH00001",
-    "n": "Pokemon Channel",
-    "d": "Unofficial native PS Vita static recompilation port of Pokemon Channel (GameCube) with 16:9 widescreen, 60 FPS gameplay, Pichu Bros. anime, and playable Pokemon Mini.",
-    "ld": "Unofficial native ARMv7 PS Vita static recompilation port of Pokemon Channel (GameCube, USA GPAE01), built on gcn-recomp with a custom VitaGXM (sceGxm + vitaShaRK) renderer, VitaInput, and freestanding GCC 15.2 Vita PGO.\n\nRuns at locked 60 FPS at stock 444 MHz across the Bedroom (including live zoomed-out TV channels), all 6 outdoor stages (including Cobalt Coast), Nice Cards Album, and Pokemon Mini. Features native 16:9 Hor+ widescreen (960 x 544) with proper 4:3 UI/TV framing, custom NEON HVQM4 playback for the full Pichu Bros. anime (locked 30 FPS fullscreen and 60 FPS bedroom with synced 30 FPS TV when zoomed out), and a full-speed C++ S1C88 Pokemon Mini HLE with ergonomic Vita controls.\n\nIncludes custom anti-aliased PS Vita button glyphs across HUD and dialogue text, front touchscreen cursor and tap/two-finger tap support, an in-game Vita Settings Menu (L + R + SELECT) for cursor sensitivity (40%-150%) and optional Performance HUD, Vita RTC clock sync, persistent Memory Card A saves (ux0:data/pokechan/memcard_a.raw), and 203 precompiled GXP shaders bundled in the VPK.\n\nGBA Link Cable / Jirachi transfer is not implemented. Heavy Cobalt Coast fishing camera angles can briefly dip to ~56-59 FPS at stock 444 MHz.\n\nCredits to Ethan Nicholas (gcn-recomp), Pokemon-Channel-Decomp, PokemonChannelGCNRecomp, Rinnegatamante (vitaShaRK, math-neon), bythos14 (SceShaccCgExt), VitaSDK, and Dolphin Emulator.",
-    "aids": [
-      "hypnomalice"
-    ],
-    "cid": "ports",
-    "sids": [
-      "simulation",
-      "adventure",
-      "casual",
-      "source-port"
-    ],
-    "v": "1.0",
-    "vd": "2026-12-27",
-    "st": "Verified",
-    "sz": 3959594,
-    "req": "Requires ur0:data/libshacccg.suprx (install once via ShaRKBR33D if missing) and your legally dumped USA (NTSC-U) Pokemon Channel GameCube disc image (GPAE01; main.dol SHA-1 3523501ee45ea3d84e12096616cb05c1b9733c21) placed at ux0:data/pokechan/GPAE01.iso (also accepts GPAE01.ciso, game.iso, or game.ciso). Runs at stock 444 MHz; no overclock plugin required.",
-    "cl": "v1.0 initial release: Full static recompilation port of Pokemon Channel (USA GPAE01) running at 60 FPS at stock 444 MHz, native 16:9 Hor+ widescreen, full Pichu Bros. HVQM4 anime playback (30 FPS fullscreen / 60 FPS zoomed-out room), playable S1C88 Pokemon Mini HLE, native PS Vita button glyphs and touchscreen cursor, L+R+SELECT Settings Menu, Vita RTC + Memory Card A saving, and 203 precompiled GXP shaders bundled in the VPK.",
-    "ic": "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/packaging/sce_sys/icon0.png",
-    "ss": [
-      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/bedroom-tv.png",
-      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/cobalt-coast.png",
-      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/mt-snowfall.png",
-      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/pokemon-mini.png",
-      "https://raw.githubusercontent.com/hypnomalice/Pokemon-Channel-Vita/v1.0/docs/screenshots/nice-cards.png"
-    ],
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/download/v1.0/Pokemon.Channel.vpk",
-        "sz": 3959594,
-        "rec": true
-      },
-      {
-        "t": "Game Files",
-        "n": "Data Files",
-        "u": "https://archive.org/download/pkch00001/pokechan.zip",
-        "sz": 918214253,
-        "xp": "ux0:data/",
-        "ips": [
-          "pokechan"
-        ]
-      },
-      {
-        "t": "Repository",
-        "n": "GitHub",
-        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita"
-      },
-      {
-        "t": "Documentation",
-        "n": "Installation guide",
-        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/blob/v1.0/README.md#installation-v10"
-      },
-      {
-        "t": "Issues",
-        "n": "Report a bug",
-        "u": "https://github.com/hypnomalice/Pokemon-Channel-Vita/issues"
-      }
-    ],
-    "sn": "GitHub",
-    "su": "https://github.com/hypnomalice/Pokemon-Channel-Vita",
-    "rp": "https://github.com/hypnomalice/Pokemon-Channel-Vita/releases/tag/v1.0"
   },
   {
     "id": "reigns-vita",
@@ -11177,43 +11252,6 @@
     ]
   },
   {
-    "id": "star-swarm-vita",
-    "tid": "STSW00001",
-    "n": "Star Swarm",
-    "d": "An arcade space shooter inspired by Galaga.",
-    "ld": "Fly through themed stages, fight bosses and unlock ships in this original Vita game. The VPK includes the game data.",
-    "aids": [
-      "antaica"
-    ],
-    "cid": "games",
-    "sids": [
-      "shooter",
-      "arcade"
-    ],
-    "req": "No additional files or plugins required. Online features require Wi-Fi.",
-    "st": "Verified",
-    "v": "2.03",
-    "vd": "2026-12-16",
-    "sz": 78801982,
-    "ic": "https://archive.org/download/psvitaalive-star-swarm-vita/icon0.png",
-    "su": "https://github.com/AnTaiCa/starswarm-vita",
-    "rp": "https://github.com/AnTaiCa/starswarm-vita/releases/tag/v2.02",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-star-swarm-vita/star-swarm-vita%20v2.03.vpk",
-        "sz": 78801982,
-        "rec": true
-      }
-    ],
-    "ss": [
-      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_01.png",
-      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_02.png",
-      "https://archive.org/download/psvitaalive-star-swarm-vita/shot_03.png"
-    ]
-  },
-  {
     "id": "the-cat-lady-psvita",
     "tid": "CATLADY01",
     "n": "The Cat Lady",
@@ -14552,44 +14590,6 @@
     "su": "https://github.com/MetalSyntax/Destinia-vita",
     "rp": "https://github.com/MetalSyntax/Destinia-vita/releases",
     "ua": "2026-08-21T23:38:25.795507+00:00"
-  },
-  {
-    "id": "aniwatch-vita",
-    "tid": "AVWA00001",
-    "n": "Aniwatch",
-    "d": "Video player for watching anime, TV and movies on PS Vita.",
-    "ld": "Play your local video library with subtitles, resume, intro and outro skipping, and automatic next episode. This version adds improved H.264 playback, expanded subtitle support and online viewing through supported services.",
-    "aids": [
-      "sadports102"
-    ],
-    "cid": "media",
-    "sids": [
-      "video-player"
-    ],
-    "req": "- Back up ux0:data/aniwatch/ and any Aniwatch savedata before updating. Allow the first-launch migration to finish before importing or moving files.\n- H.264 8-bit MP4 with AAC is recommended. Online features require Wi-Fi and depend on external services. Use media and services you have permission to access.",
-    "st": "Verified",
-    "v": "0.2.0",
-    "vd": "2026-12-07",
-    "sz": 21592148,
-    "ic": "https://archive.org/download/psvitaalive-aniwatch-vita/media_b184bfa93e455ee3554fcbd0b99c90a4b3d4d90f2ca8ab9d98b930cc625b6cf1.png",
-    "ss": [
-      "https://archive.org/download/psvitaalive-aniwatch-vita/media_1b2bacdbdf3eefe7a99f76a411be9010c77644700a58e8dc681176d998166435.png",
-      "https://archive.org/download/psvitaalive-aniwatch-vita/media_6fe5014e0a601d95eb8235cff3bf05e9a42060c6aad0beee6a36b914079d7a8f.png",
-      "https://archive.org/download/psvitaalive-aniwatch-vita/media_f9005ee08eb977ee8d9482ddc6a935f666869ee2fc2daf777424bc7cc602e7ea.png"
-    ],
-    "sn": "Orbit",
-    "si": "gh:1466243025",
-    "su": "https://github.com/sadports102/aniwatch-vita",
-    "rp": "https://github.com/sadports102/aniwatch-vita/releases/tag/V0.2.0",
-    "l": [
-      {
-        "t": "Download",
-        "n": "VPK",
-        "u": "https://archive.org/download/psvitaalive-aniwatch-vita/aniwatch-vita%20v0.2.0.vpk",
-        "sz": 21592148,
-        "rec": true
-      }
-    ]
   },
   {
     "id": "bbkemu-vita",
