@@ -1,0 +1,53 @@
+{
+  "id": "mgstts-vita",
+  "tid": "TTSN00001",
+  "n": "Metal Gear Solid: The Twin Snakes",
+  "d": "Play Metal Gear Solid: The Twin Snakes on your Vita with this native port. Full screen, touch controls and a Free Camera. You need your own two discs of the game.",
+  "ld": "This is the first release of The Twin Snakes for PS Vita. The game's code is compiled for the Vita itself, so there's no emulator. You need your own two discs of the game.\n\nFEATURES\n- Full-screen picture, aiming for 60 FPS.\n- Touch controls in the style of MGS2 HD on the Vita, a Free Camera on the right stick, and slow aiming in First Person View.\n- Six text languages from any disc: English, French, German, Italian, Spanish and Japanese. The voices are English, as in the original.\n- Brazilian Portuguese, with a small extra file.\n- 1998 MODE: PS1 music, voices, sound effects, title screen, sneaking suit and twelve cutscenes. It's off by default and needs packs from Rickubik's PC port. The GitHub page explains where to get them.\n- 21 trophies if you have the NoTrpDrm plugin.\n\nINSTALL\n1. Put libshacccg.suprx in ur0:data/ if you don't have it there already.\n2. Install the .vpk with VitaShell.\n3. Copy both discs as .iso files to ux0:data/mgstts/. The file names don't matter.\n4. Start the game. The first start takes about 45 seconds while the Vita prepares the graphics, and the screen may stay black. After that it's quick.\n\nFor Portuguese, put portuguese.bin in ux0:data/mgstts/mods/lang-pt-br/ and choose PORTUGUES under LANGUAGE on the title screen.\n\nKNOWN ISSUES\n- Nobody has played this version from start to finish yet (I did beat previous versions though), so keep more than one save. I've beaten the game, but on earlier builds.\n- Some busy moments, mostly in the dock and at the heliport, and a few cutscenes run slower than they should.\n- One of Otacon's cutscenes crashed once in testing. I've guarded the spot where it crashed, but I never found the cause.\n- I've only tested the American discs on a real Vita. European and Japanese discs work on my PC.\n- Portuguese, 1998 MODE and any language other than the disc's own are experimental. Some menus and messages stay in English.\n- DualShock 3 and 4 controllers are untested.\n\nKorean is planned for the next version.\n\nIf something goes wrong, open an issue on GitHub and attach ux0:data/mgstts/log.txt.\n\nThanks to GirianSeed for the original decompilation work, to Rickubik for the 1998 packs, the Portuguese translation and the achievement list, to Rinnegatamante for NoTrpDrm, and to everyone in the credits.\n\nThis is an unofficial fan project. It is not made, approved or supported by Konami, Nintendo or Silicon Knights.",
+  "aids": [
+    "galvarinodev"
+  ],
+  "cid": "ports",
+  "sids": [
+    "action",
+    "adventure"
+  ],
+  "v": "1.0.0",
+  "vd": "2027-01-01",
+  "req": "- A PS Vita that runs homebrew\n- Your own two discs of the American release (GGSEA4) as plain .iso files. Convert .rvz or .ciso files with Dolphin first.\n- libshacccg.suprx in ur0:data/\n- Optional: the NoTrpDrm plugin, for trophies",
+  "sz": 3074032,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "The Twin Snakes",
+      "u": "https://github.com/GalvarinoDev/mgstts-vita/releases/download/1.0.0/TwinSnakes.vpk",
+      "sz": 13643416,
+      "rec": true
+    },
+    {
+      "t": "Game Files",
+      "n": "Brazilian Portuguese (optional)",
+      "u": "https://archive.org/download/mgsttsfiles/TwinSnakesGameFiles.zip",
+      "sz": 548561,
+      "xp": "ux0:data/mgstts/"
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/GalvarinoDev/mgstts-vita"
+    }
+  ],
+  "ic": "https://i.imgur.com/ObcOZB8.png",
+  "ss": [
+    "https://i.imgur.com/qyVbwvY.jpeg",
+    "https://i.imgur.com/sXD0aK8.jpeg",
+    "https://i.imgur.com/5w022uy.jpeg",
+    "https://i.imgur.com/p1t7zG0.jpeg",
+    "https://i.imgur.com/t4bZbLI.jpeg"
+  ],
+  "sn": "Github",
+  "su": "https://github.com/GalvarinoDev/mgstts-vita/",
+  "rp": "https://github.com/GalvarinoDev/mgstts-vita/releases/tag/1.0.0",
+  "dl": 0
+}
